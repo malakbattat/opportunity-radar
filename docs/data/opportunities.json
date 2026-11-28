@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T17:32:36+00:00",
+ "generated_at": "2026-11-28T23:40:30+00:00",
  "site": {
   "title": "Opportunity Radar",
   "tagline": "Scholarships, research, fellowships and internships in STEM and AI.",
@@ -44,8 +44,8 @@
     "count": 50,
     "error": null
    },
-   "last_ok": "2026-11-28T17:32:36+00:00",
-   "items": 292
+   "last_ok": "2026-11-28T23:40:30+00:00",
+   "items": 293
   },
   "opportunityportal": {
    "name": "Opportunity Portal",
@@ -55,7 +55,7 @@
     "count": 50,
     "error": null
    },
-   "last_ok": "2026-11-28T17:32:36+00:00",
+   "last_ok": "2026-11-28T23:40:30+00:00",
    "items": 140
   },
   "scholarshipscorner": {
@@ -66,7 +66,7 @@
     "count": 50,
     "error": null
    },
-   "last_ok": "2026-11-28T17:32:36+00:00",
+   "last_ok": "2026-11-28T23:40:30+00:00",
    "items": 97
   },
   "scholarshipsads": {
@@ -77,7 +77,7 @@
     "count": 20,
     "error": null
    },
-   "last_ok": "2026-11-28T17:32:36+00:00",
+   "last_ok": "2026-11-28T23:40:30+00:00",
    "items": 131
   },
   "researchlist": {
@@ -88,7 +88,7 @@
     "count": 32,
     "error": null
    },
-   "last_ok": "2026-11-28T17:32:36+00:00",
+   "last_ok": "2026-11-28T23:40:30+00:00",
    "items": 30
   },
   "zapply": {
@@ -96,10 +96,10 @@
    "home": "https://github.com/zapplyjobs/Internships-2027",
    "status": {
     "ok": true,
-    "count": 218,
+    "count": 217,
     "error": null
    },
-   "last_ok": "2026-11-28T17:32:36+00:00",
+   "last_ok": "2026-11-28T23:40:30+00:00",
    "items": 73
   },
   "csprograms": {
@@ -110,7 +110,7 @@
     "count": 34,
     "error": null
    },
-   "last_ok": "2026-11-28T17:32:36+00:00",
+   "last_ok": "2026-11-28T23:40:30+00:00",
    "items": 26
   },
   "ugresearch": {
@@ -121,7 +121,7 @@
     "count": 67,
     "error": null
    },
-   "last_ok": "2026-11-28T17:32:36+00:00",
+   "last_ok": "2026-11-28T23:40:30+00:00",
    "items": 64
   }
  },
@@ -489,7 +489,7 @@
    ],
    "_key": "insait summer undergraduate research fellowship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -774,7 +774,7 @@
    ],
    "_key": "eth zurich excellence scholarship opportunity",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -952,7 +952,7 @@
    ],
    "_key": "hamad bin khalifa university scholarship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -2047,7 +2047,7 @@
    ],
    "_key": "eth student summer research fellowship switzerland",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-19T20:37:48+00:00"
   },
   {
@@ -2215,7 +2215,7 @@
    ],
    "_key": "daad region scholarship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-03T10:52:51+00:00"
   },
   {
@@ -2390,7 +2390,7 @@
    ],
    "_key": "ntu singapore undergraduate research experience on campus",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -2749,7 +2749,7 @@
    ],
    "_key": "mohamed bin zayed university mbzuai scholarships uae",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-15T06:32:09+00:00"
   },
   {
@@ -3002,8 +3002,104 @@
    ],
    "_key": "france eiffel excellence scholarship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
+  },
+  {
+   "id": "4b37d7404b44",
+   "title": "Queen Elizabeth Commonwealth Scholarships 2027 – Fully Funded Master’s Scholarships in 8 Commonwealth Countries | Apply Now",
+   "url": "https://opportunitiesforyouth.org/2026/11/27/queen-elizabeth-commonwealth-scholarships-2027-fully-funded-masters-scholarships-in-8-commonwealth-countries-apply-now/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Queen Elizabeth Commonwealth Scholarships (QECS) 2027 offer an outstanding opportunity for international students to pursue a fully funded two-year master’s degree at selected universities in low- and middle-income Commonwealth countries. These…",
+   "type": "Scholarship",
+   "degrees": [
+    "masters"
+   ],
+   "fields": [
+    "ai_ml",
+    "data_science",
+    "biomed",
+    "health",
+    "engineering",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "international students",
+   "deadline": "2027-01-13",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": "high",
+   "gpa_note": "academic excellence",
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-27",
+   "prestige": true,
+   "score": 84,
+   "tier": "top",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     35,
+     [
+      "ai_ml",
+      "data_science",
+      "biomed"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "Commonwealth"
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ]
+   ],
+   "_key": "queen elizabeth commonwealth scholarships master s scholarships 8 commonwealth countries",
+   "also_on": [
+    {
+     "source": "scholarshipscorner",
+     "url": "https://scholarshipscorner.website/queen-elizabeth-commonwealth-scholarships-2021/"
+    },
+    {
+     "source": "opportunityportal",
+     "url": "https://opportunityportal.info/queen-elizabeth-commonwealth-scholarship-2027/"
+    }
+   ],
+   "last_seen": "2026-11-28T23:40:30+00:00",
+   "first_seen": "2026-11-28T23:40:30+00:00"
   },
   {
    "id": "2c5bff24858e",
@@ -3088,7 +3184,7 @@
      "url": "https://scholarshipscorner.website/cern-openlab-summer-student-program/"
     }
    ],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -3260,7 +3356,7 @@
    ],
    "_key": "oist research internship japan",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-17T15:59:43+00:00"
   },
   {
@@ -3607,7 +3703,7 @@
    ],
    "_key": "cornell maryland max planck pre doctoral research school computer science",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -3701,7 +3797,7 @@
    ],
    "_key": "tsinghua university amgen scholars",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-12T11:09:19+00:00"
   },
   {
@@ -3746,7 +3842,7 @@
    "targets_me": false,
    "phd_level": false,
    "rolling": true,
-   "published": "2026-11-26",
+   "published": "2026-11-25",
    "prestige": true,
    "score": 80,
    "tier": "top",
@@ -3778,7 +3874,7 @@
    ],
    "_key": "research intern machine learning biology healthcare microsoft",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-26T03:34:31+00:00"
   },
   {
@@ -4020,7 +4116,7 @@
    ],
    "_key": "uiuc summer research software engineering",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -4367,7 +4463,7 @@
    ],
    "_key": "research internship ai",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -4614,7 +4710,7 @@
    ],
    "_key": "university tokyo amgen scholars japan",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-02T06:02:26+00:00"
   },
   {
@@ -4775,7 +4871,7 @@
    ],
    "_key": "volt europa european parliament traineeships four policy communications ai trainee positions brussels",
    "also_on": [],
-   "last_seen": "2026-11-28T07:48:01+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -5026,7 +5122,7 @@
    ],
    "_key": "stanford university summer fellowship usa",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-08T13:24:37+00:00"
   },
   {
@@ -5455,7 +5551,7 @@
      "url": "https://www.aalto.fi/en/aalto-science-institute-asci/aalto-science-institute-international-summer-research-programme"
     }
    ],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -5611,7 +5707,7 @@
    ],
    "_key": "robotics institute summer scholars cmu",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -5849,98 +5945,8 @@
      "url": "https://summer.epfl.ch/"
     }
    ],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
-  },
-  {
-   "id": "2ca3a93dcf5a",
-   "title": "Queen Elizabeth Commonwealth Scholarships 2027 | Fully Funded",
-   "url": "https://scholarshipscorner.website/queen-elizabeth-commonwealth-scholarships-2021/",
-   "source": "scholarshipscorner",
-   "org": null,
-   "summary": "The Queen Elizabeth Commonwealth Scholarships 2027 are an amazing opportunity for high-quality graduate students seeking professional development in specialized areas. These fully funded scholarships are provided to those individuals who have the potential to…",
-   "type": "Scholarship",
-   "degrees": [
-    "masters"
-   ],
-   "fields": [
-    "data_science",
-    "health",
-    "engineering",
-    "science"
-   ],
-   "funding": "fully_funded",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "international students",
-   "deadline": "2027-01-13",
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [
-    "2027"
-   ],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": "moderate",
-   "gpa_note": "2:1",
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": false,
-   "published": "2026-11-27",
-   "prestige": true,
-   "score": 73,
-   "tier": "high",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     24,
-     [
-      "data_science",
-      "health",
-      "engineering"
-     ]
-    ],
-    [
-     "fully_funded",
-     25,
-     null
-    ],
-    [
-     "prestige",
-     10,
-     "Commonwealth"
-    ],
-    [
-     "level",
-     8,
-     "masters"
-    ]
-   ],
-   "_key": "queen elizabeth commonwealth scholarships",
-   "also_on": [
-    {
-     "source": "opportunityportal",
-     "url": "https://opportunityportal.info/queen-elizabeth-commonwealth-scholarship-2027/"
-    }
-   ],
-   "last_seen": "2026-11-28T17:32:36+00:00",
-   "first_seen": "2026-11-28T17:32:36+00:00"
   },
   {
    "id": "f596d4a876ea",
@@ -6212,7 +6218,7 @@
    ],
    "_key": "tsinghua amgen internship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-14T10:25:42+00:00"
   },
   {
@@ -6385,7 +6391,7 @@
    ],
    "_key": "utokyo amgen scholars japan",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-05T10:56:10+00:00"
   },
   {
@@ -7045,7 +7051,7 @@
    ],
    "_key": "applied ai ml research scientist intern marvell",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-25T19:15:38+00:00"
   },
   {
@@ -7118,7 +7124,7 @@
    ],
    "_key": "research intern spatial intelligence robotics toyota research institute",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-16T19:36:54+00:00"
   },
   {
@@ -7605,7 +7611,7 @@
    ],
    "_key": "finance ai engineering intern summer nvidia",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-20T11:39:32+00:00"
   },
   {
@@ -7682,7 +7688,7 @@
    ],
    "_key": "ai engineer intern mission innovation lab carnegie mellon university",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-17T03:54:23+00:00"
   },
   {
@@ -7857,7 +7863,7 @@
    ],
    "_key": "interact africa scholarships postgraduate research opportunities kenya uganda tanzania ethiopia apply msc phd mobility grants worth up to 1 230 per month",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00"
   },
   {
@@ -7950,7 +7956,7 @@
    ],
    "_key": "digital humanism fellowship vienna austria",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-27T23:27:21+00:00"
   },
   {
@@ -8044,7 +8050,7 @@
    ],
    "_key": "rockefeller university summer fellowship usa",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-11T17:08:07+00:00"
   },
   {
@@ -8131,7 +8137,7 @@
      "url": "https://phd.pages.ist.ac.at/isternship/"
     }
    ],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -8202,7 +8208,7 @@
    ],
    "_key": "allen institute ai research engineering internships",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -8610,7 +8616,7 @@
    ],
    "_key": "tccm erasmus mundus scholarship europe",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-06T10:53:29+00:00"
   },
   {
@@ -8690,7 +8696,7 @@
    ],
    "_key": "ebay data science analytics internship usa summer internship opportunity master s students san jose california",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00"
   },
   {
@@ -8769,7 +8775,7 @@
    ],
    "_key": "data science intern summer bristol myers squibb",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-18T20:31:25+00:00"
   },
   {
@@ -8848,7 +8854,7 @@
    ],
    "_key": "ai ml engineer intern master s summer linkedin",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-20T11:39:32+00:00"
   },
   {
@@ -8929,7 +8935,7 @@
    ],
    "_key": "summer data engineer analyst engen undergraduate intern highmark health",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-20T11:39:32+00:00"
   },
   {
@@ -9006,7 +9012,7 @@
    ],
    "_key": "finance ai data analytics intern undergraduate lift astrazeneca",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-17T03:54:23+00:00"
   },
   {
@@ -9172,7 +9178,7 @@
    ],
    "_key": "caltech summer research fellowship usa",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-04T10:55:48+00:00"
   },
   {
@@ -9332,7 +9338,7 @@
    ],
    "_key": "summer undergraduate engineering research berkeley information technology students",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -9412,7 +9418,7 @@
    ],
    "_key": "max planck institute software systems",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -9492,7 +9498,7 @@
    ],
    "_key": "cern openlab computer science undergraduates",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -9831,7 +9837,7 @@
      "url": "https://opportunitiesforyouth.org/2026/11/25/nipca-fellowship-programs-2027-at-university-of-tsukuba-japan-fully-funded-masters-scholarships-for-central-asian-and-eurasian-students/"
     }
    ],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T17:32:36+00:00"
   },
   {
@@ -10235,7 +10241,7 @@
    ],
    "_key": "harbin institute technology chinese government scholarship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-10T07:17:46+00:00"
   },
   {
@@ -10817,7 +10823,7 @@
    ],
    "_key": "riken cbs summer japan",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-10T23:22:30+00:00"
   },
   {
@@ -10893,7 +10899,7 @@
    ],
    "_key": "berkeley lab computing sciences summer",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -10969,7 +10975,7 @@
    ],
    "_key": "mlh fellowship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -11398,7 +11404,7 @@
    ],
    "_key": "utrip summer internship japan",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-14T10:25:42+00:00"
   },
   {
@@ -11640,7 +11646,7 @@
    ],
    "_key": "kaust king abdullah university scholarship saudi arabia",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-14T10:25:42+00:00",
    "reopened_at": "2026-11-14T10:25:42+00:00"
   },
@@ -11809,7 +11815,7 @@
    ],
    "_key": "vlir uos icp connect scholarship belgium",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-08T13:24:37+00:00"
   },
   {
@@ -12460,7 +12466,7 @@
    ],
    "_key": "hokkaido university mext japan government scholarship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-02T06:02:26+00:00"
   },
   {
@@ -12718,7 +12724,7 @@
      "url": "https://opportunityportal.info/cambridge-university-gate-scholarship/"
     }
    ],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -13367,7 +13373,7 @@
    ],
    "_key": "mext igpas scholarship tohoku university",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-16T06:29:34+00:00"
   },
   {
@@ -13444,7 +13450,7 @@
    ],
    "_key": "yokohama national university mext scholarship japan",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -14332,7 +14338,7 @@
    ],
    "_key": "orange knowledge netherlands",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-10T07:17:46+00:00"
   },
   {
@@ -14400,7 +14406,7 @@
    ],
    "_key": "ai research scientist intern chan zuckerberg biohub",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-20T20:19:28+00:00"
   },
   {
@@ -14468,7 +14474,7 @@
    ],
    "_key": "intern architecture research engineer samsung semiconductor",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-19T02:34:33+00:00"
   },
   {
@@ -14536,7 +14542,7 @@
    ],
    "_key": "research intern rhoda ai",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-12T11:09:19+00:00"
   },
   {
@@ -15110,7 +15116,7 @@
    ],
    "_key": "santa fe institute summer research usa",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-13T10:58:35+00:00"
   },
   {
@@ -15190,7 +15196,7 @@
    ],
    "_key": "500 cas anso chinese scholarship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-21T11:01:11+00:00"
   },
   {
@@ -15272,7 +15278,7 @@
    ],
    "_key": "king abdulaziz university scholarship saudi arabia",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-31T08:35:02+00:00"
   },
   {
@@ -15342,7 +15348,7 @@
    ],
    "_key": "business analyst intern lucid motors",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00"
   },
   {
@@ -15412,7 +15418,7 @@
    ],
    "_key": "sales strategy planning analytics intern lucid motors",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00"
   },
   {
@@ -15482,7 +15488,7 @@
    ],
    "_key": "network analytics reporting intern lucid motors",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00"
   },
   {
@@ -15553,7 +15559,7 @@
    ],
    "_key": "intern ai engineering generac",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-25T19:15:38+00:00"
   },
   {
@@ -15623,7 +15629,7 @@
    ],
    "_key": "consumer experience data analyst intern generac",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-25T19:15:38+00:00"
   },
   {
@@ -15693,7 +15699,7 @@
    ],
    "_key": "data scientist intern jabil",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-25T19:15:38+00:00"
   },
   {
@@ -15764,150 +15770,8 @@
    ],
    "_key": "universal studios hollywood finance strategy business analytics industrial engineering nbcuniversal",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-25T08:33:34+00:00"
-  },
-  {
-   "id": "d782d42f83d1",
-   "title": "2027 Summer Analytics and Quantitative Modeling Internship- Cleveland at KeyBank",
-   "url": "https://zapply.jobs/l/d/workday-keybank-external-career-site-R-41380?s=gh-internships-2027",
-   "source": "zapply",
-   "org": "KeyBank",
-   "summary": "Cleveland, OH",
-   "type": "Internship",
-   "degrees": [],
-   "fields": [
-    "ai_ml",
-    "data_science",
-    "science"
-   ],
-   "funding": null,
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "International applicants",
-   "deadline": null,
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [
-    "2027-summer"
-   ],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": true,
-   "published": "2026-11-24",
-   "prestige": false,
-   "score": 59,
-   "tier": "standard",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     50,
-     [
-      "ai_ml",
-      "data_science",
-      "science"
-     ]
-    ],
-    [
-     "type",
-     3,
-     "Internship"
-    ]
-   ],
-   "_key": "summer analytics quantitative modeling internship cleveland keybank",
-   "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
-   "first_seen": "2026-11-25T19:15:38+00:00"
-  },
-  {
-   "id": "3893dda0f021",
-   "title": "Internship - Data Analyst at ASML",
-   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00355833?s=gh-internships-2027",
-   "source": "zapply",
-   "org": "ASML",
-   "summary": "San Jose, CA, USA",
-   "type": "Internship",
-   "degrees": [],
-   "fields": [
-    "ai_ml",
-    "data_science",
-    "science"
-   ],
-   "funding": null,
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "International applicants",
-   "deadline": null,
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": true,
-   "published": "2026-11-24",
-   "prestige": false,
-   "score": 59,
-   "tier": "standard",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     50,
-     [
-      "ai_ml",
-      "data_science",
-      "science"
-     ]
-    ],
-    [
-     "type",
-     3,
-     "Internship"
-    ]
-   ],
-   "_key": "internship data analyst asml",
-   "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
-   "first_seen": "2026-11-24T13:42:54+00:00"
   },
   {
    "id": "b9e5a936737a",
@@ -15979,8 +15843,150 @@
    ],
    "_key": "data engineering intern summer internship nasdaq",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-24T23:53:59+00:00"
+  },
+  {
+   "id": "d782d42f83d1",
+   "title": "2027 Summer Analytics and Quantitative Modeling Internship- Cleveland at KeyBank",
+   "url": "https://zapply.jobs/l/d/workday-keybank-external-career-site-R-41380?s=gh-internships-2027",
+   "source": "zapply",
+   "org": "KeyBank",
+   "summary": "Cleveland, OH",
+   "type": "Internship",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "data_science",
+    "science"
+   ],
+   "funding": null,
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International applicants",
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-summer"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": true,
+   "published": "2026-11-24",
+   "prestige": false,
+   "score": 59,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     50,
+     [
+      "ai_ml",
+      "data_science",
+      "science"
+     ]
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ]
+   ],
+   "_key": "summer analytics quantitative modeling internship cleveland keybank",
+   "also_on": [],
+   "last_seen": "2026-11-28T23:40:30+00:00",
+   "first_seen": "2026-11-25T19:15:38+00:00"
+  },
+  {
+   "id": "3893dda0f021",
+   "title": "Internship - Data Analyst at ASML",
+   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00355833?s=gh-internships-2027",
+   "source": "zapply",
+   "org": "ASML",
+   "summary": "San Jose, CA, USA",
+   "type": "Internship",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "data_science",
+    "science"
+   ],
+   "funding": null,
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International applicants",
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": true,
+   "published": "2026-11-24",
+   "prestige": false,
+   "score": 59,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     50,
+     [
+      "ai_ml",
+      "data_science",
+      "science"
+     ]
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ]
+   ],
+   "_key": "internship data analyst asml",
+   "also_on": [],
+   "last_seen": "2026-11-28T23:40:30+00:00",
+   "first_seen": "2026-11-24T13:42:54+00:00"
   },
   {
    "id": "40214b11e746",
@@ -16049,78 +16055,8 @@
    ],
    "_key": "it data analyst intern danaher",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-24T23:53:59+00:00"
-  },
-  {
-   "id": "18619665b6d9",
-   "title": "Internship/Co-Op: AI Engineer at ASML",
-   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358477?s=gh-internships-2027",
-   "source": "zapply",
-   "org": "ASML",
-   "summary": "San Jose, CA, USA",
-   "type": "Internship",
-   "degrees": [],
-   "fields": [
-    "ai_ml",
-    "data_science",
-    "science"
-   ],
-   "funding": null,
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "International applicants",
-   "deadline": null,
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": true,
-   "published": "2026-11-23",
-   "prestige": false,
-   "score": 59,
-   "tier": "standard",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     50,
-     [
-      "ai_ml",
-      "data_science",
-      "science"
-     ]
-    ],
-    [
-     "type",
-     3,
-     "Internship"
-    ]
-   ],
-   "_key": "internship co op ai engineer asml",
-   "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
-   "first_seen": "2026-11-24T02:12:34+00:00"
   },
   {
    "id": "b032dbe7e6b3",
@@ -16189,7 +16125,7 @@
    ],
    "_key": "graduate student intern commercial vehicle logistics data science nrel",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-24T02:12:34+00:00"
   },
   {
@@ -16261,7 +16197,77 @@
    ],
    "_key": "grad intern sirna stability data science amgen",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
+   "first_seen": "2026-11-24T02:12:34+00:00"
+  },
+  {
+   "id": "18619665b6d9",
+   "title": "Internship/Co-Op: AI Engineer at ASML",
+   "url": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358477?s=gh-internships-2027",
+   "source": "zapply",
+   "org": "ASML",
+   "summary": "San Jose, CA, USA",
+   "type": "Internship",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "data_science",
+    "science"
+   ],
+   "funding": null,
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International applicants",
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": true,
+   "published": "2026-11-23",
+   "prestige": false,
+   "score": 59,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     50,
+     [
+      "ai_ml",
+      "data_science",
+      "science"
+     ]
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ]
+   ],
+   "_key": "internship co op ai engineer asml",
+   "also_on": [],
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-24T02:12:34+00:00"
   },
   {
@@ -16333,7 +16339,7 @@
    ],
    "_key": "internship spring data science red bull",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-23T12:39:57+00:00"
   },
   {
@@ -16403,7 +16409,7 @@
    ],
    "_key": "data science analyst ii untied states cisco",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-21T02:14:20+00:00"
   },
   {
@@ -16475,7 +16481,7 @@
    ],
    "_key": "summer data analyst internship t mobile",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-20T20:19:28+00:00"
   },
   {
@@ -16547,7 +16553,7 @@
    ],
    "_key": "supply chain ai intern zoox",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-26T03:34:31+00:00"
   },
   {
@@ -16618,7 +16624,7 @@
    ],
    "_key": "data engineering intern intuitive",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-21T02:14:20+00:00"
   },
   {
@@ -16690,7 +16696,7 @@
    ],
    "_key": "ai ml analytics intern digital manufacturing globalfoundries",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-20T20:19:28+00:00"
   },
   {
@@ -16760,77 +16766,7 @@
    ],
    "_key": "data engineer intern leidos",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
-   "first_seen": "2026-11-20T11:39:32+00:00"
-  },
-  {
-   "id": "5a55c57b37e4",
-   "title": "AI/ML Intern at Leidos",
-   "url": "https://zapply.jobs/l/d/workday-leidos-external-R-00195168?s=gh-internships-2027",
-   "source": "zapply",
-   "org": "Leidos",
-   "summary": "Huntsville, AL",
-   "type": "Internship",
-   "degrees": [],
-   "fields": [
-    "ai_ml",
-    "data_science",
-    "science"
-   ],
-   "funding": null,
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "International applicants",
-   "deadline": null,
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": true,
-   "published": "2026-11-21",
-   "prestige": false,
-   "score": 59,
-   "tier": "standard",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     50,
-     [
-      "ai_ml",
-      "data_science",
-      "science"
-     ]
-    ],
-    [
-     "type",
-     3,
-     "Internship"
-    ]
-   ],
-   "_key": "ai ml intern leidos",
-   "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-20T11:39:32+00:00"
   },
   {
@@ -16902,7 +16838,77 @@
    ],
    "_key": "data science analytics internship summer transunion",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
+   "first_seen": "2026-11-20T11:39:32+00:00"
+  },
+  {
+   "id": "5a55c57b37e4",
+   "title": "AI/ML Intern at Leidos",
+   "url": "https://zapply.jobs/l/d/workday-leidos-external-R-00195168?s=gh-internships-2027",
+   "source": "zapply",
+   "org": "Leidos",
+   "summary": "Huntsville, AL",
+   "type": "Internship",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "data_science",
+    "science"
+   ],
+   "funding": null,
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International applicants",
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": true,
+   "published": "2026-11-21",
+   "prestige": false,
+   "score": 59,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     50,
+     [
+      "ai_ml",
+      "data_science",
+      "science"
+     ]
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ]
+   ],
+   "_key": "ai ml intern leidos",
+   "also_on": [],
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-20T11:39:32+00:00"
   },
   {
@@ -16973,7 +16979,7 @@
    ],
    "_key": "ai engineering technical intern hpe",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-20T11:39:32+00:00"
   },
   {
@@ -17045,7 +17051,7 @@
    ],
    "_key": "ai intern vertiv",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-20T11:39:32+00:00"
   },
   {
@@ -17115,8 +17121,78 @@
    ],
    "_key": "commercial business intelligence intern bloom energy",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-19T02:34:33+00:00"
+  },
+  {
+   "id": "2620cc1affab",
+   "title": "Data Science Intern at Zillow",
+   "url": "https://zapply.jobs/l/d/workday-zillow-zillow-group-external-P751677?s=gh-internships-2027",
+   "source": "zapply",
+   "org": "Zillow",
+   "summary": "Seattle-WA",
+   "type": "Internship",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "data_science",
+    "science"
+   ],
+   "funding": null,
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International applicants",
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": true,
+   "published": "2026-11-21",
+   "prestige": false,
+   "score": 59,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     50,
+     [
+      "ai_ml",
+      "data_science",
+      "science"
+     ]
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ]
+   ],
+   "_key": "data science intern zillow",
+   "also_on": [],
+   "last_seen": "2026-11-28T23:40:30+00:00",
+   "first_seen": "2026-11-18T20:31:25+00:00"
   },
   {
    "id": "2bf84731b181",
@@ -17188,7 +17264,7 @@
    ],
    "_key": "agentic ai engineering technology intern full time internship state street",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-25T08:33:34+00:00"
   },
   {
@@ -17260,78 +17336,8 @@
    ],
    "_key": "university summer games data scientist intern mclean va booz allen hamilton",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-18T00:57:33+00:00"
-  },
-  {
-   "id": "2620cc1affab",
-   "title": "Data Science Intern at Zillow",
-   "url": "https://zapply.jobs/l/d/workday-zillow-zillow-group-external-P751677?s=gh-internships-2027",
-   "source": "zapply",
-   "org": "Zillow",
-   "summary": "Seattle-WA",
-   "type": "Internship",
-   "degrees": [],
-   "fields": [
-    "ai_ml",
-    "data_science",
-    "science"
-   ],
-   "funding": null,
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "International applicants",
-   "deadline": null,
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": true,
-   "published": "2026-11-21",
-   "prestige": false,
-   "score": 59,
-   "tier": "standard",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     50,
-     [
-      "ai_ml",
-      "data_science",
-      "science"
-     ]
-    ],
-    [
-     "type",
-     3,
-     "Internship"
-    ]
-   ],
-   "_key": "data science intern zillow",
-   "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
-   "first_seen": "2026-11-18T20:31:25+00:00"
   },
   {
    "id": "c0ff8195bd35",
@@ -17400,7 +17406,7 @@
    ],
    "_key": "business systems ai intern leidos",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-18T20:31:25+00:00"
   },
   {
@@ -17472,7 +17478,7 @@
    ],
    "_key": "summer business intelligence analyst internship t mobile",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-18T11:41:42+00:00"
   },
   {
@@ -17542,7 +17548,7 @@
    ],
    "_key": "data science co op bose",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-18T00:57:33+00:00"
   },
   {
@@ -17612,79 +17618,7 @@
    ],
    "_key": "intern data analytics nelnet",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
-   "first_seen": "2026-11-18T00:57:33+00:00"
-  },
-  {
-   "id": "daa5ee6e80b3",
-   "title": "University - 2027 Summer Games Data Scientist Intern - Ft. Walton Beach at Booz Allen Hamilton",
-   "url": "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0253698?s=gh-internships-2027",
-   "source": "zapply",
-   "org": "Booz Allen Hamilton",
-   "summary": "Fort Walton Beach, FL",
-   "type": "Internship",
-   "degrees": [],
-   "fields": [
-    "ai_ml",
-    "data_science",
-    "science"
-   ],
-   "funding": null,
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "International applicants",
-   "deadline": null,
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [
-    "2027-summer"
-   ],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": true,
-   "published": "2026-11-21",
-   "prestige": false,
-   "score": 59,
-   "tier": "standard",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     50,
-     [
-      "ai_ml",
-      "data_science",
-      "science"
-     ]
-    ],
-    [
-     "type",
-     3,
-     "Internship"
-    ]
-   ],
-   "_key": "university summer games data scientist intern ft walton beach booz allen hamilton",
-   "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-18T00:57:33+00:00"
   },
   {
@@ -17756,7 +17690,79 @@
    ],
    "_key": "grad intern product quality global chemistry manufacturing controls statistician amgen",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
+   "first_seen": "2026-11-18T00:57:33+00:00"
+  },
+  {
+   "id": "daa5ee6e80b3",
+   "title": "University - 2027 Summer Games Data Scientist Intern - Ft. Walton Beach at Booz Allen Hamilton",
+   "url": "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0253698?s=gh-internships-2027",
+   "source": "zapply",
+   "org": "Booz Allen Hamilton",
+   "summary": "Fort Walton Beach, FL",
+   "type": "Internship",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "data_science",
+    "science"
+   ],
+   "funding": null,
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International applicants",
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-summer"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": true,
+   "published": "2026-11-21",
+   "prestige": false,
+   "score": 59,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     50,
+     [
+      "ai_ml",
+      "data_science",
+      "science"
+     ]
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ]
+   ],
+   "_key": "university summer games data scientist intern ft walton beach booz allen hamilton",
+   "also_on": [],
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-18T00:57:33+00:00"
   },
   {
@@ -17826,77 +17832,7 @@
    ],
    "_key": "computer vision machine learning intern kla",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
-   "first_seen": "2026-11-17T03:54:23+00:00"
-  },
-  {
-   "id": "1e6631f3f907",
-   "title": "Internship - Data Science & Analytics at Lumentum",
-   "url": "https://zapply.jobs/l/d/workday-lumentum-lite-20261771?s=gh-internships-2027",
-   "source": "zapply",
-   "org": "Lumentum",
-   "summary": "USA - CA - San Jose",
-   "type": "Internship",
-   "degrees": [],
-   "fields": [
-    "ai_ml",
-    "data_science",
-    "science"
-   ],
-   "funding": null,
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "International applicants",
-   "deadline": null,
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": true,
-   "published": "2026-11-21",
-   "prestige": false,
-   "score": 59,
-   "tier": "standard",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     50,
-     [
-      "ai_ml",
-      "data_science",
-      "science"
-     ]
-    ],
-    [
-     "type",
-     3,
-     "Internship"
-    ]
-   ],
-   "_key": "internship data science analytics lumentum",
-   "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-17T03:54:23+00:00"
   },
   {
@@ -17966,7 +17902,7 @@
    ],
    "_key": "graduate internship geospatial data science modeling analysis nrel",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-13T01:50:12+00:00"
   },
   {
@@ -18036,16 +17972,16 @@
    ],
    "_key": "intern people analytics labcorp",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-17T03:54:23+00:00"
   },
   {
-   "id": "598f3a5d2088",
-   "title": "Intern - Segment Marketing Data Analyst at Micron Technology",
-   "url": "https://zapply.jobs/l/d/workday-micron-external-JR116851?s=gh-internships-2027",
+   "id": "1e6631f3f907",
+   "title": "Internship - Data Science & Analytics at Lumentum",
+   "url": "https://zapply.jobs/l/d/workday-lumentum-lite-20261771?s=gh-internships-2027",
    "source": "zapply",
-   "org": "Micron Technology",
-   "summary": "San Jose, CA",
+   "org": "Lumentum",
+   "summary": "USA - CA - San Jose",
    "type": "Internship",
    "degrees": [],
    "fields": [
@@ -18104,80 +18040,10 @@
      "Internship"
     ]
    ],
-   "_key": "intern segment marketing data analyst micron technology",
+   "_key": "internship data science analytics lumentum",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-17T03:54:23+00:00"
-  },
-  {
-   "id": "d83fefa3c3d5",
-   "title": "Intern - Data Science, SMAI at Micron Technology",
-   "url": "https://zapply.jobs/l/d/workday-micron-external-JR117444?s=gh-internships-2027",
-   "source": "zapply",
-   "org": "Micron Technology",
-   "summary": "Boise, ID - Main Site",
-   "type": "Internship",
-   "degrees": [],
-   "fields": [
-    "ai_ml",
-    "data_science",
-    "science"
-   ],
-   "funding": null,
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "International applicants",
-   "deadline": null,
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": true,
-   "published": "2026-11-21",
-   "prestige": false,
-   "score": 59,
-   "tier": "standard",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     50,
-     [
-      "ai_ml",
-      "data_science",
-      "science"
-     ]
-    ],
-    [
-     "type",
-     3,
-     "Internship"
-    ]
-   ],
-   "_key": "intern data science smai micron technology",
-   "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
-   "first_seen": "2026-11-16T19:36:54+00:00"
   },
   {
    "id": "6730537b1481",
@@ -18248,7 +18114,147 @@
    ],
    "_key": "sales excellence data analytics intern summer abb",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
+   "first_seen": "2026-11-16T19:36:54+00:00"
+  },
+  {
+   "id": "598f3a5d2088",
+   "title": "Intern - Segment Marketing Data Analyst at Micron Technology",
+   "url": "https://zapply.jobs/l/d/workday-micron-external-JR116851?s=gh-internships-2027",
+   "source": "zapply",
+   "org": "Micron Technology",
+   "summary": "San Jose, CA",
+   "type": "Internship",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "data_science",
+    "science"
+   ],
+   "funding": null,
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International applicants",
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": true,
+   "published": "2026-11-21",
+   "prestige": false,
+   "score": 59,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     50,
+     [
+      "ai_ml",
+      "data_science",
+      "science"
+     ]
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ]
+   ],
+   "_key": "intern segment marketing data analyst micron technology",
+   "also_on": [],
+   "last_seen": "2026-11-28T23:40:30+00:00",
+   "first_seen": "2026-11-17T03:54:23+00:00"
+  },
+  {
+   "id": "d83fefa3c3d5",
+   "title": "Intern - Data Science, SMAI at Micron Technology",
+   "url": "https://zapply.jobs/l/d/workday-micron-external-JR117444?s=gh-internships-2027",
+   "source": "zapply",
+   "org": "Micron Technology",
+   "summary": "Boise, ID - Main Site",
+   "type": "Internship",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "data_science",
+    "science"
+   ],
+   "funding": null,
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International applicants",
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": true,
+   "published": "2026-11-21",
+   "prestige": false,
+   "score": 59,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     50,
+     [
+      "ai_ml",
+      "data_science",
+      "science"
+     ]
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ]
+   ],
+   "_key": "intern data science smai micron technology",
+   "also_on": [],
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-16T19:36:54+00:00"
   },
   {
@@ -18318,7 +18324,7 @@
    ],
    "_key": "ai engineer intern postman",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-14T01:26:54+00:00"
   },
   {
@@ -19077,7 +19083,7 @@
    ],
    "_key": "eth student summer research fellowship computer science",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-19T20:37:48+00:00"
   },
   {
@@ -19245,7 +19251,7 @@
    ],
    "_key": "fujian normal university csc scholarship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-24T02:12:34+00:00"
   },
   {
@@ -19328,7 +19334,7 @@
      "url": "https://admissions.oist.jp/oist-research-internship-program-description"
     }
    ],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -19399,7 +19405,7 @@
    ],
    "_key": "uiuc siebel school summer research",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -19470,7 +19476,7 @@
    ],
    "_key": "yale cs research internship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -19542,16 +19548,16 @@
    ],
    "_key": "summer intern software engineer av ai platform general motors",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-25T08:33:34+00:00"
   },
   {
-   "id": "8ddcfdf4fb15",
-   "title": "2027 Summer Intern - Software Engineering - 5815 at Shield AI",
-   "url": "https://zapply.jobs/l/d/ashby-shield-f96617c2-a120-4b3b-844d-790fcda42503?s=gh-internships-2027",
+   "id": "644db81f3321",
+   "title": "Intern – AI-Agentic Embedded Software Development - Bothell, WA - Summer 2027 at Philips",
+   "url": "https://zapply.jobs/l/d/workday-philips-jobs-and-careers-594989?s=gh-internships-2027",
    "source": "zapply",
-   "org": "Shield AI",
-   "summary": "Dallas, TX, US",
+   "org": "Philips",
+   "summary": "Bothell, Washington, United States",
    "type": "Internship",
    "degrees": [],
    "fields": [
@@ -19587,7 +19593,7 @@
    "targets_me": false,
    "phd_level": false,
    "rolling": true,
-   "published": "2026-11-24",
+   "published": "2026-11-23",
    "prestige": false,
    "score": 58,
    "tier": "standard",
@@ -19612,9 +19618,79 @@
      "Internship"
     ]
    ],
-   "_key": "summer intern software engineering 5815 shield ai",
+   "_key": "intern ai agentic embedded software development bothell wa summer philips",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
+   "first_seen": "2026-11-24T02:12:34+00:00"
+  },
+  {
+   "id": "ec15467d319a",
+   "title": "AI Software Developer Engineer in Test Intern at Trimble",
+   "url": "https://zapply.jobs/l/d/workday-trimble-trimblecareers-R58210?s=gh-internships-2027",
+   "source": "zapply",
+   "org": "Trimble",
+   "summary": "OR, Lake Oswego",
+   "type": "Internship",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "computing",
+    "engineering"
+   ],
+   "funding": null,
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International applicants",
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": true,
+   "published": "2026-11-23",
+   "prestige": false,
+   "score": 58,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     49,
+     [
+      "ai_ml",
+      "computing",
+      "engineering"
+     ]
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ]
+   ],
+   "_key": "ai software developer engineer test intern trimble",
+   "also_on": [],
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-24T02:12:34+00:00"
   },
   {
@@ -19686,86 +19762,16 @@
    ],
    "_key": "summer intern software engineer lab automation genentech",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-24T02:12:34+00:00"
   },
   {
-   "id": "ec15467d319a",
-   "title": "AI Software Developer Engineer in Test Intern at Trimble",
-   "url": "https://zapply.jobs/l/d/workday-trimble-trimblecareers-R58210?s=gh-internships-2027",
+   "id": "8ddcfdf4fb15",
+   "title": "2027 Summer Intern - Software Engineering - 5815 at Shield AI",
+   "url": "https://zapply.jobs/l/d/ashby-shield-f96617c2-a120-4b3b-844d-790fcda42503?s=gh-internships-2027",
    "source": "zapply",
-   "org": "Trimble",
-   "summary": "OR, Lake Oswego",
-   "type": "Internship",
-   "degrees": [],
-   "fields": [
-    "ai_ml",
-    "computing",
-    "engineering"
-   ],
-   "funding": null,
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "International applicants",
-   "deadline": null,
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": true,
-   "published": "2026-11-23",
-   "prestige": false,
-   "score": 58,
-   "tier": "standard",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     49,
-     [
-      "ai_ml",
-      "computing",
-      "engineering"
-     ]
-    ],
-    [
-     "type",
-     3,
-     "Internship"
-    ]
-   ],
-   "_key": "ai software developer engineer test intern trimble",
-   "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
-   "first_seen": "2026-11-24T02:12:34+00:00"
-  },
-  {
-   "id": "644db81f3321",
-   "title": "Intern – AI-Agentic Embedded Software Development - Bothell, WA - Summer 2027 at Philips",
-   "url": "https://zapply.jobs/l/d/workday-philips-jobs-and-careers-594989?s=gh-internships-2027",
-   "source": "zapply",
-   "org": "Philips",
-   "summary": "Bothell, Washington, United States",
+   "org": "Shield AI",
+   "summary": "Dallas, TX, US",
    "type": "Internship",
    "degrees": [],
    "fields": [
@@ -19826,9 +19832,9 @@
      "Internship"
     ]
    ],
-   "_key": "intern ai agentic embedded software development bothell wa summer philips",
+   "_key": "summer intern software engineering 5815 shield ai",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-24T02:12:34+00:00"
   },
   {
@@ -19898,7 +19904,7 @@
    ],
    "_key": "systems engineering intern kilby labs texas instruments",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-20T11:39:32+00:00"
   },
   {
@@ -20347,7 +20353,7 @@
    ],
    "_key": "geneva academy scholarships switzerland",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-10T07:17:46+00:00"
   },
   {
@@ -20499,7 +20505,7 @@
    ],
    "_key": "microsoft datacenter academy it training hands on datacenter experience mentorship internships scholarships career opportunities",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00"
   },
   {
@@ -20869,7 +20875,7 @@
    ],
    "_key": "top 10 summer programs worldwide",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-16T06:29:34+00:00"
   },
   {
@@ -21096,7 +21102,7 @@
    ],
    "_key": "ai diffusion pathways agriculture apply six month ai agritech africa",
    "also_on": [],
-   "last_seen": "2026-11-28T07:48:01+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -21182,7 +21188,7 @@
    ],
    "_key": "zhejiang university csc scholarship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-12T11:09:19+00:00"
   },
   {
@@ -21328,7 +21334,7 @@
    ],
    "_key": "unesco ai technologies education digital learning artificial intelligence future education",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00"
   },
   {
@@ -21403,7 +21409,7 @@
    ],
    "_key": "luddy school informatics computing engineering global talent attraction",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -22226,7 +22232,7 @@
    ],
    "_key": "ada lovelace phd scholarship computational data science",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-27T01:44:11+00:00"
   },
   {
@@ -22320,7 +22326,7 @@
    ],
    "_key": "phd stockholm school economics study business administration sweden with research opportunities ai innovation entrepreneurship sustainability",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00"
   },
   {
@@ -22417,7 +22423,7 @@
      "url": "https://opportunitiesforyouth.org/2026/11/26/arua-early-career-research-fellowship-programme-2027-cohort-3-six-month-research-fellowship-for-african-researchers/"
     }
    ],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -22590,7 +22596,7 @@
    ],
    "_key": "mbzuai aspire ph d fellowship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -22679,7 +22685,7 @@
    ],
    "_key": "phd research intern generative ai nvidia",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-20T11:39:32+00:00"
   },
   {
@@ -22768,7 +22774,7 @@
    ],
    "_key": "phd research intern fundamental generative ai nvidia",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-20T11:39:32+00:00"
   },
   {
@@ -23250,7 +23256,7 @@
    ],
    "_key": "rockefeller university surf",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -23409,7 +23415,7 @@
    ],
    "_key": "550 kazakhstan government scholarships",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-27T12:19:19+00:00"
   },
   {
@@ -23488,7 +23494,7 @@
    ],
    "_key": "radboud university scholarship netherlands",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00"
   },
   {
@@ -23565,7 +23571,7 @@
    ],
    "_key": "technical marketing engineering intern digital biology scientific computing summer nvidia",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-21T11:01:11+00:00"
   },
   {
@@ -23632,7 +23638,7 @@
    ],
    "_key": "trail bits",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -23699,7 +23705,7 @@
    ],
    "_key": "coding it forward fellowship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -24253,7 +24259,7 @@
    ],
    "_key": "ohio state university summer research opportunities 6 000 stipend on campus housing travel support graduate research opportunities undergraduate students",
    "also_on": [],
-   "last_seen": "2026-11-28T07:48:01+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -24333,7 +24339,7 @@
    ],
    "_key": "heidelberg laureate forum germany",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00"
   },
   {
@@ -24414,7 +24420,7 @@
    ],
    "_key": "cmu lti language technology all summer internship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -24568,7 +24574,7 @@
    ],
    "_key": "netherlands government scholarship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-09T11:31:34+00:00"
   },
   {
@@ -25267,7 +25273,7 @@
    ],
    "_key": "who academy online courses enroll who training courses gain global health skills",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -25348,7 +25354,7 @@
    ],
    "_key": "thammasat university scholarship thailand",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-21T11:01:11+00:00"
   },
   {
@@ -25745,7 +25751,7 @@
    ],
    "_key": "university york natwest life sciences accelerator 12 week uk global life sciences businesses",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -25991,7 +25997,7 @@
    ],
    "_key": "cas anso scholarship china",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-20T11:39:32+00:00"
   },
   {
@@ -26133,7 +26139,7 @@
    ],
    "_key": "qatar government scholarships",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00"
   },
   {
@@ -26206,7 +26212,7 @@
    ],
    "_key": "spain government scholarships",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00"
   },
   {
@@ -26279,7 +26285,7 @@
    ],
    "_key": "saudi government scholarships",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00"
   },
   {
@@ -26352,7 +26358,7 @@
    ],
    "_key": "warwick statistics internship scheme university warwick",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -26499,7 +26505,7 @@
    ],
    "_key": "5 leadership programs usa",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-16T19:36:54+00:00"
   },
   {
@@ -26902,7 +26908,7 @@
    ],
    "_key": "infectious disease sciences summer scholar internship 8 week research clinical shadowing mentorship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -27161,7 +27167,7 @@
    ],
    "_key": "australian national university scholarships",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-18T11:41:42+00:00"
   },
   {
@@ -27242,7 +27248,7 @@
    ],
    "_key": "ume university scholarships sweden",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-01T06:28:37+00:00"
   },
   {
@@ -27315,7 +27321,7 @@
    ],
    "_key": "aapm global research mentorship fellowships",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -27377,7 +27383,7 @@
    ],
    "_key": "break through tech ai fellowship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -27455,7 +27461,7 @@
    ],
    "_key": "nasa caltech summer undergraduate research fellowship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -27533,7 +27539,7 @@
    ],
    "_key": "summer undergraduate research fellowship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -27611,7 +27617,7 @@
    ],
    "_key": "summer undergraduate research fellowship stanford university",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -27689,7 +27695,7 @@
    ],
    "_key": "max planck institute gravitational physics",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -27767,7 +27773,7 @@
    ],
    "_key": "research fellowship eth zurich",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-19T20:37:48+00:00"
   },
   {
@@ -27845,7 +27851,7 @@
    ],
    "_key": "cern summer student",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -27922,7 +27928,7 @@
    ],
    "_key": "insa iasc nasi srfp",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -28374,7 +28380,7 @@
    ],
    "_key": "mastercard foundation scholarship sciences po",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-06T10:53:29+00:00"
   },
   {
@@ -28657,7 +28663,7 @@
    ],
    "_key": "commonwealth shared scholarships uk",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T17:32:36+00:00"
   },
   {
@@ -28726,7 +28732,7 @@
    ],
    "_key": "erasmus mundus emle scholarship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-17T15:59:43+00:00"
   },
   {
@@ -28800,7 +28806,7 @@
    ],
    "_key": "erasmus mundus planthealth scholarship europe",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -29177,7 +29183,7 @@
    ],
    "_key": "erasmus mundus glocal scholarship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-01T06:28:37+00:00"
   },
   {
@@ -29396,7 +29402,7 @@
    ],
    "_key": "university twente scholarship netherlands",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-10T23:22:30+00:00"
   },
   {
@@ -29468,7 +29474,7 @@
    ],
    "_key": "university oxford ertegun scholarships uk",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-04T10:55:48+00:00"
   },
   {
@@ -29540,7 +29546,7 @@
    ],
    "_key": "weidenfeld hoffmann scholarships oxford university",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-11T17:08:07+00:00"
   },
   {
@@ -30184,7 +30190,7 @@
    ],
    "_key": "beijing government scholarship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-14T10:25:42+00:00"
   },
   {
@@ -30486,7 +30492,7 @@
    ],
    "_key": "flatiron institute pre doctoral",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -31212,7 +31218,7 @@
    ],
    "_key": "kaist undergraduate scholarship bachelor s degree south korea",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-09T11:31:34+00:00"
   },
   {
@@ -31454,7 +31460,7 @@
    ],
    "_key": "kyoto university amgen scholars japan",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-06T19:24:20+00:00"
   },
   {
@@ -31692,7 +31698,7 @@
    ],
    "_key": "dutch netherlands government scholarships",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00"
   },
   {
@@ -31764,7 +31770,7 @@
    ],
    "_key": "bi norwegian presidential scholarship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00"
   },
   {
@@ -31988,7 +31994,7 @@
    ],
    "_key": "amnesty international usa board directors mentorship an exclusive opportunity young human rights advocates to gain boardroom leadership experience",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -32154,7 +32160,7 @@
    ],
    "_key": "erasmus mundus joint master marine biotechnology scholarships tuition waivers international study opportunities",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -32223,7 +32229,7 @@
    ],
    "_key": "mit summer geometry initiative",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -32294,7 +32300,7 @@
    ],
    "_key": "washu international student research internship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -32368,7 +32374,7 @@
      "url": "https://vsrp.kaust.edu.sa/"
     }
    ],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -32811,7 +32817,7 @@
    ],
    "_key": "hainan university csc scholarship study china",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-07T17:45:05+00:00"
   },
   {
@@ -32884,7 +32890,7 @@
    ],
    "_key": "mauritius government scholarships",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-03T10:52:51+00:00"
   },
   {
@@ -32955,7 +32961,7 @@
    ],
    "_key": "university amsterdam excellence scholarship netherland",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-24T13:42:54+00:00"
   },
   {
@@ -33030,7 +33036,7 @@
    ],
    "_key": "university saskatchewan graduate scholarships canada",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-09T11:31:34+00:00"
   },
   {
@@ -33106,7 +33112,7 @@
    ],
    "_key": "vistec scholarship master s phd thailand",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T17:32:36+00:00"
   },
   {
@@ -33181,7 +33187,7 @@
    ],
    "_key": "hse university moscow computer science internships",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -33863,7 +33869,7 @@
    ],
    "_key": "jane street infocus",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -33927,7 +33933,7 @@
    ],
    "_key": "google lime",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -33991,7 +33997,7 @@
    ],
    "_key": "generation google scholars",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -34066,7 +34072,7 @@
    ],
    "_key": "international student research internship mckelvey school engineering",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -34141,7 +34147,7 @@
    ],
    "_key": "icts long term visiting students",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -34216,7 +34222,7 @@
    ],
    "_key": "unsw civil environmental engineering research internship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -34657,7 +34663,7 @@
    ],
    "_key": "friends pakistan fellowship apply a seven day leadership social impact scaling pakistan",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -34824,7 +34830,7 @@
    ],
    "_key": "university hamburg scholarships germany",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-31T08:35:02+00:00"
   },
   {
@@ -34895,7 +34901,7 @@
    ],
    "_key": "european investment bank careers explore international job opportunities salaries employee benefits how to apply",
    "also_on": [],
-   "last_seen": "2026-11-28T07:48:01+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -35110,7 +35116,7 @@
    ],
    "_key": "fatima fellowship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -35268,7 +35274,7 @@
    ],
    "_key": "university gothenburg axel adler scholarship sweden",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-01T06:28:37+00:00"
   },
   {
@@ -35339,7 +35345,7 @@
    ],
    "_key": "commonwealth fund grants funding opportunities to advance equitable high quality health care",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -35410,7 +35416,7 @@
    ],
    "_key": "who academy offers 400 online courses health workers worldwide more than 20 languages",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00"
   },
   {
@@ -35481,7 +35487,7 @@
    ],
    "_key": "nus soc summer research internship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -35545,7 +35551,7 @@
    ],
    "_key": "susa summer fellowship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -36501,7 +36507,7 @@
    ],
    "_key": "best summer programs japan",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-23T12:39:57+00:00"
   },
   {
@@ -36797,7 +36803,7 @@
    ],
    "_key": "google summer code",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -36870,7 +36876,7 @@
    ],
    "_key": "faculty engineering kasetsart university internship training research programs",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -36943,7 +36949,7 @@
    ],
    "_key": "unsw research internship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -37012,7 +37018,7 @@
    ],
    "_key": "ux research internship red hat",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -37463,7 +37469,7 @@
    ],
    "_key": "ellison scholars oxford university",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -37809,7 +37815,7 @@
    ],
    "_key": "mcw young leaders fellowship usa",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-19T11:40:03+00:00"
   },
   {
@@ -37876,7 +37882,7 @@
    ],
    "_key": "huaqiao university csc scholarship master s phd",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-14T10:25:42+00:00"
   },
   {
@@ -37940,7 +37946,7 @@
    ],
    "_key": "rest resilience fellowship germany",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-21T11:01:11+00:00"
   },
   {
@@ -38072,7 +38078,7 @@
    ],
    "_key": "anu vice chancellor scholarship australia",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-04T10:55:48+00:00"
   },
   {
@@ -38136,7 +38142,7 @@
    ],
    "_key": "humboldt residency germany",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-11T17:08:07+00:00"
   },
   {
@@ -38344,7 +38350,7 @@
    ],
    "_key": "npu president scholarship china",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-24T02:12:34+00:00"
   },
   {
@@ -38408,7 +38414,7 @@
    ],
    "_key": "reagan fascell democracy fellowship usa",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-04T19:45:13+00:00"
   },
   {
@@ -38488,7 +38494,7 @@
    ],
    "_key": "ucl epsrc landscape award uk phd studentship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T17:32:36+00:00"
   },
   {
@@ -38847,7 +38853,7 @@
    ],
    "_key": "dubai business associates",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-20T20:19:28+00:00"
   },
   {
@@ -38915,7 +38921,7 @@
    ],
    "_key": "wuhan university chinese government scholarship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-06T10:53:29+00:00"
   },
   {
@@ -39199,7 +39205,7 @@
    ],
    "_key": "university bern scholarships switzerland",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-27T12:19:19+00:00"
   },
   {
@@ -39262,7 +39268,7 @@
    ],
    "_key": "temple university merit scholarships",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-12T11:09:19+00:00"
   },
   {
@@ -39330,7 +39336,7 @@
    ],
    "_key": "university st gallen scholarships switzerland",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-10T07:17:46+00:00"
   },
   {
@@ -39397,7 +39403,7 @@
    ],
    "_key": "tongji university chinese government scholarship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-06T10:53:29+00:00"
   },
   {
@@ -39475,7 +39481,7 @@
    ],
    "_key": "maxsip",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -39553,7 +39559,7 @@
    ],
    "_key": "summer intern kupcinet getz international summer science school weizmann institute science",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -40965,7 +40971,7 @@
    ],
    "_key": "uc berkeley mastercard foundation scholars",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00"
   },
   {
@@ -41034,7 +41040,7 @@
    ],
    "_key": "caltech surf",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -41103,7 +41109,7 @@
    ],
    "_key": "summer research princeton university",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -41172,7 +41178,7 @@
    ],
    "_key": "e3 epfl",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -41247,7 +41253,7 @@
    ],
    "_key": "icts sn bhatt memorial excellence fellowship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -41607,7 +41613,7 @@
    ],
    "_key": "j pal africa policy manager firms livelihoods job kenya apply a senior economic development role",
    "also_on": [],
-   "last_seen": "2026-11-28T07:48:01+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -41847,7 +41853,7 @@
    ],
    "_key": "qatar university scholarship ms doctoral",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-08T06:00:28+00:00"
   },
   {
@@ -41913,7 +41919,7 @@
    ],
    "_key": "global management tokyo japan",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-16T19:36:54+00:00"
   },
   {
@@ -42203,7 +42209,7 @@
    ],
    "_key": "undp online volunteer opportunity 100 digital advocates wanted to fight gender based violence cameroon apply this 12 week international volunteer assignment",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00"
   },
   {
@@ -42399,7 +42405,7 @@
    ],
    "_key": "asu summer research initiative",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -42469,7 +42475,7 @@
    ],
    "_key": "pulitzer center gender equality grant funding investigative journalism projects promoting women s rights gender empowerment worldwide",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -42977,7 +42983,7 @@
    ],
    "_key": "dubai government ai course with certificate",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-08T13:24:37+00:00"
   },
   {
@@ -43124,7 +43130,7 @@
    ],
    "_key": "unfpa social media consultant influencer engagement apply an 11 month communications consultancy new york",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -43431,7 +43437,7 @@
    ],
    "_key": "ivisp hkust",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -44875,7 +44881,7 @@
    ],
    "_key": "un global youth network human rights join a worldwide network share your views on human rights cities",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -44944,7 +44950,7 @@
    ],
    "_key": "uc berkeley amgen scholars",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -45624,7 +45630,7 @@
    ],
    "_key": "yseali professional exchange usa",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-12T19:54:39+00:00"
   },
   {
@@ -45958,7 +45964,7 @@
    ],
    "_key": "bristol university think big scholarships uk",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-03T10:52:51+00:00"
   },
   {
@@ -46498,7 +46504,7 @@
    ],
    "_key": "daad rise germany",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -46772,7 +46778,7 @@
    ],
    "_key": "daad rise worldwide",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -46830,7 +46836,7 @@
    ],
    "_key": "outreachy",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -46888,7 +46894,7 @@
    ],
    "_key": "bellingcat tech fellow",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -46961,7 +46967,7 @@
    ],
    "_key": "space astronomy summer space telescope science institute",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -47309,7 +47315,7 @@
    ],
    "_key": "united nations journalism fellowship qatar",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-06T19:24:20+00:00"
   },
   {
@@ -47811,7 +47817,7 @@
    ],
    "_key": "doha institute graduate studies scholarship qatar",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -48416,7 +48422,7 @@
    ],
    "_key": "lpi summer intern planetary science",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -48489,7 +48495,7 @@
    ],
    "_key": "faculty engineering king mongkut university north bangkok exchange internship programs",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -49363,7 +49369,7 @@
    ],
    "_key": "vital strategies vision access jobs regional deputy directors africa asia global director opportunities",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00"
   },
   {
@@ -49430,7 +49436,7 @@
    ],
    "_key": "predoc org research assistant opportunities",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -49494,7 +49500,7 @@
    ],
    "_key": "santa fe institute summer research experience",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -49558,7 +49564,7 @@
    ],
    "_key": "global research experience advanced technologies uc davis",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -49622,7 +49628,7 @@
    ],
    "_key": "ict summer research",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -49686,7 +49692,7 @@
    ],
    "_key": "summer research opportunities purdue university",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -49750,7 +49756,7 @@
    ],
    "_key": "ipam ucla",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -49814,7 +49820,7 @@
    ],
    "_key": "university alberta research experience",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -49878,7 +49884,7 @@
    ],
    "_key": "hzdr dresden summer student",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -49942,7 +49948,7 @@
    ],
    "_key": "urop international rwth aachen",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -50006,7 +50012,7 @@
    ],
    "_key": "visual geometry group",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -50070,7 +50076,7 @@
    ],
    "_key": "swissnex",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -50134,7 +50140,7 @@
    ],
    "_key": "sabanc niversitesi pure summer research",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -50198,7 +50204,7 @@
    ],
    "_key": "zye niversitesi undergraduate research summer internship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -50262,7 +50268,7 @@
    ],
    "_key": "nims",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -50326,7 +50332,7 @@
    ],
    "_key": "teep asia",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -50390,7 +50396,7 @@
    ],
    "_key": "surp cuhk",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -50454,7 +50460,7 @@
    ],
    "_key": "surp",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -50661,7 +50667,7 @@
    ],
    "_key": "unicef canada youth advocacy young people aged 13 24",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -50737,7 +50743,7 @@
    ],
    "_key": "ku leuven phd economics phd position belgium with a monthly stipend least 2 750",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00"
   },
   {
@@ -51016,7 +51022,7 @@
    ],
    "_key": "university gothenburg opens up to six phd positions economics sweden",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -51091,7 +51097,7 @@
    ],
    "_key": "visiting fellowship berlin germany network humanitarian research recruiting two policy research fellows cha",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00"
   },
   {
@@ -51305,7 +51311,7 @@
    ],
    "_key": "qatar university scholarships qatar",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-22T11:24:33+00:00"
   },
   {
@@ -51438,7 +51444,7 @@
    ],
    "_key": "television academy foundation summer internships opportunities television industry",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -51651,7 +51657,7 @@
    ],
    "_key": "singapore government scholarships",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00"
   },
   {
@@ -52201,7 +52207,7 @@
    ],
    "_key": "sara davies young entrepreneurs academy win a 1 000 business development bursary expert coaching six months mentoring uk",
    "also_on": [],
-   "last_seen": "2026-11-28T07:48:01+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -52342,7 +52348,7 @@
    ],
    "_key": "harry frank guggenheim african fellow awards",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T17:32:36+00:00"
   },
   {
@@ -52693,7 +52699,7 @@
    ],
    "_key": "master global challenges netherlands with scholarships up to 6 200 east african professionals",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00"
   },
   {
@@ -53655,7 +53661,7 @@
    ],
    "_key": "women s world banking spring summer leadership training programs internships remote graduate student opportunities",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -53737,7 +53743,7 @@
    ],
    "_key": "queensland university technology scholarships australia",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-27T12:19:19+00:00"
   },
   {
@@ -53797,7 +53803,7 @@
    ],
    "_key": "hackny fellowship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -53861,7 +53867,7 @@
    ],
    "_key": "dssgx uk summer fellowship university warwick",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -53921,7 +53927,7 @@
    ],
    "_key": "amgen scholars",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -54424,7 +54430,7 @@
    ],
    "_key": "igc expression interest submit your research ideas upcoming international growth centre funding opportunities",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00"
   },
   {
@@ -54482,7 +54488,7 @@
    ],
    "_key": "jane street insight",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -54748,7 +54754,7 @@
    ],
    "_key": "dot climate innovation bootcamp 9 day online training young climate innovators to scale their environmental impact",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00"
   },
   {
@@ -54806,7 +54812,7 @@
    ],
    "_key": "begin your humanitarian career geneva inside icrc global affairs associate traineeship",
    "also_on": [],
-   "last_seen": "2026-11-28T07:48:01+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -55007,7 +55013,7 @@
    ],
    "_key": "air writing mentorship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -56297,7 +56303,7 @@
    ],
    "_key": "global fund children northern ireland boys young men initiative join youth steering group receive 750",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -56560,7 +56566,7 @@
    ],
    "_key": "africa eu space partnership business innovation 20 000 funding expert mentorship business growth opportunities african earth observation startups smes",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00"
   },
   {
@@ -56766,7 +56772,7 @@
    ],
    "_key": "oecd internship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -56830,7 +56836,7 @@
    ],
    "_key": "hennge global internship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -56894,7 +56900,7 @@
    ],
    "_key": "internet initiative japan internship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -56958,7 +56964,7 @@
    ],
    "_key": "gist global internship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -57022,7 +57028,7 @@
    ],
    "_key": "itri global internship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -57086,7 +57092,7 @@
    ],
    "_key": "teep internship taiwan",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -57150,7 +57156,7 @@
    ],
    "_key": "institut teknologi sepuluh nopember lab based internship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -57654,7 +57660,7 @@
    ],
    "_key": "commonwealth youth council executive elections online nominations youth leadership positions",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00"
   },
   {
@@ -57707,7 +57713,7 @@
    ],
    "_key": "jane street focus",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -58111,7 +58117,7 @@
    ],
    "_key": "unv training designers training facilitators roster apply a three year united nations individual consultancy home based opportunity worldwide",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -58281,7 +58287,7 @@
    ],
    "_key": "eastern partnership civil society fellowship",
    "also_on": [],
-   "last_seen": "2026-11-28T07:48:01+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -58458,7 +58464,7 @@
    ],
    "_key": "ecosoc youth forum virtual briefing how youth networks stakeholders can get involved contribute",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T07:48:01+00:00"
   },
   {
@@ -58569,7 +58575,7 @@
    ],
    "_key": "ida b wells society investigative reporting fellowship journalists seeking advanced investigative reporting training",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00"
   },
   {
@@ -58872,7 +58878,7 @@
    ],
    "_key": "year up",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -58925,7 +58931,7 @@
    ],
    "_key": "impact labs fellowship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -58978,7 +58984,7 @@
    ],
    "_key": "neo scholar",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59031,7 +59037,7 @@
    ],
    "_key": "emma bowen foundation fellowship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59084,7 +59090,7 @@
    ],
    "_key": "inroads",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59137,7 +59143,7 @@
    ],
    "_key": "8vc fellowship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59190,7 +59196,7 @@
    ],
    "_key": "kleiner perkins fellows",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59243,7 +59249,7 @@
    ],
    "_key": "ggv nextgen fellowship",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59296,7 +59302,7 @@
    ],
    "_key": "yes internships",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59349,7 +59355,7 @@
    ],
    "_key": "code2040 fellows",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59402,7 +59408,7 @@
    ],
    "_key": "hack diversity",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -60252,7 +60258,7 @@
    ],
    "_key": "fulbright uk summer institutes",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T17:32:36+00:00"
   },
   {
@@ -60914,7 +60920,7 @@
    ],
    "_key": "ghent university doctoral scholarship global south candidates",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-28T17:32:36+00:00"
   },
   {
@@ -61194,7 +61200,7 @@
    ],
    "_key": "university michigan seas phd environment sustainability",
    "also_on": [],
-   "last_seen": "2026-11-28T17:32:36+00:00",
+   "last_seen": "2026-11-28T23:40:30+00:00",
    "first_seen": "2026-11-01T06:28:37+00:00"
   },
   {
