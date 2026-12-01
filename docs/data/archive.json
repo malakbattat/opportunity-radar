@@ -1,7 +1,2880 @@
 {
- "generated_at": "2026-11-30T22:35:34+00:00",
- "count": 267,
+ "generated_at": "2026-12-01T16:05:00+00:00",
+ "count": 303,
  "items": [
+  {
+   "id": "12f00a7b97a3",
+   "title": "Helmut Veith Stipend Scholarships In Austria 2027 (Fully Funded)",
+   "url": "https://opportunityportal.info/helmut-veith-stipend/",
+   "source": "opportunityportal",
+   "org": null,
+   "summary": "Are you a computer science graduate seeking a fully funded master’s scholarship in Europe? The Helmut Veith Stipend 2027 at TU Wien, Austria’s premier technical university, offers €7,000 per year, tuition waiver, and a vibrant research environment for up to…",
+   "type": "Scholarship",
+   "degrees": [
+    "bachelor",
+    "masters"
+   ],
+   "fields": [
+    "computing",
+    "ai_ml",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "Austria",
+   "countries": [
+    "Austria"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": "required",
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": true,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-09-13",
+   "prestige": false,
+   "score": 78,
+   "tier": "top",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     34,
+     [
+      "computing",
+      "ai_ml",
+      "science"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ],
+    [
+     "women",
+     5,
+     null
+    ]
+   ],
+   "_key": "helmut veith stipend scholarships austria",
+   "also_on": [],
+   "last_seen": "2026-12-01T16:05:00+00:00",
+   "first_seen": "2026-10-30T22:10:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "69aa16f37f26",
+   "title": "RESCO Erasmus Mundus Scholarship 2027 (Fully Funded)",
+   "url": "https://scholarshipscorner.website/resco-erasmus-mundus-scholarship/",
+   "source": "scholarshipscorner",
+   "org": null,
+   "summary": "The RESCO Erasmus Mundus Scholarship 2027 is an interesting two-year joint international degree program. The fully funded scholarship is designed to connect renewable energy technologies and sustainable building design. It will develop a new approach for…",
+   "type": "Scholarship",
+   "degrees": [
+    "masters"
+   ],
+   "fields": [
+    "engineering",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": "open",
+   "eligibility_note": "international students",
+   "deadline": "2026-11-16",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": "required",
+   "english_min": 6.5,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-01",
+   "prestige": true,
+   "score": 63,
+   "tier": "high",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     14,
+     [
+      "engineering",
+      "science"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "Erasmus Mundus"
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ]
+   ],
+   "_key": "resco erasmus mundus scholarship",
+   "also_on": [
+    {
+     "source": "opportunityportal",
+     "url": "https://opportunityportal.info/erasmus-mundus-joint-master-resco-scholarships/"
+    }
+   ],
+   "last_seen": "2026-12-01T16:05:00+00:00",
+   "first_seen": "2026-12-01T16:05:00+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-16",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "9f5375884531",
+   "title": "University of Westminster Scholarships 2027 In UK (Fully Funded)",
+   "url": "https://opportunityportal.info/university-of-westminster-scholarships-2026/",
+   "source": "opportunityportal",
+   "org": null,
+   "summary": "Are you ready to study in the UK for free at a top-ranked university in London? The University of Westminster Scholarships in the UK offer a fully funded opportunity for international students to pursue Undergraduate and Postgraduate degrees without financial…",
+   "type": "Scholarship",
+   "degrees": [
+    "bachelor",
+    "masters",
+    "phd"
+   ],
+   "fields": [
+    "ai_ml"
+   ],
+   "funding": "fully_funded",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "international students",
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": "high",
+   "gpa_note": "academic excellence",
+   "for_women": true,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-09-16",
+   "prestige": false,
+   "score": 62,
+   "tier": "high",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     18,
+     [
+      "ai_ml"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ],
+    [
+     "women",
+     5,
+     null
+    ]
+   ],
+   "_key": "university westminster scholarships uk",
+   "also_on": [],
+   "last_seen": "2026-12-01T16:05:00+00:00",
+   "first_seen": "2026-11-03T10:52:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "7cc13d338f9f",
+   "title": "Mastercard Foundation Scholarship at Sciences Po (Fully Funded)",
+   "url": "https://opportunityportal.info/mastercard-foundation-scholarship-at-sciences-po/",
+   "source": "opportunityportal",
+   "org": null,
+   "summary": "Are you an African student with outstanding academic achievements and strong leadership potential? Do you dream of studying in France at a world-class institution but face financial barriers? The Mastercard Foundation Scholars Program at Sciences Po offers…",
+   "type": "Scholarship",
+   "degrees": [
+    "masters"
+   ],
+   "fields": [],
+   "funding": "fully_funded",
+   "country": "France",
+   "countries": [
+    "France"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": "high",
+   "gpa_note": "outstanding academic achievements",
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-06",
+   "prestige": true,
+   "score": 49,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "Mastercard Foundation"
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ]
+   ],
+   "_key": "mastercard foundation scholarship sciences po",
+   "also_on": [],
+   "last_seen": "2026-12-01T16:05:00+00:00",
+   "first_seen": "2026-11-06T10:53:29+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": null
+  },
+  {
+   "id": "d05bac5a39c5",
+   "title": "Yenching Academy of Peking University Scholarship 2027 (Fully Funded)",
+   "url": "https://opportunityportal.info/yenching-academy-scholarship/",
+   "source": "opportunityportal",
+   "org": null,
+   "summary": "Applications are now open for the Yenching Academy Scholarship 2027 in China. The academy annually selects around 120 new students from Mainland China and abroad to study, live, and learn together at Peking University. Notably, international students make up…",
+   "type": "Course",
+   "degrees": [
+    "bachelor",
+    "masters"
+   ],
+   "fields": [],
+   "funding": "fully_funded",
+   "country": "China",
+   "countries": [
+    "China"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "international students",
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": "required",
+   "english_min": 7.0,
+   "gpa_level": "high",
+   "gpa_note": "outstanding academic record",
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-09-17",
+   "prestige": true,
+   "score": 49,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "Peking University"
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ]
+   ],
+   "_key": "yenching academy peking university scholarship",
+   "also_on": [],
+   "last_seen": "2026-12-01T16:05:00+00:00",
+   "first_seen": "2026-10-30T22:10:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "40fdac134b2e",
+   "title": "Yenching Academy Scholarship in China 2027 | Fully Funded",
+   "url": "https://scholarshipscorner.website/yenching-academy-scholarship-in-china/",
+   "source": "scholarshipscorner",
+   "org": null,
+   "summary": "Yenching Academy Scholarship 2027 in China invites graduates from all around the globe to continue their master’s degree program on a fully-funded scholarship program. The students who demonstrate excellent academic, as well as and extracurricular records…",
+   "type": "Course",
+   "degrees": [
+    "masters"
+   ],
+   "fields": [],
+   "funding": "fully_funded",
+   "country": "China",
+   "countries": [
+    "China"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "international students",
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": "high",
+   "gpa_note": "excellent academic record",
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-09-04",
+   "prestige": true,
+   "score": 49,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "Peking University"
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ]
+   ],
+   "_key": "yenching academy scholarship china",
+   "also_on": [],
+   "last_seen": "2026-12-01T16:05:00+00:00",
+   "first_seen": "2026-10-30T22:10:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "a8af09042afd",
+   "title": "Youth Climate Justice Fund Operations Associate Job 2026: Apply for a Global Remote Opportunity with a $45,000 Annual Salary",
+   "url": "https://opportunitiesforyouth.org/2026/11/16/youth-climate-justice-fund-operations-associate-job-2026-apply-for-a-global-remote-opportunity-with-a-45000-annual-salary/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Are you an experienced operations, administration, finance coordination, or project support professional looking for an opportunity to contribute to global climate justice movements? The Youth Climate Justice Fund (YCJF) is recruiting an Operations Associate…",
+   "type": "Job",
+   "degrees": [],
+   "fields": [
+    "health"
+   ],
+   "funding": "paid",
+   "country": "Online",
+   "countries": [
+    "Online"
+   ],
+   "regions": [
+    "Online"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": true,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-16",
+   "prestige": false,
+   "score": 44,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     9,
+     [
+      "health"
+     ]
+    ],
+    [
+     "paid",
+     16,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ],
+    [
+     "women",
+     5,
+     null
+    ]
+   ],
+   "_key": "youth climate justice fund operations associate job apply a global remote opportunity with a 45 000 annual salary",
+   "also_on": [],
+   "last_seen": "2026-12-01T16:05:00+00:00",
+   "first_seen": "2026-11-16T19:36:54+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": null,
+   "reopens_intake": null
+  },
+  {
+   "id": "5080fac33b9c",
+   "title": "FLEX Global Abroad 2027–28 | Fully Funded High School Exchange Program",
+   "url": "https://scholarshipscorner.website/flex-global-abroad-exchange-program/",
+   "source": "scholarshipscorner",
+   "org": null,
+   "summary": "Are you a U.S. high school student looking for a fully funded study abroad program? Applications are open for the FLEX Global Abroad Program 2027–28. This high school exchange program offers American students the chance to study abroad for 10 months. Selected…",
+   "type": "Exchange",
+   "degrees": [
+    "bachelor"
+   ],
+   "fields": [],
+   "funding": "fully_funded",
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-ay"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-10-12",
+   "prestige": false,
+   "score": 39,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "current_undergrad",
+     8,
+     null
+    ]
+   ],
+   "_key": "flex global abroad",
+   "also_on": [],
+   "last_seen": "2026-12-01T16:05:00+00:00",
+   "first_seen": "2026-10-30T22:10:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027-ay"
+  },
+  {
+   "id": "8c92013d25a8",
+   "title": "ifa Research Programme 2026: €9,000 Research Opportunity on Culture and Foreign Policy – Apply by 30 November 2026",
+   "url": "https://opportunitiesforyouth.org/2026/11/15/ifa-research-programme-2026-e9000-research-opportunity-on-culture-and-foreign-policy-apply-by-30-november-2026/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Institute for Foreign Cultural Relations (ifa), also known as Institut für Auslandsbeziehungen, is inviting applications from qualified researchers, academics, and experts for its 2026 Research Programme on Culture and Foreign Policy. This research…",
+   "type": "Research",
+   "degrees": [
+    "masters"
+   ],
+   "fields": [],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-15",
+   "prestige": false,
+   "score": 36,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ],
+    [
+     "type",
+     14,
+     "Research"
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "ifa research 9 000 research opportunity on culture foreign policy apply by 30 november",
+   "also_on": [],
+   "last_seen": "2026-12-01T16:05:00+00:00",
+   "first_seen": "2026-11-15T16:22:01+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "09e3dfa32c59",
+   "title": "Rise Up Together Leadership and Advocacy Accelerator 2027 in South Africa: Applications Open for 25 Gender Justice Leaders with Access to Up to $17,000 in Project Funding",
+   "url": "https://opportunitiesforyouth.org/2026/11/16/call-for-applications-rise-up-together-launches-leadership-and-advocacy-accelerator-in-south-africa-2026/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Are you a community leader, gender justice advocate, nonprofit professional or social change champion working to improve the lives of women, girls and gender-diverse people in South Africa? The Rise Up Together Leadership and Advocacy Accelerator 2027 is…",
+   "type": "Research",
+   "degrees": [],
+   "fields": [
+    "health"
+   ],
+   "funding": null,
+   "country": "South Africa",
+   "countries": [
+    "South Africa"
+   ],
+   "regions": [
+    "Sub-Saharan Africa"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": true,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-16",
+   "prestige": false,
+   "score": 34,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     9,
+     [
+      "health"
+     ]
+    ],
+    [
+     "type",
+     14,
+     "Research"
+    ],
+    [
+     "women",
+     5,
+     null
+    ]
+   ],
+   "_key": "rise up together leadership advocacy accelerator south africa 25 gender justice leaders with access to up to 17 000 project funding",
+   "also_on": [],
+   "last_seen": "2026-12-01T16:05:00+00:00",
+   "first_seen": "2026-11-18T00:57:33+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "5239a6cd6355",
+   "title": "FAO Innovation Beyond the Buzzword Video Challenge 2026: Global Opportunity for Students, Young Professionals and Creatives to Showcase Agrifood Innovation",
+   "url": "https://opportunitiesforyouth.org/2026/11/16/fao-innovation-beyond-the-buzzword-video-challenge-2026-global-opportunity-for-students-young-professionals-and-creatives-to-showcase-agrifood-innovation/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Food and Agriculture Organization of the United Nations (FAO), through its Office of Innovation, is inviting students, young professionals, and creative individuals from around the world to participate in the Innovation Beyond the Buzzword Video…",
+   "type": "Competition",
+   "degrees": [],
+   "fields": [
+    "ai_ml"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-16",
+   "prestige": false,
+   "score": 32,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     18,
+     [
+      "ai_ml"
+     ]
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "fao innovation beyond buzzword video challenge global opportunity students young professionals creatives to showcase agrifood innovation",
+   "also_on": [],
+   "last_seen": "2026-12-01T16:05:00+00:00",
+   "first_seen": "2026-11-16T19:36:54+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "94b3364bd160",
+   "title": "United Nations Journalism Fellowship 2027 in Qatar (Fully Funded)",
+   "url": "https://scholarshipscorner.website/united-nations-journalism-fellowship/",
+   "source": "scholarshipscorner",
+   "org": null,
+   "summary": "Call for applications for the United Nations Journalism Fellowship 2027 in Qatar. It is an exciting opportunity for journalists from Least Developed Countries. Participants will attend and cover the 2027 Midterm Review of the Doha Program of Action. The event…",
+   "type": "Fellowship",
+   "degrees": [],
+   "fields": [],
+   "funding": "fully_funded",
+   "country": "Qatar",
+   "countries": [
+    "Qatar"
+   ],
+   "regions": [
+    "Middle East & North Africa"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-06",
+   "prestige": false,
+   "score": 29,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "off_topic",
+     -10,
+     null
+    ]
+   ],
+   "_key": "united nations journalism fellowship qatar",
+   "also_on": [],
+   "last_seen": "2026-12-01T16:05:00+00:00",
+   "first_seen": "2026-11-06T19:24:20+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "4fb2a1c5fb49",
+   "title": "Equality Now Is Recruiting for Five Remote Global Opportunities in Communications, Fundraising, Legal Equality and Digital Rights",
+   "url": "https://opportunitiesforyouth.org/2026/11/29/equality-now-is-recruiting-for-five-remote-global-opportunities-in-communications-fundraising-legal-equality-and-digital-rights/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Equality Now has announced five professional opportunities for individuals interested in advancing equality, strengthening justice systems, supporting inclusive leadership, and contributing to human rights-focused work. The organization is inviting…",
+   "type": "Job",
+   "degrees": [
+    "bachelor"
+   ],
+   "fields": [],
+   "funding": "paid",
+   "country": "Online",
+   "countries": [
+    "Online"
+   ],
+   "regions": [
+    "Online"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-01-12",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-29",
+   "prestige": false,
+   "score": 25,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "paid",
+     11,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "equality is recruiting five remote global opportunities communications fundraising legal equality digital rights",
+   "also_on": [],
+   "last_seen": "2026-12-01T16:05:00+00:00",
+   "first_seen": "2026-12-01T16:05:00+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": null,
+   "reopens_intake": null
+  },
+  {
+   "id": "551afa57fb3d",
+   "title": "Aspen CE Madeleine K. Albright Leadership Award 2026: Recognizing Young Emerging Leaders Driving Positive Social Change in Central Europe",
+   "url": "https://opportunitiesforyouth.org/2026/11/19/aspen-ce-madeleine-k-albright-leadership-award-2026-recognizing-young-emerging-leaders-driving-positive-social-change-in-central-europe/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Aspen CE Madeleine K. Albright Leadership Award is an annual recognition presented by the Aspen Institute Central Europe (Aspen Institute CE) to young and emerging professionals who have demonstrated exceptional leadership, social responsibility, and…",
+   "type": "Competition",
+   "degrees": [],
+   "fields": [
+    "science"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-19",
+   "prestige": false,
+   "score": 12,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     6,
+     [
+      "science"
+     ]
+    ]
+   ],
+   "_key": "aspen ce madeleine k albright leadership award recognizing young emerging leaders driving positive social change central europe",
+   "also_on": [],
+   "last_seen": "2026-12-01T16:05:00+00:00",
+   "first_seen": "2026-11-19T20:37:48+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "50a783122953",
+   "title": "EDSAFE AI Fellowships 2027: Applications Open Worldwide for the Fully Funded 12-Month AI in Education Leadership Programme",
+   "url": "https://opportunitiesforyouth.org/2026/11/05/edsafe-ai-fellowships-2027-applications-open-worldwide-for-the-fully-funded-12-month-ai-in-education-leadership-programme/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The rapid development of Artificial Intelligence (AI) is transforming education systems, changing how students learn, how teachers deliver instruction, and how educational institutions approach teaching, assessment and decision-making. As AI becomes…",
+   "type": "Fellowship",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "data_science",
+    "computing",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": "open",
+   "eligibility_note": "Worldwide",
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": true,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-05",
+   "prestige": false,
+   "score": 100,
+   "tier": "top",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     48,
+     [
+      "ai_ml",
+      "data_science",
+      "computing"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ],
+    [
+     "women",
+     5,
+     null
+    ]
+   ],
+   "_key": "edsafe ai fellowships worldwide 12 month ai education leadership",
+   "also_on": [],
+   "last_seen": "2026-11-17T03:54:23+00:00",
+   "first_seen": "2026-11-05T19:57:28+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "bbc59e04362e",
+   "title": "ETH Zurich Excellence Scholarship (ESOP) 2027–2028 in Switzerland: Fully Funded Master’s Scholarship for International Students – CHF 13,500 Per Semester",
+   "url": "https://opportunitiesforyouth.org/2026/11/09/eth-zurich-excellence-scholarship-esop-2027-2028-in-switzerland-fully-funded-masters-scholarship-for-international-students-chf-13500-per-semester/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Are you an outstanding undergraduate student aspiring to pursue a fully funded Master’s degree at one of the world’s leading universities? The ETH Zurich Excellence Scholarship & Opportunity Programme (ESOP) 2027–2028 offers an exceptional opportunity for…",
+   "type": "Scholarship",
+   "degrees": [
+    "masters"
+   ],
+   "fields": [
+    "engineering",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "Switzerland",
+   "countries": [
+    "Switzerland"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International Students",
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-ay"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": "high",
+   "gpa_note": "exceptional academic performance",
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-09",
+   "prestige": true,
+   "score": 65,
+   "tier": "high",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     8,
+     [
+      "engineering",
+      "science"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "ETH Zurich"
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "eth zurich excellence scholarship switzerland master s scholarship chf 13 500 per semester",
+   "also_on": [],
+   "last_seen": "2026-11-22T11:24:33+00:00",
+   "first_seen": "2026-11-09T22:21:44+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027-ay"
+  },
+  {
+   "id": "f21f4e8c9f0e",
+   "title": "Hurford Youth Fellows Program 2027 in the USA | Fully Funded Fellowship for Young Leaders Worldwide",
+   "url": "https://opportunitiesforyouth.org/2026/10/29/2026-global-democracy-fellowship-fully-funded-leadership-program/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The 2027 Hurford Youth Fellows Program invites emerging youth leaders from around the world to undertake a four-month fellowship in Washington, D.C., USA. Organised by the International Forum for Democratic Studies at the National Endowment for Democracy…",
+   "type": "Fellowship",
+   "degrees": [],
+   "fields": [
+    "ai_ml"
+   ],
+   "funding": "fully_funded",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "Worldwide",
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-10-29",
+   "prestige": false,
+   "score": 65,
+   "tier": "high",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     18,
+     [
+      "ai_ml"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "hurford youth fellows usa",
+   "also_on": [],
+   "last_seen": "2026-11-10T07:17:46+00:00",
+   "first_seen": "2026-10-30T22:10:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "09f4462afb7b",
+   "title": "JIAS Writing Fellowship 2027 in South Africa: Two-Month Residential Research and Writing Fellowship with Accommodation, Meals and Monthly Stipend",
+   "url": "https://opportunitiesforyouth.org/2026/11/09/jias-writing-fellowship-2027-in-south-africa-two-month-residential-research-and-writing-fellowship-with-accommodation-meals-and-monthly-stipend/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Johannesburg Institute for Advanced Study (JIAS) Writing Fellowship 2027 is inviting applications from scholars, researchers, academics, writers, and professionals seeking dedicated time and an intellectually stimulating environment to advance substantial…",
+   "type": "Fellowship",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "health",
+    "engineering",
+    "science"
+   ],
+   "funding": "paid",
+   "country": "South Africa",
+   "countries": [
+    "South Africa"
+   ],
+   "regions": [
+    "Sub-Saharan Africa"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-09",
+   "prestige": false,
+   "score": 63,
+   "tier": "high",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     25,
+     [
+      "ai_ml",
+      "health",
+      "engineering"
+     ]
+    ],
+    [
+     "paid",
+     16,
+     null
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "jias writing fellowship south africa two month residential research writing fellowship with accommodation meals monthly stipend",
+   "also_on": [],
+   "last_seen": "2026-11-22T11:24:33+00:00",
+   "first_seen": "2026-11-09T22:21:44+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "3b5b9168f783",
+   "title": "International Student Scholarship (ISS) at UIN Maulana Malik Ibrahim Malang",
+   "url": "https://www.scholarshipsads.com/international-student-scholarship-uin-malang",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "International Student Scholarship (ISS) at UIN Maulana Malik Ibrahim Malang Full tuition fee Masters, PhD, Bachelor Chemistry, Islamic Studies, Psychology, Civil Engineering, Mathematics, Physics +29 More , Biology, Accounting, Management, English Literature…",
+   "type": "Scholarship",
+   "degrees": [
+    "bachelor",
+    "masters",
+    "phd"
+   ],
+   "fields": [
+    "computing",
+    "biomed",
+    "engineering",
+    "science"
+   ],
+   "funding": "partial",
+   "country": "Indonesia",
+   "countries": [
+    "Indonesia"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International Students",
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": null,
+   "prestige": false,
+   "score": 59,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     39,
+     [
+      "computing",
+      "biomed",
+      "engineering"
+     ]
+    ],
+    [
+     "partial",
+     6,
+     null
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ]
+   ],
+   "_key": "international student scholarship uin maulana malik ibrahim malang",
+   "also_on": [],
+   "last_seen": "2026-11-20T20:19:28+00:00",
+   "first_seen": "2026-11-19T11:40:03+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": null
+  },
+  {
+   "id": "72aaef82b69d",
+   "title": "UN DPoA MTR Journalism Fellowship 2027: Fully Funded Journalism Opportunity for Journalists from 44 Least Developed Countries",
+   "url": "https://opportunitiesforyouth.org/2026/10/22/un-dpoa-mtr-journalism-fellowship-2027-fully-funded-journalism-opportunity-for-journalists-from-44-least-developed-countries/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The United Nations DPoA MTR Journalism Fellowship 2027 is a fully funded international journalism opportunity for professional journalists from the world’s 44 Least Developed Countries (LDCs). The fellowship will enable 10 selected journalists to travel to…",
+   "type": "Fellowship",
+   "degrees": [],
+   "fields": [
+    "health",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": "open",
+   "eligibility_note": "Developing Countries",
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-10-22",
+   "prestige": false,
+   "score": 58,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     11,
+     [
+      "health",
+      "science"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "un dpoa mtr journalism fellowship journalism opportunity journalists from 44 least developed countries",
+   "also_on": [],
+   "last_seen": "2026-11-03T10:52:51+00:00",
+   "first_seen": "2026-10-30T22:10:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "0b250c2e6e48",
+   "title": "Fully Funded UN Journalism Fellowship 2027 in Qatar: Travel Support for 10 Journalists to Cover the Doha Programme of Action Review",
+   "url": "https://opportunitiesforyouth.org/2026/10/27/fully-funded-un-journalism-fellowship-2027-in-qatar-travel-support-for-10-journalists-to-cover-the-doha-programme-of-action-review/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The United Nations is inviting applications for the 2027 DPoA MTR Journalism Fellowship, a fully funded opportunity for journalists from eligible Least Developed Countries (LDCs) to travel to Doha, Qatar, and report on the High-level Midterm Review of the…",
+   "type": "Fellowship",
+   "degrees": [],
+   "fields": [
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "Qatar",
+   "countries": [
+    "Qatar"
+   ],
+   "regions": [
+    "Middle East & North Africa"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "Developing Countries",
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-10-27",
+   "prestige": false,
+   "score": 53,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     6,
+     [
+      "science"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "un journalism fellowship qatar travel support 10 journalists to cover doha action review",
+   "also_on": [],
+   "last_seen": "2026-11-08T06:00:28+00:00",
+   "first_seen": "2026-10-30T22:10:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "76fb388d8211",
+   "title": "University of Vienna Faculty of Law Fellowship 2027: Research Fellowships in Austria with Monthly Funding of Up to €1,050",
+   "url": "https://opportunitiesforyouth.org/2026/11/04/university-of-vienna-faculty-of-law-fellowship-2027-research-fellowships-in-austria-with-monthly-funding-of-up-to-e1050/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The University of Vienna Faculty of Law Fellowship Programme for Summer Semester 2027 is inviting applications from international researchers interested in advancing their academic work in an international research environment in Austria. The programme offers…",
+   "type": "Research",
+   "degrees": [
+    "bachelor",
+    "phd",
+    "postdoc"
+   ],
+   "fields": [],
+   "funding": "paid",
+   "country": "Austria",
+   "countries": [
+    "Austria"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-spring"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-04",
+   "prestige": false,
+   "score": 50,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "paid",
+     16,
+     null
+    ],
+    [
+     "level",
+     2,
+     "phd"
+    ],
+    [
+     "type",
+     14,
+     "Research"
+    ],
+    [
+     "current_undergrad",
+     8,
+     null
+    ],
+    [
+     "final_year",
+     6,
+     null
+    ],
+    [
+     "off_topic",
+     -10,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "university vienna faculty law fellowship research fellowships austria with monthly funding up to 1 050",
+   "also_on": [],
+   "last_seen": "2026-11-16T06:29:34+00:00",
+   "first_seen": "2026-11-05T01:27:58+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027-spring"
+  },
+  {
+   "id": "cce7631ac2da",
+   "title": "UNICEF UK Sport Advisory Board Member 2026: Volunteer Opportunity for Leaders in Sport, Brands, and Digital Technology",
+   "url": "https://opportunitiesforyouth.org/2026/11/24/unicef-uk-sport-advisory-board-member-2026-volunteer-opportunity-for-leaders-in-sport-brands-and-digital-technology/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Introduction Are you an experienced professional in sport, sports agencies, brands, digital media or technology who wants to help make childhood safer and more fulfilling? UNICEF UK is inviting applications for three new members to join its Sport Advisory…",
+   "type": "Volunteering",
+   "degrees": [],
+   "fields": [
+    "ai_ml"
+   ],
+   "funding": "paid",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-24",
+   "prestige": true,
+   "score": 45,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     18,
+     [
+      "ai_ml"
+     ]
+    ],
+    [
+     "paid",
+     11,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "UNICEF"
+    ]
+   ],
+   "_key": "unicef uk sport advisory board member volunteer opportunity leaders sport brands digital technology",
+   "also_on": [],
+   "last_seen": "2026-11-30T08:33:21+00:00",
+   "first_seen": "2026-11-26T03:34:31+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": null,
+   "reopens_intake": null
+  },
+  {
+   "id": "8275623334bb",
+   "title": "World Food Forum Youth Policy Board 2027–2028: Applications Open for Young Leaders in Agriculture, Food Security and Sustainable Development",
+   "url": "https://opportunitiesforyouth.org/2026/10/22/call-for-applications-world-food-forum-youth-policy-board-2026-2027/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The World Food Forum (WFF) Youth Policy Board 2027–2028 is inviting applications from eligible young people interested in youth leadership, policy advocacy, agrifood systems, and sustainable development. The Youth Policy Board (YPB) plays a governance role…",
+   "type": "Conference",
+   "degrees": [
+    "bachelor"
+   ],
+   "fields": [
+    "ai_ml"
+   ],
+   "funding": "paid",
+   "country": null,
+   "countries": [],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-ay"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-10-22",
+   "prestige": false,
+   "score": 43,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     18,
+     [
+      "ai_ml"
+     ]
+    ],
+    [
+     "paid",
+     11,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "world food forum youth policy board young leaders agriculture food security sustainable development",
+   "also_on": [],
+   "last_seen": "2026-11-03T10:52:51+00:00",
+   "first_seen": "2026-10-30T22:10:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027-ay"
+  },
+  {
+   "id": "743fe75dca22",
+   "title": "Policy Center for the New South Mentorship Program 2027 in Morocco – Fully Supported Research Mentorship for Master’s Students",
+   "url": "https://opportunitiesforyouth.org/2026/11/12/policy-center-for-the-new-south-opens-applications-for-program-officer-partnerships-position-in-rabat-morocco/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Policy Center for the New South (PCNS) Mentorship Program 2027, launched in partnership with the Youth Policy Center (YPC), is inviting applications from eligible Master’s students residing in Morocco. This mentorship initiative provides an opportunity…",
+   "type": "Research",
+   "degrees": [
+    "masters"
+   ],
+   "fields": [],
+   "funding": null,
+   "country": "Morocco",
+   "countries": [
+    "Morocco"
+   ],
+   "regions": [
+    "Middle East & North Africa"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-12",
+   "prestige": false,
+   "score": 42,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ],
+    [
+     "type",
+     14,
+     "Research"
+    ],
+    [
+     "final_year",
+     6,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "policy center new south mentorship morocco fully supported research mentorship master s students",
+   "also_on": [],
+   "last_seen": "2026-11-28T07:48:01+00:00",
+   "first_seen": "2026-11-13T19:41:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "09f9a8e5fbd0",
+   "title": "Millennium Fellowship Class of 2027: Applications Open for Free United Nations-Affiliated Undergraduate Leadership Programme – Apply by November 30, 2026",
+   "url": "https://opportunitiesforyouth.org/2026/11/09/apply-for-the-millennium-fellowship-class-of-2024fully-funded/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Are you an undergraduate student passionate about social impact, community development and advancing the United Nations Sustainable Development Goals (SDGs)? Applications are now open for the Millennium Fellowship Class of 2027, a semester-long leadership…",
+   "type": "Fellowship",
+   "degrees": [
+    "bachelor"
+   ],
+   "fields": [
+    "health"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026",
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-09",
+   "prestige": false,
+   "score": 39,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     9,
+     [
+      "health"
+     ]
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "current_undergrad",
+     8,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "millennium fellowship class united nations affiliated undergraduate leadership apply by november 30",
+   "also_on": [],
+   "last_seen": "2026-11-19T11:40:03+00:00",
+   "first_seen": "2026-11-09T11:31:34+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "775d13d0329d",
+   "title": "United Nations in India Water Photography Contest 2026: Submit Your Best Water-Themed Photos for a Chance to Be Featured on UN Digital Platforms",
+   "url": "https://opportunitiesforyouth.org/2026/11/09/united-nations-in-india-water-photography-contest-2026-submit-your-best-water-themed-photos-for-a-chance-to-be-featured-on-un-digital-platforms/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Water is essential to human survival, public health, economic development and environmental sustainability. From the rivers that sustain communities to the water sources that support agriculture, livelihoods and ecosystems, access to clean and safe water…",
+   "type": "Competition",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "health"
+   ],
+   "funding": null,
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-09",
+   "prestige": false,
+   "score": 38,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     24,
+     [
+      "ai_ml",
+      "health"
+     ]
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "united nations india water photography contest submit your best water themed photos a chance to be featured on un digital platforms",
+   "also_on": [],
+   "last_seen": "2026-11-22T11:24:33+00:00",
+   "first_seen": "2026-11-09T22:21:44+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "2a965678a993",
+   "title": "Cleantech Challenge 2027: Apply for £40,000 in Prize Funding for Innovative Climate and Environmental Solutions",
+   "url": "https://opportunitiesforyouth.org/2026/11/11/cleantech-challenge-2027-apply-for-40000-in-prize-funding-for-innovative-climate-and-environmental-solutions/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Students from universities around the world are invited to apply for the Cleantech Challenge 2027, an international innovation opportunity designed to support students developing creative and practical solutions to climate change and environmental challenges…",
+   "type": "Competition",
+   "degrees": [
+    "bachelor",
+    "masters",
+    "phd"
+   ],
+   "fields": [
+    "health",
+    "engineering",
+    "science"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-11",
+   "prestige": false,
+   "score": 35,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     13,
+     [
+      "health",
+      "engineering",
+      "science"
+     ]
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "cleantech challenge apply 40 000 prize funding innovative climate environmental solutions",
+   "also_on": [],
+   "last_seen": "2026-11-28T07:48:01+00:00",
+   "first_seen": "2026-11-11T17:08:07+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "79a406e2a9cd",
+   "title": "Youth Climate Justice Fund Manager of People and Culture 2026: Fully Remote Global Job Opportunity Paying $65,000 USD Annually",
+   "url": "https://opportunitiesforyouth.org/2026/11/05/youth-climate-justice-fund-manager-of-people-and-culture-2026/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "LPYjJCF ypeople and culture manager The Youth Climate Justice Fund (YCJF) is inviting applications for the position of Manager of People and Culture, a full-time, fully remote global employment opportunity for experienced human resources and organizational…",
+   "type": "Job",
+   "degrees": [
+    "bachelor"
+   ],
+   "fields": [
+    "health"
+   ],
+   "funding": null,
+   "country": "Online",
+   "countries": [
+    "Online"
+   ],
+   "regions": [
+    "Online"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "worldwide",
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": true,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-05",
+   "prestige": false,
+   "score": 34,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     9,
+     [
+      "health"
+     ]
+    ],
+    [
+     "final_year",
+     6,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ],
+    [
+     "women",
+     5,
+     null
+    ]
+   ],
+   "_key": "youth climate justice fund manager people culture fully remote global job opportunity paying 65 000 usd annually",
+   "also_on": [],
+   "last_seen": "2026-11-17T03:54:23+00:00",
+   "first_seen": "2026-11-06T01:33:04+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": null,
+   "reopens_intake": null
+  },
+  {
+   "id": "52602a919d5f",
+   "title": "Stanton Nuclear Security Fellows Program 2027",
+   "url": "https://www.scholarshipsads.com/stanton-nuclear-security-fellows-program",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "Stanton Nuclear Security Fellows Program 2027 Fully Funded Hertie School Germany Fellowship, Post Doctorate International Relations, Physics, Engineering, Security, Laws, Nuclear policy International Students Germany Deadline: 30 Nov 2026",
+   "type": "Fellowship",
+   "degrees": [
+    "phd",
+    "postdoc"
+   ],
+   "fields": [
+    "engineering",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International Students",
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": true,
+   "rolling": false,
+   "published": null,
+   "prestige": false,
+   "score": 33,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     16,
+     [
+      "engineering",
+      "science"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "phd_only",
+     -22,
+     null
+    ]
+   ],
+   "_key": "stanton nuclear security fellows",
+   "also_on": [],
+   "last_seen": "2026-11-14T01:26:54+00:00",
+   "first_seen": "2026-11-13T19:41:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "caafa4ba44bc",
+   "title": "Stanford University GLAM Postdoctoral Fellowships 2027–2029: Earn $80,000 Annually with Additional Research Funding",
+   "url": "https://opportunitiesforyouth.org/2026/10/30/stanford-university-glam-postdoctoral-fellowships-2027-2029-earn-80000-annually-with-additional-research-funding/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Stanford University Geballe Laboratory for Advanced Materials (GLAM) Postdoctoral Fellowships 2027–2029 offer an exciting opportunity for early-career scientists to advance their research careers at one of the world’s leading research universities…",
+   "type": "Fellowship",
+   "degrees": [
+    "postdoc"
+   ],
+   "fields": [
+    "science"
+   ],
+   "funding": "paid",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-ay"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": true,
+   "rolling": false,
+   "published": "2026-10-30",
+   "prestige": true,
+   "score": 33,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     12,
+     [
+      "science"
+     ]
+    ],
+    [
+     "paid",
+     11,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "Stanford"
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "phd_only",
+     -22,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "stanford university glam postdoctoral fellowships earn 80 000 annually with additional research funding",
+   "also_on": [],
+   "last_seen": "2026-11-11T06:19:20+00:00",
+   "first_seen": "2026-10-30T22:10:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027-ay"
+  },
+  {
+   "id": "404193c1da6d",
+   "title": "Stanton Nuclear Security Fellowships 2027/2028 at Hertie School in Berlin, Germany",
+   "url": "https://opportunitiesforyouth.org/2026/10/26/stanton-nuclear-security-fellowships-2027-2028-2/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Stanton Nuclear Security Fellowships 2027/2028 at Hertie School in Berlin, Germany, offer an exceptional research opportunity for postdoctoral researchers and tenure-track junior faculty members seeking to advance their expertise in nuclear security…",
+   "type": "Fellowship",
+   "degrees": [
+    "phd"
+   ],
+   "fields": [
+    "engineering",
+    "science"
+   ],
+   "funding": "paid",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-ay"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": true,
+   "rolling": false,
+   "published": "2026-10-26",
+   "prestige": false,
+   "score": 32,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     16,
+     [
+      "engineering",
+      "science"
+     ]
+    ],
+    [
+     "paid",
+     16,
+     null
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "phd_only",
+     -22,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "stanton nuclear security fellowships hertie school berlin germany",
+   "also_on": [],
+   "last_seen": "2026-11-07T10:08:35+00:00",
+   "first_seen": "2026-10-30T22:10:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027-ay"
+  },
+  {
+   "id": "257abb07c449",
+   "title": "University of Cambridge Peace, Conflict and Religion Early Career Fellowship 2026: Eligibility, Research Areas, Funding and How to Apply.",
+   "url": "https://opportunitiesforyouth.org/2026/10/24/university-of-cambridge-peace-conflict-and-religion-early-career-fellowship-2026-eligibility-research-areas-funding-and-how-to-apply/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The University of Cambridge, through its Cambridge Interfaith Programme (CIP), is inviting applications from outstanding early-career researchers interested in exploring the relationships between peace, conflict, religion, political violence and society. This…",
+   "type": "Fellowship",
+   "degrees": [],
+   "fields": [],
+   "funding": null,
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-10-24",
+   "prestige": true,
+   "score": 32,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "Cambridge"
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "university cambridge peace conflict religion early career fellowship eligibility research areas funding how to apply",
+   "also_on": [],
+   "last_seen": "2026-11-04T10:55:48+00:00",
+   "first_seen": "2026-10-30T22:10:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "f25909dbbc37",
+   "title": "Asian Development Bank (ADB) Jobs 2026: 14 International and Local Staff Vacancies in the Philippines and Across Asia-Pacific",
+   "url": "https://opportunitiesforyouth.org/2026/11/24/asian-development-bank-adb-jobs-2026-14-international-and-local-staff-vacancies-in-the-philippines-and-across-asia-pacific/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Asian Development Bank (ADB) has announced multiple employment opportunities for experienced professionals and qualified candidates interested in contributing to international development, economic growth, financial stability, infrastructure development…",
+   "type": "Job",
+   "degrees": [],
+   "fields": [
+    "data_science"
+   ],
+   "funding": null,
+   "country": "Philippines",
+   "countries": [
+    "Philippines"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-24",
+   "prestige": false,
+   "score": 31,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     17,
+     [
+      "data_science"
+     ]
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "asian development bank jobs 14 international local staff vacancies philippines across asia pacific",
+   "also_on": [],
+   "last_seen": "2026-11-30T08:33:21+00:00",
+   "first_seen": "2026-11-26T03:34:31+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": null,
+   "reopens_intake": null
+  },
+  {
+   "id": "e0528b0ad715",
+   "title": "City St George’s University of London PhD Studentship in Economics 2027: Fully Funded PhD Scholarships for UK, EU and International Students",
+   "url": "https://opportunitiesforyouth.org/2026/10/22/city-st-georges-university-of-london-phd-studentship-in-economics-2027-fully-funded-phd-scholarships-for-uk-eu-and-international-students/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Are you looking for a fully funded PhD scholarship in Economics in the United Kingdom? The City St George’s, University of London PhD Studentship in Economics offers an excellent opportunity for aspiring researchers to pursue doctoral studies at a leading…",
+   "type": "Scholarship",
+   "degrees": [
+    "phd"
+   ],
+   "fields": [
+    "data_science",
+    "health"
+   ],
+   "funding": "fully_funded",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International Students",
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": true,
+   "rolling": false,
+   "published": "2026-10-22",
+   "prestige": false,
+   "score": 29,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     20,
+     [
+      "data_science",
+      "health"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "phd_only",
+     -22,
+     null
+    ]
+   ],
+   "_key": "city st george s university london phd studentship economics phd scholarships uk eu international students",
+   "also_on": [],
+   "last_seen": "2026-11-02T06:02:26+00:00",
+   "first_seen": "2026-10-30T22:10:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "de576b40b264",
+   "title": "Master of Global Challenges 2027 in the Netherlands with Scholarships of Up to €6,200 for East African Professionals",
+   "url": "https://opportunitiesforyouth.org/2026/11/25/master-of-global-challenges-2027-in-the-netherlands-with-scholarships-of-up-to-e6200-for-east-african-professionals/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Master of Global Challenges 2027 offers an exciting opportunity for professionals working in international development to advance their academic qualifications, strengthen their leadership capabilities and develop practical solutions to complex global…",
+   "type": "Scholarship",
+   "degrees": [
+    "masters"
+   ],
+   "fields": [
+    "health"
+   ],
+   "funding": null,
+   "country": "Netherlands",
+   "countries": [
+    "Netherlands"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-11-30",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-25",
+   "prestige": false,
+   "score": 23,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     9,
+     [
+      "health"
+     ]
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ]
+   ],
+   "_key": "master global challenges netherlands with scholarships up to 6 200 east african professionals",
+   "also_on": [],
+   "last_seen": "2026-11-30T22:35:34+00:00",
+   "first_seen": "2026-11-26T16:54:35+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-01T16:05:00+00:00",
+   "reopens": "2027-11-30",
+   "reopens_intake": "2027"
+  },
   {
    "id": "c5ad45d3c6c0",
    "title": "UNFPA Social Media Consultant – Influencer Engagement 2026: Apply for an 11-Month Communications Consultancy in New York",
@@ -169,7 +3042,7 @@
    ],
    "_key": "epfl summer internship switzerland",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-31T08:35:02+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-30T00:15:20+00:00",
@@ -391,7 +3264,7 @@
    ],
    "_key": "accountability lab digital governance climate justice incubators apply two transformative programmes supporting young african leaders civic technology human rights climate action",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-29T17:51:05+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-30T00:15:20+00:00",
@@ -569,7 +3442,7 @@
    ],
    "_key": "max planck mpiib summer internship germany",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-02T15:51:53+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
@@ -656,7 +3529,7 @@
    ],
    "_key": "sabanci university scholarship turkey",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
@@ -738,7 +3611,7 @@
    ],
    "_key": "who asia pacific atach hub consultant roster climate resilient healthcare environmental sustainability low carbon health systems",
    "also_on": [],
-   "last_seen": "2026-11-29T07:27:01+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-16T06:29:34+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
@@ -804,7 +3677,7 @@
    ],
    "_key": "yeungnam university psps scholarship",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
@@ -973,7 +3846,7 @@
    ],
    "_key": "undp internship italy management operations support internship rome",
    "also_on": [],
-   "last_seen": "2026-11-29T07:27:01+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-17T15:59:43+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
@@ -1204,7 +4077,7 @@
    ],
    "_key": "plan international ghana announces three job vacancies november project accountant district officer supply chain coordinator",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-18T20:31:25+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
@@ -1416,7 +4289,7 @@
    ],
    "_key": "agnes africa climate governance diplomacy negotiations leadership apply cohort xxiii before 27 november",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-20T20:19:28+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
@@ -1552,7 +4425,7 @@
    ],
    "_key": "mccain institute junior fellowship fellowship undergraduate graduate students democracy human rights international development",
    "also_on": [],
-   "last_seen": "2026-11-29T07:27:01+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-17T03:54:23+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-27T01:44:11+00:00",
@@ -1636,7 +4509,7 @@
    ],
    "_key": "ireland ombudsman children job apply a six year leadership appointment with a 159 524 annual salary",
    "also_on": [],
-   "last_seen": "2026-11-29T07:27:01+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-16T19:36:54+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-27T01:44:11+00:00",
@@ -1704,7 +4577,7 @@
    ],
    "_key": "internship opportunities uk mission to un geneva humanitarian affairs migration forced displacement chf 1 450 monthly stipend",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-20T20:19:28+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-27T01:44:11+00:00",
@@ -1964,7 +4837,7 @@
    ],
    "_key": "caribbean export consultancy reopened social innovation capacity building experts four caribbean countries",
    "also_on": [],
-   "last_seen": "2026-11-29T07:27:01+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-15T22:49:00+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-25T08:33:34+00:00",
@@ -2740,7 +5613,7 @@
    ],
    "_key": "wphf global steering committee interest international regional civil society organizations",
    "also_on": [],
-   "last_seen": "2026-11-29T07:27:01+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-16T06:29:34+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-24T02:12:34+00:00",
@@ -2889,7 +5762,7 @@
    ],
    "_key": "icrc trainee associate internship brussels belgium earn approximately 30 000 annually",
    "also_on": [],
-   "last_seen": "2026-11-29T07:27:01+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-15T22:49:00+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-24T02:12:34+00:00",
@@ -2974,7 +5847,7 @@
    ],
    "_key": "who summer school france",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-04T19:45:13+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-24T02:12:34+00:00",
@@ -3063,7 +5936,7 @@
    ],
    "_key": "chang gung university scholarship taiwan",
    "also_on": [],
-   "last_seen": "2026-11-30T22:35:34+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-23T12:39:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
@@ -3140,7 +6013,7 @@
    ],
    "_key": "govai uk summer fellowship",
    "also_on": [],
-   "last_seen": "2026-11-30T22:35:34+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-13T19:41:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
@@ -3225,7 +6098,7 @@
    ],
    "_key": "tokyo institute technology mext scholarships",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
@@ -3387,7 +6260,7 @@
    ],
    "_key": "uk youth is hiring youth sector development partnership manager london 47 699 salary",
    "also_on": [],
-   "last_seen": "2026-11-29T07:27:01+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-17T15:59:43+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
@@ -4100,7 +6973,7 @@
    ],
    "_key": "lego foundation student worker strategy international student job opportunity denmark",
    "also_on": [],
-   "last_seen": "2026-11-29T07:27:01+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-16T19:36:54+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-21T02:14:20+00:00",
@@ -4168,7 +7041,7 @@
    ],
    "_key": "new york times fellowship usa",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-21T02:14:20+00:00",
@@ -4646,7 +7519,7 @@
    ],
    "_key": "nigeria sustainability competition apply 1 million prize national student essay contest lagos green innovation awards",
    "also_on": [],
-   "last_seen": "2026-11-29T07:27:01+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-16T06:29:34+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-21T02:14:20+00:00",
@@ -5025,7 +7898,7 @@
    ],
    "_key": "unodc associate data scientist job vienna austria apply a p 2 united nations career opportunity before 19 november",
    "also_on": [],
-   "last_seen": "2026-11-29T07:27:01+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-16T19:36:54+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-20T02:19:41+00:00",
@@ -5253,7 +8126,7 @@
    ],
    "_key": "rips summer internship united states",
    "also_on": [],
-   "last_seen": "2026-11-30T22:35:34+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-19T20:37:48+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-19T20:37:48+00:00",
@@ -5322,7 +8195,7 @@
    ],
    "_key": "wings to fly promotion young people through tvet scholarships kenya",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-18T00:57:33+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-19T02:34:33+00:00",
@@ -5603,7 +8476,7 @@
    ],
    "_key": "community engagement exchange usa",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-19T02:34:33+00:00",
@@ -6194,7 +9067,7 @@
    ],
    "_key": "dw traineeship germany",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-18T00:57:33+00:00",
@@ -6653,7 +9526,7 @@
    ],
    "_key": "unil summer research switzerland",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-15T16:22:01+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-16T06:29:34+00:00",
@@ -6748,7 +9621,7 @@
      "url": "https://scholarshipscorner.website/harvard-lead-fellowship/"
     }
    ],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-16T06:29:34+00:00",
@@ -6930,7 +9803,7 @@
    ],
    "_key": "humboldt research fellowship germany",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-16T06:29:34+00:00",
@@ -9406,7 +12279,7 @@
    ],
    "_key": "chonnam national university scholarships south korea",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-12T00:43:54+00:00",
@@ -10096,7 +12969,7 @@
    ],
    "_key": "ustc winter camp china scholarship available",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-09T00:55:21+00:00",
@@ -10517,7 +13390,7 @@
    ],
    "_key": "kaist visual ai internship south korea",
    "also_on": [],
-   "last_seen": "2026-11-30T22:35:34+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-06T19:24:20+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-08T06:00:28+00:00",
@@ -10594,7 +13467,7 @@
    ],
    "_key": "national university taiwan scholarships",
    "also_on": [],
-   "last_seen": "2026-11-30T22:35:34+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-08T06:00:28+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-08T06:00:28+00:00",
@@ -10897,7 +13770,7 @@
    ],
    "_key": "hzdr summer student germany",
    "also_on": [],
-   "last_seen": "2026-11-30T22:35:34+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-11-07T17:45:05+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-07T17:45:05+00:00",
@@ -11429,7 +14302,7 @@
    ],
    "_key": "asia pacific university japanese government scholarship",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-06T01:33:04+00:00",
@@ -11511,7 +14384,7 @@
    ],
    "_key": "global leadership challenge",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-06T01:33:04+00:00",
@@ -11848,7 +14721,7 @@
    ],
    "_key": "georg arnhold senior fellowship germany",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-03T00:58:26+00:00",
@@ -11936,7 +14809,7 @@
    ],
    "_key": "fulbright foreign student scholarship usa",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-03T00:58:26+00:00",
@@ -12105,7 +14978,7 @@
    ],
    "_key": "epfl e3 summer internship switzerland",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-02T06:02:26+00:00",
@@ -12192,7 +15065,7 @@
    ],
    "_key": "doors russian scholarship",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-02T06:02:26+00:00",
@@ -12273,7 +15146,7 @@
    ],
    "_key": "unil master s grants scholarships switzerland",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-02T06:02:26+00:00",
@@ -12420,7 +15293,7 @@
    ],
    "_key": "unu junior fellows internship japan",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-02T06:02:26+00:00",
@@ -12654,7 +15527,7 @@
    ],
    "_key": "university brunei darussalam ubd graduate scholarship",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-01T06:28:37+00:00",
@@ -12744,7 +15617,7 @@
    ],
    "_key": "university tokyo japanese government scholarship",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-01T06:28:37+00:00",
@@ -12908,7 +15781,7 @@
    ],
    "_key": "inpex scholarship japan",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-01T06:28:37+00:00",
@@ -13457,7 +16330,7 @@
    ],
    "_key": "kyungpook national university scholarships south korea",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-31T01:41:31+00:00",
@@ -14219,7 +17092,7 @@
    ],
    "_key": "arizona state university mastercard foundation scholars",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -14419,7 +17292,7 @@
    ],
    "_key": "nus iris research internship singapore",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -14584,7 +17457,7 @@
    ],
    "_key": "cybersafe x sans ai security fellowship",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -14776,7 +17649,7 @@
    ],
    "_key": "green climate fund internship south korea",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -14960,7 +17833,7 @@
    ],
    "_key": "university science technology scholarships south korea",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -15136,7 +18009,7 @@
    ],
    "_key": "max planck mtl internship germany",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -15410,7 +18283,7 @@
    ],
    "_key": "chevening europe defence security fellowship uk",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -15584,7 +18457,7 @@
    ],
    "_key": "chevening british library coptic collections fellowship uk",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -15939,7 +18812,7 @@
    ],
    "_key": "siit thailand scholarship masters ph d",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -16030,7 +18903,7 @@
    ],
    "_key": "yseali academic fellows usa",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -16294,7 +19167,7 @@
    ],
    "_key": "aauw international fellowships usa",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -16745,7 +19618,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-08-12",
-   "reopens_intake": "2026-winter"
+   "reopens_intake": "2027-winter"
   },
   {
    "id": "4b3e9aa66a53",
@@ -16915,7 +19788,7 @@
    ],
    "_key": "aixbio fellowship uk",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -17087,7 +19960,7 @@
    ],
    "_key": "loughborough university commonwealth scholarship",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -17771,7 +20644,7 @@
    ],
    "_key": "hsc youth ambassador germany",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -17843,7 +20716,7 @@
    ],
    "_key": "irena youth forum abu dhabi uae",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -18014,7 +20887,7 @@
    ],
    "_key": "fulbright scholar pakistan usa",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -18086,7 +20959,7 @@
    ],
    "_key": "nordic scholarship sweden",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -18368,7 +21241,7 @@
    ],
    "_key": "ejn reporting fellowship new york usa",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -19195,7 +22068,7 @@
    ],
    "_key": "kochi university scholarships japan",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -19263,7 +22136,7 @@
    ],
    "_key": "world bank young professionals usa",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -19334,7 +22207,7 @@
    ],
    "_key": "nextgen icann88 portugal",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -19492,7 +22365,7 @@
    ],
    "_key": "cardiff university scholarships",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -19629,7 +22502,7 @@
    ],
    "_key": "iceland writers retreat award",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -19692,7 +22565,7 @@
    ],
    "_key": "un youth townhall germany",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -20099,7 +22972,7 @@
    ],
    "_key": "australia government arc future fellowships",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -20481,7 +23354,7 @@
    ],
    "_key": "eui jean monnet fellowships italy",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-01T16:05:00+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
