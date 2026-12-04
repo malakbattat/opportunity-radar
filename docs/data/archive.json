@@ -1,7 +1,758 @@
 {
- "generated_at": "2026-12-03T17:18:39+00:00",
- "count": 342,
+ "generated_at": "2026-12-04T09:40:42+00:00",
+ "count": 351,
  "items": [
+  {
+   "id": "b64b6f0b9b45",
+   "title": "UNDP Administrative Support Intern 2026 in Ghana",
+   "url": "https://opportunitiesforyouth.org/2026/11/30/undp-administrative-support-intern-2026-in-ghana/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The United Nations Development Programme (UNDP) has announced an exciting opportunity for students and recent graduates seeking practical experience in international development, administration, and organizational operations. The Administrative Support Intern…",
+   "type": "Internship",
+   "degrees": [],
+   "fields": [
+    "computing"
+   ],
+   "funding": null,
+   "country": "Ghana",
+   "countries": [
+    "Ghana"
+   ],
+   "regions": [
+    "Sub-Saharan Africa"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-03",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-30",
+   "prestige": true,
+   "score": 45,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     12,
+     [
+      "computing"
+     ]
+    ],
+    [
+     "prestige",
+     10,
+     "UNDP"
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ],
+    [
+     "final_year",
+     6,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "undp administrative support intern ghana",
+   "also_on": [],
+   "last_seen": "2026-12-04T09:40:42+00:00",
+   "first_seen": "2026-12-01T16:05:00+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-04T09:40:42+00:00",
+   "reopens": "2027-12-03",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "75005517ed17",
+   "title": "UNDP Online Volunteer Opportunity 2026: 100 Digital Advocates Wanted to Fight Gender-Based Violence in Cameroon – Apply for This 12-Week International Volunteer Assignment",
+   "url": "https://opportunitiesforyouth.org/2026/11/25/undp-online-volunteer-opportunity-2026-100-digital-advocates-wanted-to-fight-gender-based-violence-in-cameroon-apply-for-this-12-week-international-volunteer-assignment/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The United Nations Development Programme (UNDP), in collaboration with the United Nations Volunteers (UNV) programme, is inviting applications for an exciting online volunteer opportunity titled Digital Advocates for Justice, Survivor Protection and Ending…",
+   "type": "Volunteering",
+   "degrees": [],
+   "fields": [
+    "data_science",
+    "health"
+   ],
+   "funding": null,
+   "country": "Online",
+   "countries": [
+    "Online"
+   ],
+   "regions": [
+    "Online"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-03",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-25",
+   "prestige": true,
+   "score": 36,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     20,
+     [
+      "data_science",
+      "health"
+     ]
+    ],
+    [
+     "prestige",
+     10,
+     "UNDP"
+    ]
+   ],
+   "_key": "undp online volunteer opportunity 100 digital advocates wanted to fight gender based violence cameroon apply this 12 week international volunteer assignment",
+   "also_on": [],
+   "last_seen": "2026-12-04T09:40:42+00:00",
+   "first_seen": "2026-11-26T16:54:35+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-04T09:40:42+00:00",
+   "reopens": null,
+   "reopens_intake": null
+  },
+  {
+   "id": "81afba5d1104",
+   "title": "DOT Climate Innovation Bootcamp 2026: Free 9-Day Online Training for Young Climate Innovators to Scale Their Environmental Impact",
+   "url": "https://opportunitiesforyouth.org/2026/11/25/dot-climate-innovation-bootcamp-2026-free-9-day-online-training-for-young-climate-innovators-to-scale-their-environmental-impact/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Young people with innovative ideas and projects addressing climate change have an opportunity to strengthen their skills, develop practical growth strategies, and turn their climate initiatives into scalable solutions through the Digital Opportunity Trust…",
+   "type": "Course",
+   "degrees": [],
+   "fields": [],
+   "funding": null,
+   "country": "Online",
+   "countries": [
+    "Online"
+   ],
+   "regions": [
+    "Online"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-03",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-25",
+   "prestige": false,
+   "score": 20,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "final_year",
+     6,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "dot climate innovation bootcamp 9 day online training young climate innovators to scale their environmental impact",
+   "also_on": [],
+   "last_seen": "2026-12-04T09:40:42+00:00",
+   "first_seen": "2026-11-26T16:54:35+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-04T09:40:42+00:00",
+   "reopens": "2027-12-03",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "26d55cfdca6d",
+   "title": "2027 MCW Global Young Leaders Fellowship: Applications Open for Young Leaders Worldwide",
+   "url": "https://opportunitiesforyouth.org/2026/11/07/mcw-global-young-fellowship/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Are you a young leader passionate about creating positive change in your community? Applications are now open for the 2027 MCW Global Young Leaders Fellowship, an international leadership development programme offering young people aged 18–26 the opportunity…",
+   "type": "Fellowship",
+   "degrees": [
+    "bachelor",
+    "masters"
+   ],
+   "fields": [
+    "ai_ml",
+    "health"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": "open",
+   "eligibility_note": "Worldwide",
+   "deadline": "2026-12-03",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-07",
+   "prestige": false,
+   "score": 62,
+   "tier": "high",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     24,
+     [
+      "ai_ml",
+      "health"
+     ]
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "current_undergrad",
+     8,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "mcw global young leaders fellowship young leaders worldwide",
+   "also_on": [],
+   "last_seen": "2026-11-17T03:54:23+00:00",
+   "first_seen": "2026-11-07T10:08:35+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-04T09:40:42+00:00",
+   "reopens": "2027-12-03",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "8870d13a59b0",
+   "title": "5 Fully Funded Leadership Programs in the USA 2027",
+   "url": "https://scholarshipscorner.website/5-fully-funded-leadership-programs-usa/",
+   "source": "scholarshipscorner",
+   "org": null,
+   "summary": "Are you looking for fully funded leadership programs in the USA in 2027? Several universities and international organizations are offering funded opportunities for students, young professionals, and emerging leaders. These fully funded programs allow…",
+   "type": "Exchange",
+   "degrees": [],
+   "fields": [
+    "health"
+   ],
+   "funding": "fully_funded",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "international applicants",
+   "deadline": "2026-12-03",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-16",
+   "prestige": true,
+   "score": 50,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     9,
+     [
+      "health"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "Yale"
+    ]
+   ],
+   "_key": "5 leadership programs usa",
+   "also_on": [],
+   "last_seen": "2026-12-03T17:18:39+00:00",
+   "first_seen": "2026-11-16T19:36:54+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-04T09:40:42+00:00",
+   "reopens": "2027-12-03",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "211d0dd72a2e",
+   "title": "Daiwa Scholarship for UK Graduates in Japan 2027",
+   "url": "https://www.scholarshipsads.com/japanese-language-scholarships-uk-students",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "Daiwa Scholarship for UK Graduates in Japan 2027 Fully Funded Japan Universities Non-Degree Architecture, Science, Laws, Art, Any other field UK and EU Students Japan Deadline: 03 Dec 2026",
+   "type": "Scholarship",
+   "degrees": [],
+   "fields": [
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "Japan",
+   "countries": [
+    "Japan",
+    "United Kingdom"
+   ],
+   "regions": [
+    "Asia",
+    "Europe"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-03",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": null,
+   "prestige": false,
+   "score": 43,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     12,
+     [
+      "science"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ]
+   ],
+   "_key": "daiwa scholarship uk graduates japan",
+   "also_on": [],
+   "last_seen": "2026-11-13T01:50:12+00:00",
+   "first_seen": "2026-11-13T01:50:12+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-04T09:40:42+00:00",
+   "reopens": "2027-12-03",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "8831d0d4d554",
+   "title": "MCW Young Leaders Fellowship 2027 in USA | Fully Funded | MCW Global Fellowship",
+   "url": "https://scholarshipscorner.website/mcw-young-leaders-fellowship/",
+   "source": "scholarshipscorner",
+   "org": null,
+   "summary": "The MCW Young Leaders Fellowship Program 2027 is a fully funded leadership program in USA for youth from around the world who want to create positive change in their communities. The program is organized by MCW Global. This one-year fellowship includes a…",
+   "type": "Fellowship",
+   "degrees": [],
+   "fields": [],
+   "funding": "fully_funded",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "open to applicants from all",
+   "deadline": "2026-12-03",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-09",
+   "prestige": false,
+   "score": 39,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ]
+   ],
+   "_key": "mcw young leaders fellowship usa",
+   "also_on": [],
+   "last_seen": "2026-12-03T17:18:39+00:00",
+   "first_seen": "2026-11-19T11:40:03+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-04T09:40:42+00:00",
+   "reopens": "2027-12-03",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "35cf050d178b",
+   "title": "UNESCO One Health Thematic Call 2026: Submit Your Initiative for the International Decade of Sciences for Sustainable Development (2024–2033)",
+   "url": "https://opportunitiesforyouth.org/2026/11/04/unesco-one-health-thematic-call-2026-submit-your-initiative-for-the-international-decade-of-sciences-for-sustainable-development-2024-2033/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The United Nations Educational, Scientific and Cultural Organization (UNESCO) has launched a dedicated One Health thematic call under the International Decade of Sciences for Sustainable Development (IDSSD) 2024–2033. This international initiative aims to…",
+   "type": "Conference",
+   "degrees": [],
+   "fields": [
+    "health",
+    "science"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [
+    "Sub-Saharan Africa"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-03",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-04",
+   "prestige": false,
+   "score": 36,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     22,
+     [
+      "health",
+      "science"
+     ]
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "unesco one health thematic submit your initiative international decade sciences sustainable development",
+   "also_on": [],
+   "last_seen": "2026-11-16T06:29:34+00:00",
+   "first_seen": "2026-11-04T19:45:13+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-04T09:40:42+00:00",
+   "reopens": "2027-12-03",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "e0ec6f083d24",
+   "title": "Global Youth Forum 2027 in Italy: €600 Scholarships Available for Eligible Applicants",
+   "url": "https://opportunitiesforyouth.org/2026/11/13/global-youth-forum-2027-in-italy-e600-scholarships-available-for-eligible-applicants/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Location: Turin, Italy Dates: 18–29 January 2027 Format: In person Language: English Scholarship Application Deadline: 20 November 2026 Application Deadline: 3 December 2026 Organiser: International Training Centre of the International Labour Organization…",
+   "type": "Conference",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "computing",
+    "biomed"
+   ],
+   "funding": "fee_based",
+   "country": "Italy",
+   "countries": [
+    "Italy"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-03",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-13",
+   "prestige": false,
+   "score": 27,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     26,
+     [
+      "ai_ml",
+      "computing",
+      "biomed"
+     ]
+    ],
+    [
+     "fee_based",
+     -13,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "global youth forum italy 600 scholarships available eligible applicants",
+   "also_on": [],
+   "last_seen": "2026-12-03T17:18:39+00:00",
+   "first_seen": "2026-11-21T11:01:11+00:00",
+   "reopened_at": "2026-11-21T11:01:11+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-04T09:40:42+00:00",
+   "reopens": "2027-12-03",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "6feab9608bf8",
+   "title": "ActionSA Parliament Jobs 2026: 3 Exciting Parliamentary Vacancies for South Africans – Apply by 3 December 2026",
+   "url": "https://opportunitiesforyouth.org/2026/11/21/actionsa-parliament-jobs-2026-3-exciting-parliamentary-vacancies-for-south-africans-apply-by-3-december-2026/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "South Africans seeking meaningful employment opportunities in politics, public administration, parliamentary research, communications, media, and political operations have an opportunity to join ActionSA’s team in Parliament. ActionSA has announced…",
+   "type": "Job",
+   "degrees": [],
+   "fields": [],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [
+    "Sub-Saharan Africa"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-03",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-21",
+   "prestige": false,
+   "score": 14,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "actionsa parliament jobs 3 exciting parliamentary vacancies south africans apply by 3 december",
+   "also_on": [],
+   "last_seen": "2026-11-30T08:33:21+00:00",
+   "first_seen": "2026-11-21T19:15:16+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-04T09:40:42+00:00",
+   "reopens": null,
+   "reopens_intake": null
+  },
   {
    "id": "05bd054bfe25",
    "title": "Afield Nature Communities Fund 2026: Apply for Up to £60,000 to Lead a Two-Year Community-Led Nature Project in London",
@@ -301,7 +1052,7 @@
    ],
    "_key": "who europe knowledge community on social media ai youth mental health participants to help shape safer digital environments young people",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-11-24T23:53:59+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-03T17:18:39+00:00",
@@ -670,7 +1421,7 @@
    ],
    "_key": "undp energy specialist job rome italy apply an international energy climate development position",
    "also_on": [],
-   "last_seen": "2026-12-01T16:05:00+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-12-01T16:05:00+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-03T17:18:39+00:00",
@@ -1048,7 +1799,7 @@
    ],
    "_key": "bbc writers submit your original drama or comedy drama script bbc writing development opportunities",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-11-17T03:54:23+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-02T15:08:01+00:00",
@@ -1178,7 +1929,7 @@
    ],
    "_key": "university michigan seas phd environment sustainability",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-11-01T06:28:37+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-02T15:08:01+00:00",
@@ -1523,7 +2274,7 @@
    ],
    "_key": "undp support analyst job apply identity access management position germany",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-02T15:08:01+00:00",
@@ -3190,7 +3941,7 @@
    ],
    "_key": "helmut veith stipend scholarships austria",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
@@ -3363,7 +4114,7 @@
    ],
    "_key": "university westminster scholarships uk",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-11-03T10:52:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
@@ -3436,7 +4187,7 @@
    ],
    "_key": "mastercard foundation scholarship sciences po",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-11-06T10:53:29+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
@@ -3512,7 +4263,7 @@
    ],
    "_key": "yenching academy peking university scholarship",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
@@ -3669,7 +4420,7 @@
    ],
    "_key": "youth climate justice fund operations associate job apply a global remote opportunity with a 45 000 annual salary",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-11-16T19:36:54+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
@@ -3951,7 +4702,7 @@
    ],
    "_key": "fao innovation beyond buzzword video challenge global opportunity students young professionals creatives to showcase agrifood innovation",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-11-16T19:36:54+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
@@ -4157,7 +4908,7 @@
    ],
    "_key": "aspen ce madeleine k albright leadership award recognizing young emerging leaders driving positive social change central europe",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-11-19T20:37:48+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
@@ -4925,7 +5676,7 @@
    ],
    "_key": "unicef uk sport advisory board member volunteer opportunity leaders sport brands digital technology",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-11-26T03:34:31+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
@@ -5755,78 +6506,6 @@
    "reopens_intake": "2027"
   },
   {
-   "id": "f25909dbbc37",
-   "title": "Asian Development Bank (ADB) Jobs 2026: 14 International and Local Staff Vacancies in the Philippines and Across Asia-Pacific",
-   "url": "https://opportunitiesforyouth.org/2026/11/24/asian-development-bank-adb-jobs-2026-14-international-and-local-staff-vacancies-in-the-philippines-and-across-asia-pacific/",
-   "source": "opportunitiesforyouth",
-   "org": null,
-   "summary": "The Asian Development Bank (ADB) has announced multiple employment opportunities for experienced professionals and qualified candidates interested in contributing to international development, economic growth, financial stability, infrastructure development…",
-   "type": "Job",
-   "degrees": [],
-   "fields": [
-    "data_science"
-   ],
-   "funding": null,
-   "country": "Philippines",
-   "countries": [
-    "Philippines"
-   ],
-   "regions": [
-    "Asia"
-   ],
-   "eligibility": null,
-   "eligibility_note": null,
-   "deadline": "2026-11-30",
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [
-    "2026"
-   ],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
-   "for_women": false,
-   "targets_me": true,
-   "phd_level": false,
-   "rolling": false,
-   "published": "2026-11-24",
-   "prestige": false,
-   "score": 31,
-   "tier": "standard",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     17,
-     [
-      "data_science"
-     ]
-    ],
-    [
-     "nationality",
-     8,
-     "Palestine"
-    ]
-   ],
-   "_key": "asian development bank jobs 14 international local staff vacancies philippines across asia pacific",
-   "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
-   "first_seen": "2026-11-26T03:34:31+00:00",
-   "archive_reason": "closed",
-   "archived_at": "2026-12-01T16:05:00+00:00",
-   "reopens": null,
-   "reopens_intake": null
-  },
-  {
    "id": "e0528b0ad715",
    "title": "City St George’s University of London PhD Studentship in Economics 2027: Fully Funded PhD Scholarships for UK, EU and International Students",
    "url": "https://opportunitiesforyouth.org/2026/10/22/city-st-georges-university-of-london-phd-studentship-in-economics-2027-fully-funded-phd-scholarships-for-uk-eu-and-international-students/",
@@ -5974,7 +6653,7 @@
    ],
    "_key": "master global challenges netherlands with scholarships up to 6 200 east african professionals",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
@@ -6450,7 +7129,7 @@
    ],
    "_key": "erasmus mundus joint master resco scholarships",
    "also_on": [],
-   "last_seen": "2026-11-30T22:35:34+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-11-29T07:27:01+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-29T07:27:01+00:00",
@@ -6635,7 +7314,7 @@
    ],
    "_key": "sabanci university scholarship turkey",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
@@ -6783,7 +7462,7 @@
    ],
    "_key": "yeungnam university psps scholarship",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
@@ -6952,7 +7631,7 @@
    ],
    "_key": "undp internship italy management operations support internship rome",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-11-17T15:59:43+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
@@ -7183,7 +7862,7 @@
    ],
    "_key": "plan international ghana announces three job vacancies november project accountant district officer supply chain coordinator",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-11-18T20:31:25+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
@@ -7615,7 +8294,7 @@
    ],
    "_key": "ireland ombudsman children job apply a six year leadership appointment with a 159 524 annual salary",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-11-16T19:36:54+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-27T01:44:11+00:00",
@@ -7807,7 +8486,7 @@
    ],
    "_key": "lead associate knowledge communications job save children apply a full time international development communications position",
    "also_on": [],
-   "last_seen": "2026-11-30T08:33:21+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-11-26T03:34:31+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-26T03:34:31+00:00",
@@ -9042,7 +9721,7 @@
    ],
    "_key": "chang gung university scholarship taiwan",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-11-23T12:39:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
@@ -9204,7 +9883,7 @@
    ],
    "_key": "tokyo institute technology mext scholarships",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
@@ -9366,7 +10045,7 @@
    ],
    "_key": "uk youth is hiring youth sector development partnership manager london 47 699 salary",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-11-17T15:59:43+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
@@ -10079,7 +10758,7 @@
    ],
    "_key": "lego foundation student worker strategy international student job opportunity denmark",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-11-16T19:36:54+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-21T02:14:20+00:00",
@@ -11004,7 +11683,7 @@
    ],
    "_key": "unodc associate data scientist job vienna austria apply a p 2 united nations career opportunity before 19 november",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-11-16T19:36:54+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-20T02:19:41+00:00",
@@ -11301,7 +11980,7 @@
    ],
    "_key": "wings to fly promotion young people through tvet scholarships kenya",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-11-18T00:57:33+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-19T02:34:33+00:00",
@@ -12721,13 +13400,8 @@
     ]
    ],
    "_key": "harvard lead fellowship usa",
-   "also_on": [
-    {
-     "source": "scholarshipscorner",
-     "url": "https://scholarshipscorner.website/harvard-lead-fellowship/"
-    }
-   ],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "also_on": [],
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-16T06:29:34+00:00",
@@ -12909,7 +13583,7 @@
    ],
    "_key": "humboldt research fellowship germany",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-16T06:29:34+00:00",
@@ -15385,7 +16059,7 @@
    ],
    "_key": "chonnam national university scholarships south korea",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-12T00:43:54+00:00",
@@ -16573,7 +17247,7 @@
    ],
    "_key": "national university taiwan scholarships",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-11-08T06:00:28+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-08T06:00:28+00:00",
@@ -17408,7 +18082,7 @@
    ],
    "_key": "asia pacific university japanese government scholarship",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-06T01:33:04+00:00",
@@ -17915,7 +18589,7 @@
    ],
    "_key": "fulbright foreign student scholarship usa",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-03T00:58:26+00:00",
@@ -18252,7 +18926,7 @@
    ],
    "_key": "unil master s grants scholarships switzerland",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-02T06:02:26+00:00",
@@ -18633,7 +19307,7 @@
    ],
    "_key": "university brunei darussalam ubd graduate scholarship",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-01T06:28:37+00:00",
@@ -18723,7 +19397,7 @@
    ],
    "_key": "university tokyo japanese government scholarship",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-01T06:28:37+00:00",
@@ -18887,7 +19561,7 @@
    ],
    "_key": "inpex scholarship japan",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-01T06:28:37+00:00",
@@ -19436,7 +20110,7 @@
    ],
    "_key": "kyungpook national university scholarships south korea",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-31T01:41:31+00:00",
@@ -20939,7 +21613,7 @@
    ],
    "_key": "university science technology scholarships south korea",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -21918,7 +22592,7 @@
    ],
    "_key": "siit thailand scholarship masters ph d",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -23066,7 +23740,7 @@
    ],
    "_key": "loughborough university commonwealth scholarship",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -24065,7 +24739,7 @@
    ],
    "_key": "nordic scholarship sweden",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -25174,7 +25848,7 @@
    ],
    "_key": "kochi university scholarships japan",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -25471,7 +26145,7 @@
    ],
    "_key": "cardiff university scholarships",
    "also_on": [],
-   "last_seen": "2026-12-03T17:18:39+00:00",
+   "last_seen": "2026-12-04T09:40:42+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
