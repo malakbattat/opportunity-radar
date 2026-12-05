@@ -1,7 +1,760 @@
 {
- "generated_at": "2026-12-04T20:50:43+00:00",
- "count": 350,
+ "generated_at": "2026-12-05T02:54:35+00:00",
+ "count": 359,
  "items": [
+  {
+   "id": "81710b04c54d",
+   "title": "UNIDIR Graduate Professional Programme 2027: Two Paid Opportunities in Weapons of Mass Destruction Research, Disarmament and International Security in Geneva",
+   "url": "https://opportunitiesforyouth.org/2026/11/30/unidir-graduate-professional-programme-2027-two-paid-opportunities-in-weapons-of-mass-destruction-research-disarmament-and-international-security-in-geneva/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The United Nations Institute for Disarmament Research (UNIDIR) is inviting applications for two Graduate Professional positions within its Weapons of Mass Destruction (WMD) Programme in Geneva, Switzerland. This six-month opportunity offers graduate students…",
+   "type": "Job",
+   "degrees": [
+    "bachelor",
+    "masters",
+    "phd"
+   ],
+   "fields": [
+    "ai_ml",
+    "computing",
+    "health"
+   ],
+   "funding": "paid",
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": "open",
+   "eligibility_note": "worldwide",
+   "deadline": "2026-12-04",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-30",
+   "prestige": false,
+   "score": 69,
+   "tier": "high",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     25,
+     [
+      "ai_ml",
+      "computing",
+      "health"
+     ]
+    ],
+    [
+     "paid",
+     16,
+     null
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ],
+    [
+     "final_year",
+     6,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "unidir graduate professional two opportunities weapons mass destruction research disarmament international security geneva",
+   "also_on": [],
+   "last_seen": "2026-12-05T02:54:35+00:00",
+   "first_seen": "2026-12-01T16:05:00+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-05T02:54:35+00:00",
+   "reopens": null,
+   "reopens_intake": null
+  },
+  {
+   "id": "37cd82d3a4d6",
+   "title": "Africa Climate Collaborative Young Leaders’ Committee 2026: Call for Applications and Nominations for Young African Climate Leaders",
+   "url": "https://opportunitiesforyouth.org/2026/11/30/africa-climate-collaborative-young-leaders-committee-2026-call-for-applications-and-nominations-for-young-african-climate-leaders/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Young people across Africa who are passionate about climate action, sustainability, innovation, research, entrepreneurship and community development are invited to apply or be nominated to join the Africa Climate Collaborative Young Leaders’ Committee (YLC)…",
+   "type": "Volunteering",
+   "degrees": [],
+   "fields": [
+    "engineering"
+   ],
+   "funding": "paid",
+   "country": null,
+   "countries": [],
+   "regions": [
+    "Sub-Saharan Africa"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-04",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-30",
+   "prestige": false,
+   "score": 23,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     6,
+     [
+      "engineering"
+     ]
+    ],
+    [
+     "paid",
+     11,
+     null
+    ]
+   ],
+   "_key": "africa climate collaborative young leaders committee nominations young african climate leaders",
+   "also_on": [],
+   "last_seen": "2026-12-05T02:54:35+00:00",
+   "first_seen": "2026-12-01T16:05:00+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-05T02:54:35+00:00",
+   "reopens": null,
+   "reopens_intake": null
+  },
+  {
+   "id": "77a4edaf2613",
+   "title": "Columbia University Italian Academy Fellowship Program 2027–2028: Fully Funded Research Fellowship in the United States",
+   "url": "https://opportunitiesforyouth.org/2026/10/23/columbia-university-italian-academy-fellowship-program-2027-2028-fully-funded-research-fellowship-in-the-united-states/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Scholars, researchers, and academics from around the world are invited to apply for the prestigious Italian Academy Fellowship Program 2027–2028 at Columbia University in New York City, United States. Hosted by the renowned Italian Academy for Advanced…",
+   "type": "Research",
+   "degrees": [
+    "bachelor",
+    "postdoc"
+   ],
+   "fields": [
+    "ai_ml",
+    "science",
+    "health"
+   ],
+   "funding": "fully_funded",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-04",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-ay"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-10-23",
+   "prestige": true,
+   "score": 94,
+   "tier": "top",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     25,
+     [
+      "ai_ml",
+      "science",
+      "health"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "Columbia University"
+    ],
+    [
+     "type",
+     14,
+     "Research"
+    ],
+    [
+     "current_undergrad",
+     8,
+     null
+    ],
+    [
+     "final_year",
+     6,
+     null
+    ]
+   ],
+   "_key": "columbia university italian academy fellowship research fellowship united states",
+   "also_on": [],
+   "last_seen": "2026-11-03T10:52:51+00:00",
+   "first_seen": "2026-10-30T22:10:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-05T02:54:35+00:00",
+   "reopens": "2027-12-04",
+   "reopens_intake": "2027-ay"
+  },
+  {
+   "id": "4e5850bf8392",
+   "title": "Columbia University Fellowships 2027–28 in USA | $74,279–$104,099 Annual Salary",
+   "url": "https://scholarshipscorner.website/columbia-university-fellowship-usa/",
+   "source": "scholarshipscorner",
+   "org": null,
+   "summary": "The Columbia University Fellowship 2027–2028 in USA is open to candidates worldwide. This fellowship is exclusively designed for scholars who are interested in innovative work in the humanities, sciences, or social sciences. It will take place for one or two…",
+   "type": "Fellowship",
+   "degrees": [
+    "bachelor",
+    "postdoc"
+   ],
+   "fields": [
+    "science",
+    "health"
+   ],
+   "funding": "paid",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "worldwide",
+   "deadline": "2026-12-04",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-ay"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-10-27",
+   "prestige": true,
+   "score": 63,
+   "tier": "high",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     15,
+     [
+      "science",
+      "health"
+     ]
+    ],
+    [
+     "paid",
+     16,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "Columbia University"
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "current_undergrad",
+     8,
+     null
+    ]
+   ],
+   "_key": "columbia university fellowships usa",
+   "also_on": [],
+   "last_seen": "2026-12-03T17:18:39+00:00",
+   "first_seen": "2026-10-29T17:16:30+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-05T02:54:35+00:00",
+   "reopens": "2027-12-04",
+   "reopens_intake": "2027-ay"
+  },
+  {
+   "id": "37606d6a3669",
+   "title": "Erase Indifference Challenge 2026: Apply for €90,000 in Awards for Innovative Projects Combating Discrimination, Hate and Social Indifference",
+   "url": "https://opportunitiesforyouth.org/2026/11/19/erase-indifference-challenge-2026-apply-for-e90000-in-awards-for-innovative-projects-combating-discrimination-hate-and-social-indifference/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Erase Indifference Challenge 2026 is a global initiative recognising and rewarding innovative projects that are taking practical action to reduce indifference towards discrimination. The Challenge seeks to highlight existing initiatives that are creating…",
+   "type": "Competition",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "computing"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-04",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-19",
+   "prestige": false,
+   "score": 36,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     22,
+     [
+      "ai_ml",
+      "computing"
+     ]
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "erase indifference challenge apply 90 000 awards innovative projects combating discrimination hate social indifference",
+   "also_on": [],
+   "last_seen": "2026-12-04T09:40:42+00:00",
+   "first_seen": "2026-11-19T11:40:03+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-05T02:54:35+00:00",
+   "reopens": "2027-12-04",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "f25909dbbc37",
+   "title": "Asian Development Bank (ADB) Jobs 2026: 14 International and Local Staff Vacancies in the Philippines and Across Asia-Pacific",
+   "url": "https://opportunitiesforyouth.org/2026/11/24/asian-development-bank-adb-jobs-2026-14-international-and-local-staff-vacancies-in-the-philippines-and-across-asia-pacific/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Asian Development Bank (ADB) has announced multiple employment opportunities for experienced professionals and qualified candidates interested in contributing to international development, economic growth, financial stability, infrastructure development…",
+   "type": "Job",
+   "degrees": [],
+   "fields": [
+    "data_science"
+   ],
+   "funding": null,
+   "country": "Philippines",
+   "countries": [
+    "Philippines"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-04",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-24",
+   "prestige": false,
+   "score": 31,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     17,
+     [
+      "data_science"
+     ]
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "asian development bank jobs 14 international local staff vacancies philippines across asia pacific",
+   "also_on": [],
+   "last_seen": "2026-12-04T09:40:42+00:00",
+   "first_seen": "2026-12-04T09:40:42+00:00",
+   "reopened_at": "2026-12-04T09:40:42+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-05T02:54:35+00:00",
+   "reopens": null,
+   "reopens_intake": null
+  },
+  {
+   "id": "a08f4e8f43a8",
+   "title": "Jodi Harris Scholarship 2027 for Brand Marketers",
+   "url": "https://www.scholarshipsads.com/jodi-harris-scholarship-brand-marketers",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "Jodi Harris Scholarship 2027 for Brand Marketers Fully Funded Non-Degree Marketing, Leadership and Strategy, Marketing and Sales France Deadline: 04 Dec 2026",
+   "type": "Scholarship",
+   "degrees": [],
+   "fields": [],
+   "funding": "fully_funded",
+   "country": "France",
+   "countries": [
+    "France"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-04",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": null,
+   "prestige": false,
+   "score": 31,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ]
+   ],
+   "_key": "jodi harris scholarship brand marketers",
+   "also_on": [],
+   "last_seen": "2026-11-24T23:53:59+00:00",
+   "first_seen": "2026-11-24T02:12:34+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-05T02:54:35+00:00",
+   "reopens": "2027-12-04",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "09897a288f72",
+   "title": "SMART Scholarship 2027 in USA (Full Tuition + $30,000–$46,000 Annual Stipend)",
+   "url": "https://scholarshipscorner.website/smart-scholarship-usa/",
+   "source": "scholarshipscorner",
+   "org": null,
+   "summary": "The SMART Scholarship 2027 in the USA is a DoW STEM Scholarship that supports students pursuing degrees in science, technology, engineering, and mathematics (STEM). The program offers scholarships for bachelor’s, master’s, and doctoral degrees. Eligible high…",
+   "type": "Scholarship",
+   "degrees": [
+    "bachelor",
+    "masters",
+    "phd"
+   ],
+   "fields": [
+    "engineering",
+    "science",
+    "health"
+   ],
+   "funding": "fully_funded",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "restricted",
+   "eligibility_note": "Permanent residents",
+   "deadline": "2026-12-04",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": "high",
+   "gpa_note": "GPA on a 4.0",
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-08-31",
+   "prestige": false,
+   "score": 24,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     19,
+     [
+      "engineering",
+      "science",
+      "health"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ],
+    [
+     "final_year",
+     6,
+     null
+    ],
+    [
+     "not_open",
+     -40,
+     "Permanent residents"
+    ]
+   ],
+   "_key": "smart scholarship usa",
+   "also_on": [],
+   "last_seen": "2026-12-03T17:18:39+00:00",
+   "first_seen": "2026-10-30T22:10:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-05T02:54:35+00:00",
+   "reopens": "2027-12-04",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "137f5ac217b2",
+   "title": "Smithsonian National Air and Space Museum School Programs Internship 2027 – Paid $8,000 Opportunity for Undergraduate, Graduate and Doctoral Students",
+   "url": "https://opportunitiesforyouth.org/2026/11/12/national-air-and-space-museum-smithsonian-institution-summer-internship-programme-2026/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Smithsonian National Air and Space Museum School Programs Internship 2027 is a paid internship opportunity for undergraduate students, graduate students, doctoral students and eligible recent graduates interested in education, museum learning and STEAM…",
+   "type": "Internship",
+   "degrees": [
+    "bachelor",
+    "phd"
+   ],
+   "fields": [
+    "computing",
+    "engineering",
+    "science"
+   ],
+   "funding": "paid",
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": "restricted",
+   "eligibility_note": "States citizens",
+   "deadline": "2026-12-04",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-12",
+   "prestige": false,
+   "score": 21,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     20,
+     [
+      "computing",
+      "engineering",
+      "science"
+     ]
+    ],
+    [
+     "paid",
+     16,
+     null
+    ],
+    [
+     "level",
+     2,
+     "phd"
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ],
+    [
+     "current_undergrad",
+     8,
+     null
+    ],
+    [
+     "final_year",
+     6,
+     null
+    ],
+    [
+     "not_open",
+     -40,
+     "States citizens"
+    ]
+   ],
+   "_key": "smithsonian national air space museum school programs internship 8 000 opportunity undergraduate graduate doctoral students",
+   "also_on": [],
+   "last_seen": "2026-12-03T17:18:39+00:00",
+   "first_seen": "2026-11-13T19:41:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-05T02:54:35+00:00",
+   "reopens": "2027-12-04",
+   "reopens_intake": "2027"
+  },
   {
    "id": "b64b6f0b9b45",
    "title": "UNDP Administrative Support Intern 2026 in Ghana",
@@ -82,7 +835,7 @@
    ],
    "_key": "undp administrative support intern ghana",
    "also_on": [],
-   "last_seen": "2026-12-04T09:40:42+00:00",
+   "last_seen": "2026-12-05T02:54:35+00:00",
    "first_seen": "2026-12-01T16:05:00+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-04T09:40:42+00:00",
@@ -454,7 +1207,7 @@
    ],
    "_key": "mcw young leaders fellowship usa",
    "also_on": [],
-   "last_seen": "2026-12-04T20:50:43+00:00",
+   "last_seen": "2026-12-05T02:54:35+00:00",
    "first_seen": "2026-11-19T11:40:03+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-04T09:40:42+00:00",
@@ -818,7 +1571,7 @@
    ],
    "_key": "qatar university scholarships qatar",
    "also_on": [],
-   "last_seen": "2026-12-04T20:50:43+00:00",
+   "last_seen": "2026-12-05T02:54:35+00:00",
    "first_seen": "2026-11-22T11:24:33+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-03T17:18:39+00:00",
@@ -1344,7 +2097,7 @@
    ],
    "_key": "undp energy specialist job rome italy apply an international energy climate development position",
    "also_on": [],
-   "last_seen": "2026-12-04T09:40:42+00:00",
+   "last_seen": "2026-12-05T02:54:35+00:00",
    "first_seen": "2026-12-01T16:05:00+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-03T17:18:39+00:00",
@@ -3951,7 +4704,7 @@
      "url": "https://opportunityportal.info/erasmus-mundus-joint-master-resco-scholarships/"
     }
    ],
-   "last_seen": "2026-12-04T20:50:43+00:00",
+   "last_seen": "2026-12-05T02:54:35+00:00",
    "first_seen": "2026-12-01T16:05:00+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
@@ -4110,7 +4863,7 @@
    ],
    "_key": "mastercard foundation scholarship sciences po",
    "also_on": [],
-   "last_seen": "2026-12-04T20:50:43+00:00",
+   "last_seen": "2026-12-05T02:54:35+00:00",
    "first_seen": "2026-11-06T10:53:29+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
@@ -4698,7 +5451,7 @@
    ],
    "_key": "united nations journalism fellowship qatar",
    "also_on": [],
-   "last_seen": "2026-12-04T20:50:43+00:00",
+   "last_seen": "2026-12-05T02:54:35+00:00",
    "first_seen": "2026-11-06T19:24:20+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
@@ -9644,7 +10397,7 @@
    ],
    "_key": "chang gung university scholarship taiwan",
    "also_on": [],
-   "last_seen": "2026-12-04T20:50:43+00:00",
+   "last_seen": "2026-12-05T02:54:35+00:00",
    "first_seen": "2026-11-23T12:39:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
@@ -9721,7 +10474,7 @@
    ],
    "_key": "govai uk summer fellowship",
    "also_on": [],
-   "last_seen": "2026-12-04T20:50:43+00:00",
+   "last_seen": "2026-12-05T02:54:35+00:00",
    "first_seen": "2026-11-13T19:41:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
@@ -11834,7 +12587,7 @@
    ],
    "_key": "rips summer internship united states",
    "also_on": [],
-   "last_seen": "2026-12-04T20:50:43+00:00",
+   "last_seen": "2026-12-05T02:54:35+00:00",
    "first_seen": "2026-11-19T20:37:48+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-19T20:37:48+00:00",
@@ -16394,7 +17147,7 @@
    ],
    "_key": "cern summer student switzerland",
    "also_on": [],
-   "last_seen": "2026-12-04T20:50:43+00:00",
+   "last_seen": "2026-12-05T02:54:35+00:00",
    "first_seen": "2026-11-10T23:22:30+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-10T23:22:30+00:00",
@@ -17093,7 +17846,7 @@
    ],
    "_key": "kaist visual ai internship south korea",
    "also_on": [],
-   "last_seen": "2026-12-04T20:50:43+00:00",
+   "last_seen": "2026-12-05T02:54:35+00:00",
    "first_seen": "2026-11-06T19:24:20+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-08T06:00:28+00:00",
@@ -17170,7 +17923,7 @@
    ],
    "_key": "national university taiwan scholarships",
    "also_on": [],
-   "last_seen": "2026-12-04T20:50:43+00:00",
+   "last_seen": "2026-12-05T02:54:35+00:00",
    "first_seen": "2026-11-08T06:00:28+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-08T06:00:28+00:00",
@@ -17473,7 +18226,7 @@
    ],
    "_key": "hzdr summer student germany",
    "also_on": [],
-   "last_seen": "2026-12-04T20:50:43+00:00",
+   "last_seen": "2026-12-05T02:54:35+00:00",
    "first_seen": "2026-11-07T17:45:05+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-07T17:45:05+00:00",
