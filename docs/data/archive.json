@@ -1,145 +1,50 @@
 {
- "generated_at": "2026-12-11T05:52:30+00:00",
- "count": 395,
+ "generated_at": "2026-12-11T23:30:20+00:00",
+ "count": 393,
  "items": [
   {
-   "id": "abfaf9ceec3c",
-   "title": "Yokohama National University MEXT Scholarship 2027 in Japan | Fully Funded",
-   "url": "https://www.scholarshipsads.com/yokohama-national-university-mext-scholarship",
-   "source": "scholarshipsads",
-   "org": null,
-   "summary": "There is no single deadline.",
-   "type": "Scholarship",
-   "degrees": [
-    "bachelor",
-    "masters",
-    "phd"
-   ],
-   "fields": [
-    "computing",
-    "engineering",
-    "science"
-   ],
-   "funding": "fully_funded",
-   "country": "Japan",
-   "countries": [
-    "Japan"
-   ],
-   "regions": [
-    "Asia"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "International Students",
-   "deadline": "2026-12-10",
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [
-    "2027"
-   ],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": false,
-   "published": null,
-   "prestige": true,
-   "score": 65,
-   "tier": "high",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     16,
-     [
-      "computing",
-      "engineering",
-      "science"
-     ]
-    ],
-    [
-     "fully_funded",
-     25,
-     null
-    ],
-    [
-     "prestige",
-     10,
-     "MEXT"
-    ],
-    [
-     "level",
-     8,
-     "masters"
-    ]
-   ],
-   "_key": "yokohama national university mext scholarship japan",
-   "also_on": [
-    {
-     "source": "opportunityportal",
-     "url": "https://opportunityportal.info/yokohama-national-university-scholarships/"
-    }
-   ],
-   "last_seen": "2026-12-11T05:52:30+00:00",
-   "first_seen": "2026-10-29T17:16:30+00:00",
-   "archive_reason": "closed",
-   "archived_at": "2026-12-11T05:52:30+00:00",
-   "reopens": "2027-12-10",
-   "reopens_intake": "2027"
-  },
-  {
-   "id": "8870d13a59b0",
-   "title": "5 Fully Funded Leadership Programs in the USA 2027",
-   "url": "https://scholarshipscorner.website/5-fully-funded-leadership-programs-usa/",
+   "id": "ab87f891ae26",
+   "title": "Commonwealth Shared Scholarships 2027-28 in the UK | Fully Funded",
+   "url": "https://scholarshipscorner.website/commonwealth-shared-scholarships/",
    "source": "scholarshipscorner",
    "org": null,
-   "summary": "Are you looking for fully funded leadership programs in the USA in 2027? Several universities and international organizations are offering funded opportunities for students, young professionals, and emerging leaders. These fully funded programs allow…",
-   "type": "Exchange",
-   "degrees": [],
-   "fields": [
-    "health"
+   "summary": "Commonwealth Shared Scholarships 20267-28i s a golden chance for students to pursue their higher studies in the UK for free. The most talented, extraordinary, and promising students are called for this fully-funded UK scholarship who are unable to come to the…",
+   "type": "Scholarship",
+   "degrees": [
+    "masters"
    ],
+   "fields": [],
    "funding": "fully_funded",
-   "country": "United States",
+   "country": "United Kingdom",
    "countries": [
-    "United States"
+    "United Kingdom"
    ],
    "regions": [
-    "North America"
+    "Europe"
    ],
    "eligibility": "open",
-   "eligibility_note": "international applicants",
+   "eligibility_note": "international students",
    "deadline": "2026-12-10",
    "deadline_estimated": false,
    "deadline_note": null,
    "year_limit": null,
    "intakes": [
-    "2027"
+    "2027-ay"
    ],
    "intake_inferred": false,
    "past_intake": false,
    "diversity": false,
    "english_test": null,
    "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
+   "gpa_level": "high",
+   "gpa_note": "first-class",
    "for_women": false,
    "targets_me": false,
    "phd_level": false,
    "rolling": false,
-   "published": "2026-11-16",
+   "published": "2026-12-09",
    "prestige": true,
-   "score": 50,
+   "score": 49,
    "tier": "standard",
    "why": [
     [
@@ -148,13 +53,6 @@
      null
     ],
     [
-     "topic",
-     9,
-     [
-      "health"
-     ]
-    ],
-    [
      "fully_funded",
      25,
      null
@@ -162,18 +60,22 @@
     [
      "prestige",
      10,
-     "Yale"
+     "Commonwealth"
+    ],
+    [
+     "level",
+     8,
+     "masters"
     ]
    ],
-   "_key": "5 leadership programs usa",
+   "_key": "commonwealth shared scholarships uk",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
-   "first_seen": "2026-12-04T20:50:43+00:00",
-   "reopened_at": "2026-12-04T20:50:43+00:00",
+   "last_seen": "2026-12-11T23:30:20+00:00",
+   "first_seen": "2026-12-11T23:30:20+00:00",
    "archive_reason": "closed",
-   "archived_at": "2026-12-11T05:52:30+00:00",
+   "archived_at": "2026-12-11T23:30:20+00:00",
    "reopens": "2027-12-10",
-   "reopens_intake": "2027"
+   "reopens_intake": "2027-ay"
   },
   {
    "id": "6655a5efe1d3",
@@ -310,7 +212,7 @@
    ],
    "_key": "yseali professional exchange usa",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T23:30:20+00:00",
    "first_seen": "2026-11-12T19:54:39+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-11T05:52:30+00:00",
@@ -450,104 +352,6 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-11T05:52:30+00:00",
    "reopens": "2027-12-10",
-   "reopens_intake": "2027"
-  },
-  {
-   "id": "36033136a157",
-   "title": "Gates Cambridge Scholarship 2027 in UK | Fully Funded",
-   "url": "https://www.scholarshipsads.com/gates-cambridge-scholarship-uk",
-   "source": "scholarshipsads",
-   "org": null,
-   "summary": "Different for each course.",
-   "type": "Scholarship",
-   "degrees": [
-    "masters",
-    "phd"
-   ],
-   "fields": [
-    "ai_ml",
-    "data_science",
-    "computing",
-    "biomed",
-    "health",
-    "engineering",
-    "science"
-   ],
-   "funding": "fully_funded",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "International Students",
-   "deadline": "2026-12-08",
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [
-    "2027"
-   ],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": "high",
-   "gpa_note": "academic excellence",
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": false,
-   "published": null,
-   "prestige": true,
-   "score": 88,
-   "tier": "top",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     39,
-     [
-      "ai_ml",
-      "data_science",
-      "computing"
-     ]
-    ],
-    [
-     "fully_funded",
-     25,
-     null
-    ],
-    [
-     "prestige",
-     10,
-     "Gates Cambridge"
-    ],
-    [
-     "level",
-     8,
-     "masters"
-    ]
-   ],
-   "_key": "gates cambridge scholarship uk",
-   "also_on": [
-    {
-     "source": "opportunityportal",
-     "url": "https://opportunityportal.info/cambridge-university-gate-scholarship/"
-    }
-   ],
-   "last_seen": "2026-12-11T05:52:30+00:00",
-   "first_seen": "2026-12-09T20:58:02+00:00",
-   "archive_reason": "closed",
-   "archived_at": "2026-12-10T09:37:23+00:00",
-   "reopens": "2027-12-08",
    "reopens_intake": "2027"
   },
   {
@@ -916,7 +720,8 @@
    "deadline_note": null,
    "year_limit": null,
    "intakes": [
-    "2027"
+    "2027",
+    "2027-summer"
    ],
    "intake_inferred": false,
    "past_intake": false,
@@ -963,13 +768,18 @@
     ]
    ],
    "_key": "white house internship usa",
-   "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "also_on": [
+    {
+     "source": "opportunitiesforyouth",
+     "url": "https://opportunitiesforyouth.org/2026/12/09/white-house-internship-program-summer-2027-in-the-usa-apply-by-january-4-2027/"
+    }
+   ],
+   "last_seen": "2026-12-11T23:30:20+00:00",
    "first_seen": "2026-12-09T20:58:02+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-09T20:58:02+00:00",
    "reopens": "2027-01-14",
-   "reopens_intake": "2027"
+   "reopens_intake": "2027-summer"
   },
   {
    "id": "1faff741a765",
@@ -1938,7 +1748,7 @@
    ],
    "_key": "huaqiao university csc scholarship master s phd",
    "also_on": [],
-   "last_seen": "2026-12-11T05:52:30+00:00",
+   "last_seen": "2026-12-11T23:30:20+00:00",
    "first_seen": "2026-11-14T10:25:42+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-07T02:33:24+00:00",
@@ -2006,7 +1816,7 @@
    ],
    "_key": "rest resilience fellowship germany",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T23:30:20+00:00",
    "first_seen": "2026-11-21T11:01:11+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-07T02:33:24+00:00",
@@ -4368,7 +4178,7 @@
    ],
    "_key": "qatar university scholarships qatar",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T23:30:20+00:00",
    "first_seen": "2026-11-22T11:24:33+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-03T17:18:39+00:00",
@@ -7501,7 +7311,7 @@
      "url": "https://opportunityportal.info/erasmus-mundus-joint-master-resco-scholarships/"
     }
    ],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T23:30:20+00:00",
    "first_seen": "2026-12-01T16:05:00+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
@@ -7660,7 +7470,7 @@
    ],
    "_key": "mastercard foundation scholarship sciences po",
    "also_on": [],
-   "last_seen": "2026-12-11T05:52:30+00:00",
+   "last_seen": "2026-12-11T23:30:20+00:00",
    "first_seen": "2026-11-06T10:53:29+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
@@ -13194,7 +13004,7 @@
    ],
    "_key": "chang gung university scholarship taiwan",
    "also_on": [],
-   "last_seen": "2026-12-11T05:52:30+00:00",
+   "last_seen": "2026-12-11T23:30:20+00:00",
    "first_seen": "2026-11-23T12:39:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
@@ -13271,7 +13081,7 @@
    ],
    "_key": "govai uk summer fellowship",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T23:30:20+00:00",
    "first_seen": "2026-11-13T19:41:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
@@ -15390,7 +15200,7 @@
    ],
    "_key": "rips summer internship united states",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T23:30:20+00:00",
    "first_seen": "2026-11-19T20:37:48+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-19T20:37:48+00:00",
@@ -20726,7 +20536,7 @@
    ],
    "_key": "national university taiwan scholarships",
    "also_on": [],
-   "last_seen": "2026-12-11T05:52:30+00:00",
+   "last_seen": "2026-12-11T23:30:20+00:00",
    "first_seen": "2026-11-08T06:00:28+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-08T06:00:28+00:00",
