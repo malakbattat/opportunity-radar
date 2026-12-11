@@ -1,7 +1,457 @@
 {
- "generated_at": "2026-12-10T09:37:23+00:00",
- "count": 390,
+ "generated_at": "2026-12-11T05:52:30+00:00",
+ "count": 395,
  "items": [
+  {
+   "id": "abfaf9ceec3c",
+   "title": "Yokohama National University MEXT Scholarship 2027 in Japan | Fully Funded",
+   "url": "https://www.scholarshipsads.com/yokohama-national-university-mext-scholarship",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "There is no single deadline.",
+   "type": "Scholarship",
+   "degrees": [
+    "bachelor",
+    "masters",
+    "phd"
+   ],
+   "fields": [
+    "computing",
+    "engineering",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "Japan",
+   "countries": [
+    "Japan"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International Students",
+   "deadline": "2026-12-10",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": null,
+   "prestige": true,
+   "score": 65,
+   "tier": "high",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     16,
+     [
+      "computing",
+      "engineering",
+      "science"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "MEXT"
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ]
+   ],
+   "_key": "yokohama national university mext scholarship japan",
+   "also_on": [
+    {
+     "source": "opportunityportal",
+     "url": "https://opportunityportal.info/yokohama-national-university-scholarships/"
+    }
+   ],
+   "last_seen": "2026-12-11T05:52:30+00:00",
+   "first_seen": "2026-10-29T17:16:30+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-11T05:52:30+00:00",
+   "reopens": "2027-12-10",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "8870d13a59b0",
+   "title": "5 Fully Funded Leadership Programs in the USA 2027",
+   "url": "https://scholarshipscorner.website/5-fully-funded-leadership-programs-usa/",
+   "source": "scholarshipscorner",
+   "org": null,
+   "summary": "Are you looking for fully funded leadership programs in the USA in 2027? Several universities and international organizations are offering funded opportunities for students, young professionals, and emerging leaders. These fully funded programs allow…",
+   "type": "Exchange",
+   "degrees": [],
+   "fields": [
+    "health"
+   ],
+   "funding": "fully_funded",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "international applicants",
+   "deadline": "2026-12-10",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-16",
+   "prestige": true,
+   "score": 50,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     9,
+     [
+      "health"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "Yale"
+    ]
+   ],
+   "_key": "5 leadership programs usa",
+   "also_on": [],
+   "last_seen": "2026-12-10T09:37:23+00:00",
+   "first_seen": "2026-12-04T20:50:43+00:00",
+   "reopened_at": "2026-12-04T20:50:43+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-11T05:52:30+00:00",
+   "reopens": "2027-12-10",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "6655a5efe1d3",
+   "title": "IAFFE Feminist Economics School 2027: Funded Training in Japan",
+   "url": "https://www.scholarshipsads.com/iaffe-feminist-economics-school-japan",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "IAFFE Feminist Economics School 2027: Funded Training in Japan Fully Funded Okayama University Short Training, Non-Degree Social Policy, Economics, Gender and Women Studies Developing Countries, International Students, Women Students Japan Deadline: 10 Dec…",
+   "type": "Course",
+   "degrees": [
+    "bachelor"
+   ],
+   "fields": [
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "Japan",
+   "countries": [
+    "Japan"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "Developing Countries",
+   "deadline": "2026-12-10",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": null,
+   "prestige": false,
+   "score": 45,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     6,
+     [
+      "science"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "iaffe feminist economics school training japan",
+   "also_on": [],
+   "last_seen": "2026-11-28T07:48:01+00:00",
+   "first_seen": "2026-11-27T01:44:11+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-11T05:52:30+00:00",
+   "reopens": "2027-12-10",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "5ca784acc1e9",
+   "title": "YSEALI Professional Exchange Program 2027 in USA | Fully Funded",
+   "url": "https://scholarshipscorner.website/yseali-professional-exchange-program/",
+   "source": "scholarshipscorner",
+   "org": null,
+   "summary": "Applications are now open for the Young Southeast Asian Leaders Initiative Professional Exchange (YSEALI PE) 2027 in the USA. This fully funded exchange program offers young professionals from Southeast Asia a chance to gain practical work experience in the…",
+   "type": "Exchange",
+   "degrees": [],
+   "fields": [],
+   "funding": "fully_funded",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-10",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-12",
+   "prestige": false,
+   "score": 31,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ]
+   ],
+   "_key": "yseali professional exchange usa",
+   "also_on": [],
+   "last_seen": "2026-12-10T09:37:23+00:00",
+   "first_seen": "2026-11-12T19:54:39+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-11T05:52:30+00:00",
+   "reopens": "2027-12-10",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "9cdd0c970839",
+   "title": "YSEALI Professional Exchange Program 2027: Six-Week Fully Sponsored Leadership Exchange in the United States for Southeast Asian Professionals",
+   "url": "https://opportunitiesforyouth.org/2026/10/22/young-southeast-asian-leaders-initiative-professional-fellows-program-2023-call-for-applications-fully-fundedusa/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Young Southeast Asian Leaders Initiative Professional Exchange (YSEALI PE) is inviting eligible young professionals from Southeast Asia to apply for an international exchange programme designed to strengthen leadership, professional development, and…",
+   "type": "Exchange",
+   "degrees": [],
+   "fields": [],
+   "funding": "paid",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-10",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-10-22",
+   "prestige": false,
+   "score": 22,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "paid",
+     16,
+     null
+    ]
+   ],
+   "_key": "yseali professional exchange six week fully sponsored leadership exchange united states southeast asian professionals",
+   "also_on": [],
+   "last_seen": "2026-11-02T06:02:26+00:00",
+   "first_seen": "2026-10-30T22:10:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-11T05:52:30+00:00",
+   "reopens": "2027-12-10",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "5a43d5c53043",
+   "title": "Central Bank of Kenya Internship Program 2026: Apply for a One-Year Banking and Financial Sector Internship",
+   "url": "https://opportunitiesforyouth.org/2026/11/24/central-bank-of-kenya-internship-program-2026-apply-for-a-one-year-banking-and-financial-sector-internship/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Introduction Are you a young Kenyan graduate looking to gain practical experience in banking, finance and the wider financial sector? The Central Bank of Kenya (CBK) is inviting qualified candidates to apply for its Central Bank of Kenya Internship Program…",
+   "type": "Internship",
+   "degrees": [],
+   "fields": [
+    "computing"
+   ],
+   "funding": null,
+   "country": "Kenya",
+   "countries": [
+    "Kenya"
+   ],
+   "regions": [
+    "Sub-Saharan Africa"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-10",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-24",
+   "prestige": false,
+   "score": 21,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     12,
+     [
+      "computing"
+     ]
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ]
+   ],
+   "_key": "central bank kenya internship apply a one year banking financial sector internship",
+   "also_on": [],
+   "last_seen": "2026-12-09T05:44:57+00:00",
+   "first_seen": "2026-11-26T03:34:31+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-11T05:52:30+00:00",
+   "reopens": "2027-12-10",
+   "reopens_intake": "2027"
+  },
   {
    "id": "36033136a157",
    "title": "Gates Cambridge Scholarship 2027 in UK | Fully Funded",
@@ -38,8 +488,7 @@
    "deadline_note": null,
    "year_limit": null,
    "intakes": [
-    "2027",
-    "2027-ay"
+    "2027"
    ],
    "intake_inferred": false,
    "past_intake": false,
@@ -92,18 +541,14 @@
     {
      "source": "opportunityportal",
      "url": "https://opportunityportal.info/cambridge-university-gate-scholarship/"
-    },
-    {
-     "source": "scholarshipscorner",
-     "url": "https://scholarshipscorner.website/gates-cambridge-scholarship/"
     }
    ],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-12-09T20:58:02+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-10T09:37:23+00:00",
    "reopens": "2027-12-08",
-   "reopens_intake": "2027-ay"
+   "reopens_intake": "2027"
   },
   {
    "id": "9f8b41df30af",
@@ -186,7 +631,7 @@
    ],
    "_key": "un economic commission africa senior fellowship prestigious 6 9 month fellowship experienced african professionals addis ababa",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-12-09T05:44:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-10T09:37:23+00:00",
@@ -610,7 +1055,7 @@
    ],
    "_key": "microsoft senior manager intern innovation high level career opportunity united states",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-12-09T05:44:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-09T05:44:57+00:00",
@@ -644,8 +1089,7 @@
    "deadline_note": null,
    "year_limit": null,
    "intakes": [
-    "2027",
-    "2027-ay"
+    "2027"
    ],
    "intake_inferred": false,
    "past_intake": false,
@@ -685,18 +1129,13 @@
     ]
    ],
    "_key": "commonwealth shared scholarship uk",
-   "also_on": [
-    {
-     "source": "scholarshipscorner",
-     "url": "https://scholarshipscorner.website/commonwealth-shared-scholarships/"
-    }
-   ],
-   "last_seen": "2026-12-09T05:44:57+00:00",
+   "also_on": [],
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-12-09T05:44:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-09T05:44:57+00:00",
    "reopens": "2027-12-08",
-   "reopens_intake": "2027-ay"
+   "reopens_intake": "2027"
   },
   {
    "id": "f3d811fcedec",
@@ -844,7 +1283,7 @@
    ],
    "_key": "who early career professionals sexual reproductive health rights opportunity young professionals aged 18 30 to join hrp advisory bodies",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-12-05T11:57:10+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-09T05:44:57+00:00",
@@ -916,7 +1355,7 @@
    ],
    "_key": "arctic youth dialogue iceland opportunity young people aged 18 35 to shape future arctic",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-12-05T11:57:10+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-09T05:44:57+00:00",
@@ -980,119 +1419,11 @@
    ],
    "_key": "global youth leadership opportunity parliament world s religions opens youth ambassador",
    "also_on": [],
-   "last_seen": "2026-12-05T02:54:35+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-12-01T16:05:00+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-09T05:44:57+00:00",
    "reopens": "2027-12-08",
-   "reopens_intake": "2027"
-  },
-  {
-   "id": "eb5b40a7536f",
-   "title": "Green Climate Fund (GCF) Announces 44 Job and Paid Internship Opportunities in South Korea for 2026–2027 | Apply for International Careers in Climate Finance, Law, Communications and Development",
-   "url": "https://opportunitiesforyouth.org/2026/12/07/green-climate-fund-gcf-announces-44-job-and-internship-opportunities-in-south-korea-for-2026-2027-apply-for-international-careers-in-climate-finance-law-communications-and-development/",
-   "source": "opportunitiesforyouth",
-   "org": null,
-   "summary": "The Green Climate Fund (GCF) has announced 44 new job and internship opportunities at its headquarters in Incheon, Republic of Korea (South Korea). The recruitment exercise offers opportunities for students, emerging professionals, experienced specialists…",
-   "type": "Internship",
-   "degrees": [
-    "bachelor",
-    "masters"
-   ],
-   "fields": [
-    "data_science",
-    "computing",
-    "engineering",
-    "science"
-   ],
-   "funding": "paid",
-   "country": "South Korea",
-   "countries": [
-    "South Korea",
-    "United States"
-   ],
-   "regions": [
-    "Asia",
-    "North America"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "developing countries",
-   "deadline": "2026-09-17",
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [
-    "2026-ay",
-    "2026"
-   ],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
-   "for_women": false,
-   "targets_me": true,
-   "phd_level": false,
-   "rolling": false,
-   "published": "2026-12-07",
-   "prestige": false,
-   "score": 72,
-   "tier": "high",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     25,
-     [
-      "data_science",
-      "computing",
-      "engineering"
-     ]
-    ],
-    [
-     "paid",
-     16,
-     null
-    ],
-    [
-     "type",
-     3,
-     "Internship"
-    ],
-    [
-     "current_undergrad",
-     8,
-     null
-    ],
-    [
-     "final_year",
-     6,
-     null
-    ],
-    [
-     "nationality",
-     8,
-     "Palestine"
-    ]
-   ],
-   "_key": "green climate fund announces 44 job internship opportunities south korea",
-   "also_on": [
-    {
-     "source": "scholarshipscorner",
-     "url": "https://scholarshipscorner.website/green-climate-fund-internship-south-korea/"
-    }
-   ],
-   "last_seen": "2026-12-10T09:37:23+00:00",
-   "first_seen": "2026-12-08T04:24:05+00:00",
-   "archive_reason": "closed",
-   "archived_at": "2026-12-08T04:24:05+00:00",
-   "reopens": "2027-09-17",
    "reopens_intake": "2027"
   },
   {
@@ -1255,7 +1586,7 @@
    ],
    "_key": "world food partnerships internship london uk 8 month internship with a monthly stipend up to us 1 000",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-12-05T11:57:10+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-08T04:24:05+00:00",
@@ -1536,7 +1867,7 @@
    ],
    "_key": "unidir researcher associate researcher jobs two full time ai research positions geneva switzerland",
    "also_on": [],
-   "last_seen": "2026-12-09T20:58:02+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-12-05T11:57:10+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-07T02:33:24+00:00",
@@ -1607,7 +1938,7 @@
    ],
    "_key": "huaqiao university csc scholarship master s phd",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-11-14T10:25:42+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-07T02:33:24+00:00",
@@ -1738,7 +2069,7 @@
    ],
    "_key": "smithsonian science education leadership summit apply by december 6 to build a k 12 stem teacher recruitment retention coalition",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-12-06T20:31:26+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-07T02:33:24+00:00",
@@ -2457,7 +2788,7 @@
    ],
    "_key": "airbnb american farmland trust launch 10 000 farm to stay grant funding farmers to expand agritourism farm based tourism",
    "also_on": [],
-   "last_seen": "2026-12-09T20:58:02+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-12-05T11:57:10+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-05T11:57:10+00:00",
@@ -2535,7 +2866,7 @@
    ],
    "_key": "allstate foundation internships usa",
    "also_on": [],
-   "last_seen": "2026-12-09T20:58:02+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-12-05T11:57:10+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-05T11:57:10+00:00",
@@ -5071,7 +5402,7 @@
    ],
    "_key": "university michigan seas phd environment sustainability",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-11-01T06:28:37+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-02T15:08:01+00:00",
@@ -7256,7 +7587,7 @@
    ],
    "_key": "university westminster scholarships uk",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-11-03T10:52:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
@@ -7329,7 +7660,7 @@
    ],
    "_key": "mastercard foundation scholarship sciences po",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-11-06T10:53:29+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
@@ -7405,7 +7736,7 @@
    ],
    "_key": "yenching academy peking university scholarship",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
@@ -10271,7 +10602,7 @@
    ],
    "_key": "erasmus mundus joint master resco scholarships",
    "also_on": [],
-   "last_seen": "2026-12-04T09:40:42+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-11-29T07:27:01+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-29T07:27:01+00:00",
@@ -10456,7 +10787,7 @@
    ],
    "_key": "sabanci university scholarship turkey",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
@@ -10604,7 +10935,7 @@
    ],
    "_key": "yeungnam university psps scholarship",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
@@ -12863,7 +13194,7 @@
    ],
    "_key": "chang gung university scholarship taiwan",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-11-23T12:39:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
@@ -13025,7 +13356,7 @@
    ],
    "_key": "tokyo institute technology mext scholarships",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
@@ -16548,13 +16879,8 @@
     ]
    ],
    "_key": "harvard lead fellowship usa",
-   "also_on": [
-    {
-     "source": "scholarshipscorner",
-     "url": "https://scholarshipscorner.website/harvard-lead-fellowship/"
-    }
-   ],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "also_on": [],
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-16T06:29:34+00:00",
@@ -16736,7 +17062,7 @@
    ],
    "_key": "humboldt research fellowship germany",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-16T06:29:34+00:00",
@@ -19212,7 +19538,7 @@
    ],
    "_key": "chonnam national university scholarships south korea",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-12T00:43:54+00:00",
@@ -20400,7 +20726,7 @@
    ],
    "_key": "national university taiwan scholarships",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-11-08T06:00:28+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-08T06:00:28+00:00",
@@ -21235,7 +21561,7 @@
    ],
    "_key": "asia pacific university japanese government scholarship",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-06T01:33:04+00:00",
@@ -22460,7 +22786,7 @@
    ],
    "_key": "university brunei darussalam ubd graduate scholarship",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-01T06:28:37+00:00",
@@ -22550,7 +22876,7 @@
    ],
    "_key": "university tokyo japanese government scholarship",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-01T06:28:37+00:00",
@@ -23263,7 +23589,7 @@
    ],
    "_key": "kyungpook national university scholarships south korea",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-31T01:41:31+00:00",
@@ -24766,7 +25092,7 @@
    ],
    "_key": "university science technology scholarships south korea",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -25745,7 +26071,7 @@
    ],
    "_key": "siit thailand scholarship masters ph d",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -27892,7 +28218,7 @@
    ],
    "_key": "nordic scholarship sweden",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -29001,7 +29327,7 @@
    ],
    "_key": "kochi university scholarships japan",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -29298,7 +29624,7 @@
    ],
    "_key": "cardiff university scholarships",
    "also_on": [],
-   "last_seen": "2026-12-10T09:37:23+00:00",
+   "last_seen": "2026-12-11T05:52:30+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",

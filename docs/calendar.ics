@@ -8,34 +8,8 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:abfaf9ceec3c@opportunity-radar
-DTSTAMP:20261210T093723Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Deadline: Yokohama National University MEXT Scholarship 2027 in Jap
- an | Fully Funded
-URL:https://www.scholarshipsads.com/yokohama-national-university-mext-schol
- arship
-DESCRIPTION:https://www.scholarshipsads.com/yokohama-national-university-me
- xt-scholarship\nScore 65/100 · Scholarship\nThere is no single deadline.\
- nhttps://malakbattat.github.io/opportunity-radar/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Deadline: Yokohama National University MEXT Scholarship 2027 in
-  Japan | Fully Funded
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Deadline: Yokohama National University MEXT Scholarship 2027 in
-  Japan | Fully Funded
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:e775a74223a3@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Thrive Capital Summer Fellowship 2027 in the USA – Paid
@@ -67,7 +41,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c404cdbdada2@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: WIIS Poland – Northrop Grumman Young Leaders in Securit
@@ -102,7 +76,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7de6c8302206@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Deadline: East Africa Biodesign Fellowship 2027–2028
@@ -127,7 +101,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b3d2e379c5ad@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: MBZUAI Artificial Intelligence Scholarships 2027 in UAE (
@@ -156,7 +130,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e6f071ea0a5a@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Mohamed bin Zayed University MBZUAI Scholarships in UAE 2
@@ -184,7 +158,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:be0adf06efd2@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Purdue University Summer Undergraduate Research Fellowshi
@@ -219,7 +193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:495a8f19e321@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: IncuVersity 2027: Global Two-Year AI Entrepreneurship Pro
@@ -254,7 +228,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:102f50c35678@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: ETH Student Summer Research Fellowship 2027 in Switzerlan
@@ -282,8 +256,33 @@ DESCRIPTION:Deadline: ETH Student Summer Research Fellowship 2027 in Switze
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:a1ba93495934@opportunity-radar
+DTSTAMP:20261211T055230Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Tokai University MEXT Scholarship 2027 (Fully Funded)
+URL:https://opportunityportal.info/tokai-university-mext-scholarship/
+DESCRIPTION:https://opportunityportal.info/tokai-university-mext-scholarshi
+ p/\nScore 88/100 · Scholarship\nTokai University is offering a 2027 MEXT 
+ University Recommendation Scholarship for up to 3 Master’s students in I
+ nformation Science and Technology at the Graduate School of Engineering. T
+ he program starts in September 2027\, making it a strong option for…\nht
+ tps://malakbattat.github.io/opportunity-radar/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Deadline: Tokai University MEXT Scholarship 2027 (Fully Funded)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Deadline: Tokai University MEXT Scholarship 2027 (Fully Funded)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:34f4ed86bea0@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deadline: OECD Temporary Junior Policy Analyst – Research and Sta
@@ -318,7 +317,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b4382ea2ab30@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Deadline: DAAD In-Region Scholarship 2027 | Fully Funded
@@ -340,7 +339,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:61fa37ac3638@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Deadline: UNESCO Thailand Is Recruiting an Education Statistics Off
@@ -375,7 +374,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cc5f85beb14f@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Deadline: UTRIP Summer Internship in Japan 2027 | Funded
@@ -400,7 +399,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f15d3820da1e@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Deadline: Fully Funded A&A Excursion to CERN 2027 in Switzerland fo
@@ -430,7 +429,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:78bdd61b2b98@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Harvard Growth Lab Policy Research Fellowship 2027: Paid 
@@ -465,7 +464,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f647bcef95ab@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: UNDP Seoul Policy Centre Internships 2027: Six Full-Time 
@@ -503,7 +502,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:94f5e07cdb73@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: FFVT Fellowship Programme 2027 in Germany: Fully Funded R
@@ -537,8 +536,38 @@ DESCRIPTION:Deadline: FFVT Fellowship Programme 2027 in Germany: Fully Fund
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:745f8df3b9f4@opportunity-radar
+DTSTAMP:20261211T055230Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: WAHO 36 Fully Funded Master’s and PhD Scholarships in P
+ ublic Health 2026-2027 | Study in West Africa
+URL:https://opportunitiesforyouth.org/2026/12/09/waho-36-fully-funded-maste
+ rs-and-phd-scholarships-in-public-health-2026-2027-study-in-west-africa/
+DESCRIPTION:https://opportunitiesforyouth.org/2026/12/09/waho-36-fully-fund
+ ed-masters-and-phd-scholarships-in-public-health-2026-2027-study-in-west-a
+ frica/\nScore 80/100 · Scholarship\nThe West African Health Organisation 
+ (WAHO)\, in collaboration with the Association Galien Africa (AGA)\, is in
+ viting applications for its 2026–2027 Public Health Scholarship Programm
+ e. This initiative offers 36 fully funded scholarships to eligible young
+ …\nhttps://malakbattat.github.io/opportunity-radar/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Deadline: WAHO 36 Fully Funded Master’s and PhD Scholarships 
+ in Public Health 2026-2027 | Study in West Africa
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Deadline: WAHO 36 Fully Funded Master’s and PhD Scholarships 
+ in Public Health 2026-2027 | Study in West Africa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:eec2c1850b28@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Expected deadline: EPFL Summer Fellowship
@@ -560,7 +589,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ffe113e0da33@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: IMF Research Analyst Program (RAP) 2027: International Mo
@@ -591,7 +620,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eca2377265d6@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: a16z FDE Fellowship 2027: Apply for an Eight-Week Fellows
@@ -622,7 +651,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0b453a693870@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Google Gemini Student Plan 2026 | Google AI Plus Free for
@@ -650,7 +679,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:de80558416e2@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Nanyang President’s Graduate Scholarship 2027 (Fully Fu
@@ -678,7 +707,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:227f545f8f6e@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: INTERACT-Africa Scholarships 2026/2027: Fully Funded Post
@@ -716,7 +745,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:432c6cc55e4e@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Deadline: NPU Chinese Government Scholarships 2027 in China (Fully 
@@ -744,7 +773,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dfaf7812bca0@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Deadline: FASPE Fellowship 2027 in Germany and Poland (Fully Funded
@@ -772,7 +801,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:72eee9dd84b7@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Deadline: KAUST King Abdullah University Scholarship In Saudi Arabi
@@ -800,7 +829,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fd48a75b2fdb@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: SAA EU Public Affairs and Communication Internship 2027 i
@@ -830,7 +859,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:94e39ba9f9b4@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Amazon Future Engineer Scholarship 2027: Apply for Up to 
@@ -862,7 +891,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:80fa221f6857@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: ACS Public Policy Fellowships 2027: Fully Funded Science 
@@ -896,34 +925,33 @@ DESCRIPTION:Deadline: ACS Public Policy Fellowships 2027: Fully Funded Scie
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ac35fb2c8186@opportunity-radar
-DTSTAMP:20261210T093723Z
+UID:be052310dc09@opportunity-radar
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:Deadline: OpenAI Foundation Fellowship 2027 for AI Engineers
-URL:https://www.scholarshipsads.com/openai-foundation-fellowship-ai-enginee
- rs
-DESCRIPTION:https://www.scholarshipsads.com/openai-foundation-fellowship-ai
- -engineers\nScore 89/100 · Fellowship\nOpenAI Foundation Fellowship 2027 
- for AI Engineers Fully Funded Fellowship\, Non-Degree Software Engineering
- \, Applied AI and LLM engineering\, LLM evaluation and AI safety\, AI agen
- ts and workflow automation\, Data engineering and systems integration\, So
- ftware…\nhttps://malakbattat.github.io/opportunity-radar/
+SUMMARY:Deadline: OpenAI Foundation Fellowship 2027 (Fully Funded)
+URL:https://opportunityportal.info/openai-foundation-fellowship/
+DESCRIPTION:https://opportunityportal.info/openai-foundation-fellowship/\nS
+ core 86/100 · Fellowship\nThe OpenAI Foundation Fellowship 2027 is a sele
+ ctive\, two-year paid fellowship that places software and AI engineers as 
+ full-time employees inside leading nonprofits around the world. For engine
+ ers comparing AI fellowships for software engineers or paid tech…\nhttps
+ ://malakbattat.github.io/opportunity-radar/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:Deadline: OpenAI Foundation Fellowship 2027 for AI Engineers
+DESCRIPTION:Deadline: OpenAI Foundation Fellowship 2027 (Fully Funded)
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:Deadline: OpenAI Foundation Fellowship 2027 for AI Engineers
+DESCRIPTION:Deadline: OpenAI Foundation Fellowship 2027 (Fully Funded)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c15523a87710@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Deadline: France Eiffel Excellence Scholarship | Fully Funded
@@ -948,7 +976,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:98b87ed90a08@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Deadline: Oxford Pershing Square Graduate Scholarships In UK | Full
@@ -977,7 +1005,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a85a77fd36e4@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Deadline: Changemakers for Responsible Tech & AI 2027
@@ -1003,7 +1031,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8645a8a66d4c@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Deadline: Columbia University HBCU Fellowship Program 2027
@@ -1029,7 +1057,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:36b227e5ba8a@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Harvard Berkman Klein Center Fellowship 2027–2028 | Ful
@@ -1059,8 +1087,43 @@ DESCRIPTION:Deadline: Harvard Berkman Klein Center Fellowship 2027–2028 |
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:68098463acc2@opportunity-radar
+DTSTAMP:20261211T055230Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: ITU\, UNDP and UNESCO Free Online Training 2027: Data Gov
+ ernance for Inclusive Digital and AI Futures – Fully Funded Opportunity 
+ for Government Officials and Policymakers
+URL:https://opportunitiesforyouth.org/2026/12/09/itu-undp-and-unesco-free-o
+ nline-training-2027-data-governance-for-inclusive-digital-and-ai-futures-f
+ ully-funded-opportunity-for-government-officials-and-policymakers/
+DESCRIPTION:https://opportunitiesforyouth.org/2026/12/09/itu-undp-and-unesc
+ o-free-online-training-2027-data-governance-for-inclusive-digital-and-ai-f
+ utures-fully-funded-opportunity-for-government-officials-and-policymakers/
+ \nScore 97/100 · Course\nAre you a government official\, policymaker\, IC
+ T specialist\, digital transformation professional\, or technical expert i
+ nterested in strengthening data governance and promoting responsible artif
+ icial intelligence across your country? The International…\nhttps://mala
+ kbattat.github.io/opportunity-radar/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Deadline: ITU\, UNDP and UNESCO Free Online Training 2027: Data
+  Governance for Inclusive Digital and AI Futures – Fully Funded Opportun
+ ity for Government Officials and Policymakers
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Deadline: ITU\, UNDP and UNESCO Free Online Training 2027: Data
+  Governance for Inclusive Digital and AI Futures – Fully Funded Opportun
+ ity for Government Officials and Policymakers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:61d63bfa30c8@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Fully Funded University of Oxford DPhil Studentship in Pu
@@ -1095,7 +1158,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:010447a5a8e4@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: French Government Eiffel Excellence Scholarship 2027 (Ful
@@ -1123,7 +1186,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e0797b94610c@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: RIKEN CBS Summer Program 2027 in Japan (Travel & Accommod
@@ -1151,7 +1214,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3175efc9317e@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Broad Summer Research Program 2027 in USA (Fully Funded)
@@ -1178,7 +1241,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a8ec0fafd608@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Deadline: Erasmus Mundus Journalism Master’s Degree Scholarship 2
@@ -1208,7 +1271,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:53f766b66f4a@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: VBC Summer School 2027 in Vienna\, Austria: Fully Funded 
@@ -1243,7 +1306,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1c0d0cf4d0b3@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: Global Undergraduate Exchange Program in USA | GLOBAL UGR
@@ -1272,7 +1335,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5c948c9b2a7f@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: Study in Europe with 23 Fully Funded Scholarships: Erasmu
@@ -1307,7 +1370,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7a5dc079c3ef@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: Chinese Government Scholarship at Hainan Normal Universit
@@ -1336,39 +1399,8 @@ DESCRIPTION:Deadline: Chinese Government Scholarship at Hainan Normal Unive
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:4b37d7404b44@opportunity-radar
-DTSTAMP:20261210T093723Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:Deadline: Queen Elizabeth Commonwealth Scholarships 2027 – Fully 
- Funded Master’s Scholarships in 8 Commonwealth Countries | Apply Now
-URL:https://opportunitiesforyouth.org/2026/11/27/queen-elizabeth-commonweal
- th-scholarships-2027-fully-funded-masters-scholarships-in-8-commonwealth-c
- ountries-apply-now/
-DESCRIPTION:https://opportunitiesforyouth.org/2026/11/27/queen-elizabeth-co
- mmonwealth-scholarships-2027-fully-funded-masters-scholarships-in-8-common
- wealth-countries-apply-now/\nScore 84/100 · Scholarship\nThe Queen Elizab
- eth Commonwealth Scholarships (QECS) 2027 offer an outstanding opportunity
-  for international students to pursue a fully funded two-year master’s d
- egree at selected universities in low- and middle-income Commonwealth coun
- tries. These…\nhttps://malakbattat.github.io/opportunity-radar/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Deadline: Queen Elizabeth Commonwealth Scholarships 2027 – Fu
- lly Funded Master’s Scholarships in 8 Commonwealth Countries | Apply Now
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Deadline: Queen Elizabeth Commonwealth Scholarships 2027 – Fu
- lly Funded Master’s Scholarships in 8 Commonwealth Countries | Apply Now
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:a1d2076d61a8@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Deadline: Digital Humanism Fellowship 2027-2028 in Vienna\, Austria
@@ -1396,7 +1428,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:45f0c36d0f76@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Impact AI Fellowship 2027 in Germany (Fully Funded)
@@ -1421,7 +1453,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e525b3cc9cd0@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Data & Society New Futures Fellowship 2027: Earn a US$10\
@@ -1452,7 +1484,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f0e922872dbc@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: 2027 STARS Fellowship at Cornell University in the USA | 
@@ -1483,7 +1515,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:936faa1a8c4d@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: Swedish Institute Pioneering Women in STEM Scholarship 20
@@ -1513,7 +1545,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6aadadf8d632@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: SI Scholarship for Global Professionals 2027/2028 in Swed
@@ -1543,7 +1575,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:458b8704f9df@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Deadline: University of Debrecen Stipendium Hungaricum Scholarship 
@@ -1571,7 +1603,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f8472fdf3f5a@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Deadline: 2027–2028 CEGA Fellowship Program at UC Berkeley: Resea
@@ -1602,7 +1634,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6fdf000e39d6@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Deadline: AFS Global STEM Academies 2027: Fully Funded Internationa
@@ -1633,7 +1665,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4af2d38068c0@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Deadline: CERN OPENLAB Summer Student Programme 2027 in Switzerland
@@ -1667,7 +1699,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:012c15e171fa@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Deadline: NIH Summer Internship Program 2027 (SIP): Paid Research I
@@ -1702,7 +1734,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ac7bfd5280a1@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Deadline: GLOBAL COOP Erasmus Mundus Joint Master 2027
@@ -1727,7 +1759,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d1f0c75224ec@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: LawAI Summer Fellowship 2027 in USA (Fully Funded)
@@ -1752,7 +1784,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ec90023b6c40@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Deadline: Erasmus Mundus AMIR Scholarship 2027 (Fully Funded)
@@ -1777,7 +1809,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:91bba5831b92@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Asia House Fellowship 2027/2028: Apply for a Fully Funded
@@ -1808,7 +1840,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:75581874bc60@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Cambridge Digital Minds Fellowship 2027 in the United Kin
@@ -1843,7 +1875,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5d2372f9454f@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Asia House Fellowship 2027: £24\,000 for Early-Career Re
@@ -1871,7 +1903,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:63ef3dd6034e@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: Donghua University Chinese Government Scholarship 2027
@@ -1899,7 +1931,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b93e55cbd9bd@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Expected deadline: Aalto Science Institute International Summer Res
@@ -1927,7 +1959,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:70adc58292c2@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: IMFSE Fire Safety Engineering Master's 2027: Funding & Fe
@@ -1956,7 +1988,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d97a2fe37e44@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Deadline: UCLA Public Health Scholars Training Program 2027: $4\,00
@@ -1991,7 +2023,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:237aab4af3d5@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: UTokyo Amgen Scholars Program 2027: Paid Summer Research 
@@ -2019,7 +2051,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ad9e3191e3ad@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Hamad Bin Khalifa University (HBKU) Scholarship 2027 | Qa
@@ -2048,7 +2080,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bad44143755a@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Hammad Bin Khalifa University Qatar Scholarship 2027 (Ful
@@ -2077,7 +2109,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d6386448181f@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: University of Tokyo Amgen Scholars Program In Japan 2027 
@@ -2105,7 +2137,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:437c7b24df9c@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Stanford University Summer Fellowship in USA 2027 | Fully
@@ -2134,7 +2166,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f596d4a876ea@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: NUS Amgen Scholars Program 2027 in Singapore & Japan | Fu
@@ -2161,36 +2193,8 @@ DESCRIPTION:Deadline: NUS Amgen Scholars Program 2027 in Singapore & Japan
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:85f5fc3711ce@opportunity-radar
-DTSTAMP:20261210T093723Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-SUMMARY:Deadline: UTokyo Amgen Scholars Program in Japan 2027 | Fully Funde
- d
-URL:https://scholarshipscorner.website/utokyo-amgen-scholars-program/
-DESCRIPTION:https://scholarshipscorner.website/utokyo-amgen-scholars-progra
- m/\nScore 71/100 · Fellowship\nCall for applications for the UTokyo Amgen
-  Scholars Program 2027. A fully funded summer internship in Japan for unde
- rgraduate students from the Asia region. The duration of the Amgen summer 
- program is 8-9 weeks. Japan offers world-class research experience at…\n
- https://malakbattat.github.io/opportunity-radar/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Deadline: UTokyo Amgen Scholars Program in Japan 2027 | Fully F
- unded
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Deadline: UTokyo Amgen Scholars Program in Japan 2027 | Fully F
- unded
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2063f344ba21@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Air Force Science & Technology Fellowship Program (AF STE
@@ -2224,8 +2228,36 @@ DESCRIPTION:Deadline: Air Force Science & Technology Fellowship Program (AF
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:85f5fc3711ce@opportunity-radar
+DTSTAMP:20261211T055230Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: UTokyo Amgen Scholars Program in Japan 2027 | Fully Funde
+ d
+URL:https://scholarshipscorner.website/utokyo-amgen-scholars-program/
+DESCRIPTION:https://scholarshipscorner.website/utokyo-amgen-scholars-progra
+ m/\nScore 71/100 · Fellowship\nCall for applications for the UTokyo Amgen
+  Scholars Program 2027. A fully funded summer internship in Japan for unde
+ rgraduate students from the Asia region. The duration of the Amgen summer 
+ program is 8-9 weeks. Japan offers world-class research experience at…\n
+ https://malakbattat.github.io/opportunity-radar/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Deadline: UTokyo Amgen Scholars Program in Japan 2027 | Fully F
+ unded
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Deadline: UTokyo Amgen Scholars Program in Japan 2027 | Fully F
+ unded
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:21bdeb0297a9@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Shanghai Ocean University CSC Scholarship 2027
@@ -2251,7 +2283,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9f236d19db5b@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: Rockefeller University Summer Fellowship 2027 in USA | Fu
@@ -2280,7 +2312,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8880a57aa80a@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Deadline: TCCM Erasmus Mundus Scholarship 2027 in Europe | Fully Fu
@@ -2308,7 +2340,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d6ea1b8cbe36@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Deadline: Fulbright UK Summer Institutes 2027: Fully Funded 2–4 W
@@ -2338,7 +2370,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecc7c56624ea@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Expected deadline: ISTA Summer Fellowship
@@ -2361,7 +2393,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:25d5e7ea9cb2@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Deadline: AAPM DREAM Fellowship 2027 in the USA and Canada: $6\,000
@@ -2396,7 +2428,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5ebb8febe3e5@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Deadline: Heidelberg Laureate Forum 2027 for Young Researchers
@@ -2422,7 +2454,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cb263889862b@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Expected deadline: The Cornell\, Maryland\, Max Planck Pre-doctoral
@@ -2447,7 +2479,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2d2805e6a27c@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: SJTU Chinese Government Scholarship 2027: Fully Funded MS
@@ -2475,7 +2507,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aacb9342721a@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: Chinese Government Scholarship at Guangxi University 2027
@@ -2503,7 +2535,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2fb661306254@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: Erasmus Mundus CNE Scholarship 2027: Chemical Nanoenginee
@@ -2533,7 +2565,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bdd0b12a602e@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Deadline: Smithsonian Environmental Research Center 2027 Summer Int
@@ -2568,7 +2600,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:faf5954b7143@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Deadline: UKRI Policy Fellowships 2027: Apply for £220\,000 Fundin
@@ -2603,7 +2635,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dd252019127d@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:Deadline: CALTECH Summer Research Fellowship 2027 in USA | Paid Fel
@@ -2631,7 +2663,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:72596bd56b9e@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: Microsoft Imagine Cup 2027: Win Up to $250\,000 in Cash\,
@@ -2659,7 +2691,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b88a10c5be1e@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: University of Chinese Academy of Sciences (UCAS) Scholars
@@ -2694,7 +2726,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:21b5a679d58c@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Deadline: VLIR-UOS ICP Connect Scholarship 2027-2028 in Belgium (Fu
@@ -2722,7 +2754,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:086d031a9fef@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Deadline: Tsinghua University Amgen Scholars Program 2027 | Fully F
@@ -2751,7 +2783,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:661cac94c968@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Deadline: John M. Belk Impact Fellowship 2027–2028: Apply for a P
@@ -2786,7 +2818,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3904c52429ac@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:Expected deadline: INSAIT Summer Undergraduate Research Fellowship 
@@ -2811,7 +2843,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:92d72d45e881@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Deadline: TaiwanICDF International Higher Education Scholarship 202
@@ -2840,7 +2872,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d13c281429f8@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Deadline: Tsinghua Amgen Internship Program 2027 (Fully Funded)
@@ -2864,61 +2896,8 @@ DESCRIPTION:Deadline: Tsinghua Amgen Internship Program 2027 (Fully Funded)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8c26775a7a2d@opportunity-radar
-DTSTAMP:20261210T093723Z
-DTSTART;VALUE=DATE:20270315
-DTEND;VALUE=DATE:20270316
-SUMMARY:Deadline: Taiwan ICDF Scholarship Program 2027 | Fully Funded
-URL:https://scholarshipscorner.website/taiwan-icdf-scholarship-program/
-DESCRIPTION:https://scholarshipscorner.website/taiwan-icdf-scholarship-prog
- ram/\nScore 69/100 · Scholarship\nThe wait is over.The Taiwan ICDF Schola
- rship Program is designed for individuals from developing countries. This 
- fully funded scholarship program offers bachelor’s\, master’s and Ph.D
- . programs through its partner universities in Taiwan. Participants will g
- ain…\nhttps://malakbattat.github.io/opportunity-radar/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Deadline: Taiwan ICDF Scholarship Program 2027 | Fully Funded
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Deadline: Taiwan ICDF Scholarship Program 2027 | Fully Funded
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:1490269eea7a@opportunity-radar
-DTSTAMP:20261210T093723Z
-DTSTART;VALUE=DATE:20270415
-DTEND;VALUE=DATE:20270416
-SUMMARY:Deadline: OIST Research Internship in Japan 2027 (Fully Funded Inte
- rnship Program)
-URL:https://scholarshipscorner.website/oist-research-internship/
-DESCRIPTION:https://scholarshipscorner.website/oist-research-internship/\nS
- core 83/100 · Research\nThe applications for the OIST Research Internship
-  2027 are now open. This is a fully funded internship program in Japan for
-  international students. The duration of the internship is 3-6 months. The
-  internship is offered by the OIST Graduate School to help…\nhttps://mal
- akbattat.github.io/opportunity-radar/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:Deadline: OIST Research Internship in Japan 2027 (Fully Funded 
- Internship Program)
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:Deadline: OIST Research Internship in Japan 2027 (Fully Funded 
- Internship Program)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:d5c03eac2166@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Expected deadline: UIUC++ Summer Research in Software Engineering (
@@ -2944,7 +2923,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a8635ac4f692@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Deadline: EURECOM Excellence Scholarship In France 2027 (Funded)
@@ -2971,7 +2950,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:045c456e51c6@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:Deadline: Central South University China Silk Road Scholarship 2027
@@ -3000,7 +2979,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d77a1ef46c04@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270903
 SUMMARY:Deadline: Maastricht University Scholarships 2027 in Netherlands | 
@@ -3028,7 +3007,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:659f35e7e562@opportunity-radar
-DTSTAMP:20261210T093723Z
+DTSTAMP:20261211T055230Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270925
 SUMMARY:Deadline: KAUST Microelectronics Winter Camp 2027 in Saudi Arabia |
