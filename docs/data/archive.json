@@ -1,7 +1,519 @@
 {
- "generated_at": "2026-12-17T19:44:58+00:00",
- "count": 454,
+ "generated_at": "2026-12-18T00:35:21+00:00",
+ "count": 461,
  "items": [
+  {
+   "id": "8ff9a8c1c0b8",
+   "title": "GSMA Innovation Fund for AI-Enabled Financial Health 2026: Grant Funding and Venture-Building Support for AI Startups in Africa and Asia",
+   "url": "https://opportunitiesforyouth.org/2026/11/24/gsma-innovation-fund-for-ai-enabled-financial-health-2026-grant-funding-and-venture-building-support-for-ai-startups-in-africa-and-asia/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The GSMA Innovation Fund for AI-Enabled Financial Health is inviting applications from innovative businesses developing artificial intelligence (AI)-enabled solutions that improve financial health among underserved populations in low- and middle-income…",
+   "type": "Grant",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "medical_ai",
+    "health"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [
+    "Sub-Saharan Africa"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-17",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": true,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-24",
+   "prestige": false,
+   "score": 61,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     50,
+     [
+      "ai_ml",
+      "medical_ai",
+      "health"
+     ]
+    ],
+    [
+     "women",
+     5,
+     null
+    ]
+   ],
+   "_key": "gsma innovation fund ai enabled financial health grant funding venture building support ai startups africa asia",
+   "also_on": [],
+   "last_seen": "2026-12-17T05:51:55+00:00",
+   "first_seen": "2026-11-26T03:34:31+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-18T00:35:21+00:00",
+   "reopens": "2027-12-17",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "962b2a126043",
+   "title": "Mozilla Foundation Fellowship 2027–2028: Apply for Up to $125,000 in Funding to Build a Better Technology Future",
+   "url": "https://opportunitiesforyouth.org/2026/10/29/mozilla-foundation-fellowship-2027-2028-apply-for-up-to-125000-in-funding-to-build-a-better-technology-future/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Mozilla Foundation Fellowship 2027–2028 is inviting applications from visionary technology builders, innovators, researchers, founders, artists, and change-makers who want to shape a more open, inclusive, trustworthy, and people-centered digital future…",
+   "type": "Fellowship",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "computing",
+    "biomed",
+    "engineering"
+   ],
+   "funding": "paid",
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-17",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-ay"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-10-29",
+   "prestige": false,
+   "score": 61,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     28,
+     [
+      "ai_ml",
+      "computing",
+      "biomed"
+     ]
+    ],
+    [
+     "paid",
+     11,
+     null
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "mozilla foundation fellowship apply up to 125 000 funding to build a better technology future",
+   "also_on": [],
+   "last_seen": "2026-11-10T07:17:46+00:00",
+   "first_seen": "2026-10-30T22:10:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-18T00:35:21+00:00",
+   "reopens": "2027-12-17",
+   "reopens_intake": "2027-ay"
+  },
+  {
+   "id": "6e9ada40fb6d",
+   "title": "Tor Community Fellowship 2027: USD 500 Monthly Stipend",
+   "url": "https://www.scholarshipsads.com/tor-community-fellowship",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "Tor Community Fellowship 2027: USD 500 Monthly Stipend Fully Funded Fellowship, Short Training, Non-Degree Human Rights, Digital Security Skills, Digital Rights Developing Countries, Latin Americans, Asian Students, African Students, Middle East Students All…",
+   "type": "Fellowship",
+   "degrees": [],
+   "fields": [],
+   "funding": "fully_funded",
+   "country": null,
+   "countries": [],
+   "regions": [
+    "Middle East & North Africa"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "Developing Countries",
+   "deadline": "2026-12-17",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": null,
+   "prestige": false,
+   "score": 47,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "tor community fellowship usd 500 monthly stipend",
+   "also_on": [],
+   "last_seen": "2026-11-26T16:54:35+00:00",
+   "first_seen": "2026-11-25T19:15:38+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-18T00:35:21+00:00",
+   "reopens": "2027-12-17",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "34db24d528af",
+   "title": "Eligibility Requirements for the 2027 WIPO IP Moot Court Competition",
+   "url": "https://opportunitiesforyouth.org/2026/11/01/eligibility-requirements-for-the-2027-wipo-ip-moot-court-competition/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The competition is open to university teams of law students who satisfy specific age, academic, institutional, and professional requirements. Applicants should carefully review the eligibility conditions before beginning the application process. 1. Age…",
+   "type": "Competition",
+   "degrees": [
+    "bachelor",
+    "masters",
+    "phd"
+   ],
+   "fields": [
+    "ai_ml"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-17",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-01",
+   "prestige": false,
+   "score": 40,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     18,
+     [
+      "ai_ml"
+     ]
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "eligibility requirements wipo ip moot court competition",
+   "also_on": [],
+   "last_seen": "2026-11-12T11:09:19+00:00",
+   "first_seen": "2026-11-07T10:08:35+00:00",
+   "reopened_at": "2026-11-07T10:08:35+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-18T00:35:21+00:00",
+   "reopens": "2027-12-17",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "98a3e96d8fd6",
+   "title": "WIPO Young Experts Program 2027–2028: Eligibility, Benefits and How to Apply",
+   "url": "https://opportunitiesforyouth.org/2026/12/05/wipo-young-experts-program-2027-2028-eligibility-benefits-and-how-to-apply/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Key Details Program: WIPO Young Experts Program (YEP), 2027–2028 cohort Location: Geneva, Switzerland Duration: 24 months Monthly stipend: CHF 5,000 Application deadline: December 17, 2026 Program start date: May 1, 2027 Age requirement: No more than 30 years…",
+   "type": "Fellowship",
+   "degrees": [],
+   "fields": [],
+   "funding": "paid",
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": "open",
+   "eligibility_note": "worldwide",
+   "deadline": "2026-12-17",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-ay"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-05",
+   "prestige": false,
+   "score": 38,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "paid",
+     16,
+     null
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "wipo young experts eligibility benefits how to apply",
+   "also_on": [],
+   "last_seen": "2026-12-17T19:44:58+00:00",
+   "first_seen": "2026-12-05T11:57:10+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-18T00:35:21+00:00",
+   "reopens": "2027-12-17",
+   "reopens_intake": "2027-ay"
+  },
+  {
+   "id": "d697932151b5",
+   "title": "Tor Community Fellowship 2027: Applications Open for Human Rights Defenders, Journalists, Technologists, and Researchers",
+   "url": "https://opportunitiesforyouth.org/2026/11/23/tor-community-fellowship-2027-applications-open-for-human-rights-defenders-journalists-technologists-and-researchers/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Tor Project has officially announced the launch of the Tor Community Fellowship, a new six-month learning and development opportunity designed to strengthen knowledge and practical skills in digital rights, internet censorship, online privacy, anonymity…",
+   "type": "Fellowship",
+   "degrees": [],
+   "fields": [],
+   "funding": "paid",
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-17",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-23",
+   "prestige": false,
+   "score": 33,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "paid",
+     11,
+     null
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "tor community fellowship human rights defenders journalists technologists researchers",
+   "also_on": [],
+   "last_seen": "2026-12-17T05:51:55+00:00",
+   "first_seen": "2026-11-24T23:53:59+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-18T00:35:21+00:00",
+   "reopens": "2027-12-17",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "c518afefc5f7",
+   "title": "UNICEF Canada Youth Advocacy Program 2027: Applications Open for Young People Aged 13–24",
+   "url": "https://opportunitiesforyouth.org/2026/11/26/unicef-canada-youth-advocacy-program-2027-applications-open-for-young-people-aged-13-24/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Young people in Canada who want to speak up for children’s rights and create meaningful change in their communities have an opportunity to strengthen their advocacy skills through the UNICEF Canada Youth Advocacy Program 2027. Applications are now open for…",
+   "type": "Course",
+   "degrees": [],
+   "fields": [],
+   "funding": "paid",
+   "country": "Canada",
+   "countries": [
+    "Canada"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-17",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-26",
+   "prestige": true,
+   "score": 27,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "paid",
+     11,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "UNICEF"
+    ]
+   ],
+   "_key": "unicef canada youth advocacy young people aged 13 24",
+   "also_on": [],
+   "last_seen": "2026-12-10T09:37:23+00:00",
+   "first_seen": "2026-11-28T07:48:01+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-18T00:35:21+00:00",
+   "reopens": "2027-12-17",
+   "reopens_intake": "2027"
+  },
   {
    "id": "102f50c35678",
    "title": "ETH Student Summer Research Fellowship 2027 in Switzerland | Fully Funded",
@@ -94,7 +606,7 @@
    ],
    "_key": "eth student summer research fellowship switzerland",
    "also_on": [],
-   "last_seen": "2026-12-17T19:44:58+00:00",
+   "last_seen": "2026-12-18T00:35:21+00:00",
    "first_seen": "2026-11-19T20:37:48+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-17T00:04:53+00:00",
@@ -746,7 +1258,7 @@
    ],
    "_key": "mohamed bin zayed university mbzuai scholarships uae",
    "also_on": [],
-   "last_seen": "2026-12-17T19:44:58+00:00",
+   "last_seen": "2026-12-18T00:35:21+00:00",
    "first_seen": "2026-11-15T06:32:09+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-16T05:56:49+00:00",
@@ -4882,7 +5394,7 @@
    ],
    "_key": "commonwealth shared scholarships uk",
    "also_on": [],
-   "last_seen": "2026-12-17T19:44:58+00:00",
+   "last_seen": "2026-12-18T00:35:21+00:00",
    "first_seen": "2026-12-11T23:30:20+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-11T23:30:20+00:00",
@@ -5580,7 +6092,7 @@
    ],
    "_key": "white house internship usa",
    "also_on": [],
-   "last_seen": "2026-12-17T19:44:58+00:00",
+   "last_seen": "2026-12-18T00:35:21+00:00",
    "first_seen": "2026-12-09T20:58:02+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-09T20:58:02+00:00",
@@ -6560,7 +7072,7 @@
    ],
    "_key": "huaqiao university csc scholarship master s phd",
    "also_on": [],
-   "last_seen": "2026-12-17T19:44:58+00:00",
+   "last_seen": "2026-12-18T00:35:21+00:00",
    "first_seen": "2026-11-14T10:25:42+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-07T02:33:24+00:00",
@@ -6628,7 +7140,7 @@
    ],
    "_key": "rest resilience fellowship germany",
    "also_on": [],
-   "last_seen": "2026-12-17T19:44:58+00:00",
+   "last_seen": "2026-12-18T00:35:21+00:00",
    "first_seen": "2026-11-21T11:01:11+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-07T02:33:24+00:00",
@@ -8990,7 +9502,7 @@
    ],
    "_key": "qatar university scholarships qatar",
    "also_on": [],
-   "last_seen": "2026-12-17T19:44:58+00:00",
+   "last_seen": "2026-12-18T00:35:21+00:00",
    "first_seen": "2026-11-22T11:24:33+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-03T17:18:39+00:00",
@@ -12123,7 +12635,7 @@
      "url": "https://opportunityportal.info/erasmus-mundus-joint-master-resco-scholarships/"
     }
    ],
-   "last_seen": "2026-12-17T19:44:58+00:00",
+   "last_seen": "2026-12-18T00:35:21+00:00",
    "first_seen": "2026-12-01T16:05:00+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
@@ -12282,7 +12794,7 @@
    ],
    "_key": "mastercard foundation scholarship sciences po",
    "also_on": [],
-   "last_seen": "2026-12-17T19:44:58+00:00",
+   "last_seen": "2026-12-18T00:35:21+00:00",
    "first_seen": "2026-11-06T10:53:29+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
@@ -17816,7 +18328,7 @@
    ],
    "_key": "chang gung university scholarship taiwan",
    "also_on": [],
-   "last_seen": "2026-12-17T19:44:58+00:00",
+   "last_seen": "2026-12-18T00:35:21+00:00",
    "first_seen": "2026-11-23T12:39:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
@@ -20012,7 +20524,7 @@
    ],
    "_key": "rips summer internship united states",
    "also_on": [],
-   "last_seen": "2026-12-17T19:44:58+00:00",
+   "last_seen": "2026-12-18T00:35:21+00:00",
    "first_seen": "2026-11-19T20:37:48+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-19T20:37:48+00:00",
