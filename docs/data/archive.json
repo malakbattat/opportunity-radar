@@ -1,7 +1,1031 @@
 {
- "generated_at": "2026-12-18T21:58:55+00:00",
- "count": 459,
+ "generated_at": "2026-12-19T05:11:54+00:00",
+ "count": 472,
  "items": [
+  {
+   "id": "a1ba93495934",
+   "title": "Tokai University MEXT Scholarship 2027 (Fully Funded)",
+   "url": "https://opportunityportal.info/tokai-university-mext-scholarship/",
+   "source": "opportunityportal",
+   "org": null,
+   "summary": "Tokai University is offering a 2027 MEXT University Recommendation Scholarship for up to 3 Master’s students in Information Science and Technology at the Graduate School of Engineering. The program starts in September 2027, making it a strong option for…",
+   "type": "Scholarship",
+   "degrees": [
+    "masters"
+   ],
+   "fields": [
+    "computing",
+    "ai_ml",
+    "engineering",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "Japan",
+   "countries": [
+    "Japan"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-18",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": "high",
+   "gpa_note": "academic excellence",
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-11",
+   "prestige": true,
+   "score": 88,
+   "tier": "top",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     39,
+     [
+      "computing",
+      "ai_ml",
+      "engineering"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "MEXT"
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ]
+   ],
+   "_key": "tokai university mext scholarship",
+   "also_on": [],
+   "last_seen": "2026-12-19T05:11:54+00:00",
+   "first_seen": "2026-12-11T05:52:30+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-19T05:11:54+00:00",
+   "reopens": "2027-12-18",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "36033136a157",
+   "title": "Gates Cambridge Scholarship 2027 in UK | Fully Funded",
+   "url": "https://www.scholarshipsads.com/gates-cambridge-scholarship-uk",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "Different for each course.",
+   "type": "Scholarship",
+   "degrees": [
+    "masters",
+    "phd"
+   ],
+   "fields": [
+    "ai_ml",
+    "data_science",
+    "computing",
+    "biomed",
+    "health",
+    "engineering",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International Students",
+   "deadline": "2026-12-08",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": "high",
+   "gpa_note": "academic excellence",
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": null,
+   "prestige": true,
+   "score": 88,
+   "tier": "top",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     39,
+     [
+      "ai_ml",
+      "data_science",
+      "computing"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "Gates Cambridge"
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ]
+   ],
+   "_key": "gates cambridge scholarship uk",
+   "also_on": [
+    {
+     "source": "opportunityportal",
+     "url": "https://opportunityportal.info/cambridge-university-gate-scholarship/"
+    }
+   ],
+   "last_seen": "2026-12-19T05:11:54+00:00",
+   "first_seen": "2026-12-18T17:43:11+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-19T05:11:54+00:00",
+   "reopens": "2027-12-08",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "abfaf9ceec3c",
+   "title": "Yokohama National University MEXT Scholarship 2027 in Japan | Fully Funded",
+   "url": "https://www.scholarshipsads.com/yokohama-national-university-mext-scholarship",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "There is no single deadline.",
+   "type": "Scholarship",
+   "degrees": [
+    "bachelor",
+    "masters",
+    "phd"
+   ],
+   "fields": [
+    "computing",
+    "engineering",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "Japan",
+   "countries": [
+    "Japan"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International Students",
+   "deadline": "2026-12-10",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": null,
+   "prestige": true,
+   "score": 65,
+   "tier": "high",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     16,
+     [
+      "computing",
+      "engineering",
+      "science"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "MEXT"
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ]
+   ],
+   "_key": "yokohama national university mext scholarship japan",
+   "also_on": [
+    {
+     "source": "opportunityportal",
+     "url": "https://opportunityportal.info/yokohama-national-university-scholarships/"
+    }
+   ],
+   "last_seen": "2026-12-19T05:11:54+00:00",
+   "first_seen": "2026-12-18T17:43:11+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-19T05:11:54+00:00",
+   "reopens": "2027-12-10",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "2d48567685f2",
+   "title": "OECD Centre on Philanthropy Internship 2027: Apply for a Six-Month International Research and Data Analysis Internship",
+   "url": "https://opportunitiesforyouth.org/2026/12/11/oecd-centre-on-philanthropy-internship-2027-apply-for-a-six-month-international-research-and-data-analysis-internship/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Organisation for Economic Co-operation and Development (OECD) is inviting applications for an Internship at its Centre on Philanthropy (COP). This six-month internship offers an opportunity for a motivated and academically qualified student to gain…",
+   "type": "Research",
+   "degrees": [
+    "bachelor",
+    "masters",
+    "phd"
+   ],
+   "fields": [
+    "data_science",
+    "computing",
+    "science"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-18",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-11",
+   "prestige": false,
+   "score": 76,
+   "tier": "high",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     40,
+     [
+      "data_science",
+      "computing",
+      "science"
+     ]
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ],
+    [
+     "type",
+     14,
+     "Research"
+    ],
+    [
+     "current_undergrad",
+     8,
+     null
+    ]
+   ],
+   "_key": "oecd centre on philanthropy internship apply a six month international research data analysis internship",
+   "also_on": [],
+   "last_seen": "2026-12-18T17:43:11+00:00",
+   "first_seen": "2026-12-18T17:43:11+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-19T05:11:54+00:00",
+   "reopens": "2027-12-18",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "6566555f788d",
+   "title": "FULLY FUNDED GREEN FELLOW PHD SCHOLARSHIPS 2027 AT UNSW SYDNEY, AUSTRALIA: EARN $39,206 ANNUALLY TO RESEARCH SUSTAINABLE FINANCE LAW AND REGULATION",
+   "url": "https://opportunitiesforyouth.org/2026/12/10/fully-funded-green-fellow-phd-scholarships-2027-at-unsw-sydney-australia-earn-39206-annually-to-research-sustainable-finance-law-and-regulation/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Are you an aspiring doctoral researcher interested in sustainable finance, climate justice, corporate accountability, environmental regulation, or the role of financial institutions in promoting a sustainable future? The University of New South Wales (UNSW…",
+   "type": "Scholarship",
+   "degrees": [
+    "phd"
+   ],
+   "fields": [
+    "ai_ml",
+    "health",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": "open",
+   "eligibility_note": "International candidates",
+   "deadline": "2026-12-18",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": "high",
+   "gpa_note": "academic excellence",
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": true,
+   "rolling": false,
+   "published": "2026-12-10",
+   "prestige": false,
+   "score": 46,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     23,
+     [
+      "ai_ml",
+      "health",
+      "science"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "final_year",
+     6,
+     null
+    ],
+    [
+     "phd_only",
+     -22,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "green fellow phd scholarships unsw sydney australia earn 39 206 annually to research sustainable finance law regulation",
+   "also_on": [],
+   "last_seen": "2026-12-17T05:51:55+00:00",
+   "first_seen": "2026-12-11T23:30:20+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-19T05:11:54+00:00",
+   "reopens": "2027-12-18",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "7d5e7eb990f2",
+   "title": "Global Citizen Prize 2027 Cisco Youth Leadership Award: Three Young Leaders to Receive $250,000 Each for Using Technology to End Extreme Poverty",
+   "url": "https://opportunitiesforyouth.org/2026/11/24/global-citizen-prize-2027-cisco-youth-leadership-award-three-young-leaders-to-receive-250000-each-for-using-technology-to-end-extreme-poverty/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Young innovators, social entrepreneurs, technology-driven changemakers, and community leaders from around the world have an opportunity to receive international recognition and substantial financial support through the Global Citizen Prize: 2027 Cisco Youth…",
+   "type": "Competition",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "health",
+    "engineering",
+    "science"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-18",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-24",
+   "prestige": false,
+   "score": 39,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     25,
+     [
+      "ai_ml",
+      "health",
+      "engineering"
+     ]
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "global citizen prize cisco youth leadership award three young leaders to receive 250 000 each using technology to end extreme poverty",
+   "also_on": [],
+   "last_seen": "2026-12-18T09:35:48+00:00",
+   "first_seen": "2026-11-26T03:34:31+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-19T05:11:54+00:00",
+   "reopens": "2027-12-18",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "54ab5d702181",
+   "title": "Internet Society Fellowship Program 2027 for Emerging Internet Leaders (Fully Funded)",
+   "url": "https://www.scholarshipsads.com/internet-society-fellowship-program",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "Internet Society Fellowship Program 2027 for Emerging Internet Leaders (Fully Funded) Partial Funding USA Universities Fellowship, Non-Degree Internet Policy, Community Mobilization, Peering, Community-Centered Connectivity, Systems Security, Online Trust and…",
+   "type": "Fellowship",
+   "degrees": [],
+   "fields": [],
+   "funding": "fully_funded",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International Students",
+   "deadline": "2026-12-18",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": null,
+   "prestige": false,
+   "score": 39,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ]
+   ],
+   "_key": "internet society fellowship emerging internet leaders",
+   "also_on": [],
+   "last_seen": "2026-12-15T12:00:26+00:00",
+   "first_seen": "2026-12-14T14:04:21+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-19T05:11:54+00:00",
+   "reopens": "2027-12-18",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "ed8d5eda3c5b",
+   "title": "Aspire Coronation Trust Foundation Grants 2027 cycle",
+   "url": "https://www.scholarshipsads.com/aspire-coronation-trust-foundation-grants",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "Aspire Coronation Trust Foundation Grants 2027 cycle Partial Funding Non-Degree Health, Environment, Entrepreneurship, Leadership Developing Countries, African Students Africa Deadline: 18 Dec 2026 Partial Funding Non-Degree Health, Environment…",
+   "type": "Grant",
+   "degrees": [],
+   "fields": [
+    "health"
+   ],
+   "funding": "partial",
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": "open",
+   "eligibility_note": "Developing Countries",
+   "deadline": "2026-12-18",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": null,
+   "prestige": false,
+   "score": 38,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     18,
+     [
+      "health"
+     ]
+    ],
+    [
+     "partial",
+     6,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "aspire coronation trust foundation grants cycle",
+   "also_on": [],
+   "last_seen": "2026-12-03T17:18:39+00:00",
+   "first_seen": "2026-12-03T17:18:39+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-19T05:11:54+00:00",
+   "reopens": "2027-12-18",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "82f5059b1b81",
+   "title": "Allianz MoveNow Social Innovation Challenge 2026: Win a Share of $90,000 in Grants for Youth-Led Social Startups Worldwide",
+   "url": "https://opportunitiesforyouth.org/2026/10/21/social-innovation-challenge/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Young social entrepreneurs and innovators working to solve social and environmental challenges have an opportunity to access grant funding, startup support, mentorship, and international networking through the Allianz MoveNow Social Innovation Challenge. The…",
+   "type": "Competition",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "health"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [
+    "Sub-Saharan Africa"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "Worldwide",
+   "deadline": "2026-12-18",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-10-21",
+   "prestige": false,
+   "score": 35,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     21,
+     [
+      "ai_ml",
+      "health"
+     ]
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "allianz movenow social innovation challenge win a share 90 000 grants youth led social startups worldwide",
+   "also_on": [],
+   "last_seen": "2026-10-30T23:12:38+00:00",
+   "first_seen": "2026-10-30T22:10:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-19T05:11:54+00:00",
+   "reopens": "2027-12-18",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "d8ece2989354",
+   "title": "AMEA Lead Consultant Opportunity 2027: Apply to Lead Research on Best Practices for Women- and Youth-Led Agribusinesses in Africa",
+   "url": "https://opportunitiesforyouth.org/2026/12/09/amea-lead-consultant-opportunity-2027-apply-to-lead-research-on-best-practices-for-women-and-youth-led-agribusinesses-in-africa/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Agribusiness Market Ecosystem Alliance (AMEA), with support from the Alliance for a Green Revolution in Africa (AGRA), is seeking an experienced lead consultant or consultancy firm to oversee an important research and knowledge-development assignment…",
+   "type": "Opportunity",
+   "degrees": [],
+   "fields": [
+    "ai_ml"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [
+    "Sub-Saharan Africa"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-18",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": true,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-09",
+   "prestige": false,
+   "score": 29,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     18,
+     [
+      "ai_ml"
+     ]
+    ],
+    [
+     "women",
+     5,
+     null
+    ]
+   ],
+   "_key": "amea lead consultant opportunity apply to lead research on best practices women youth led agribusinesses africa",
+   "also_on": [],
+   "last_seen": "2026-12-15T12:00:26+00:00",
+   "first_seen": "2026-12-11T05:52:30+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-19T05:11:54+00:00",
+   "reopens": null,
+   "reopens_intake": null
+  },
+  {
+   "id": "89198cfdcaad",
+   "title": "President's Doctoral Scholarship 2027 at University of Manchester",
+   "url": "https://www.scholarshipsads.com/presidents-doctoral-scholarship-university-manchester",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "President's Doctoral Scholarship 2027 at University of Manchester Fully Funded University of Manchester PhD Chemistry, Chemical Engineering, Civil Engineering and Management International Students UK Deadline: 18 Dec 2026",
+   "type": "Scholarship",
+   "degrees": [
+    "phd"
+   ],
+   "fields": [
+    "engineering",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International Students",
+   "deadline": "2026-12-18",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": true,
+   "rolling": false,
+   "published": null,
+   "prestige": false,
+   "score": 25,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     16,
+     [
+      "engineering",
+      "science"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "phd_only",
+     -22,
+     null
+    ]
+   ],
+   "_key": "president s doctoral scholarship university manchester",
+   "also_on": [],
+   "last_seen": "2026-12-05T02:54:35+00:00",
+   "first_seen": "2026-12-04T09:40:42+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-19T05:11:54+00:00",
+   "reopens": "2027-12-18",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "67c866af893f",
+   "title": "Sara Davies Young Entrepreneurs Academy 2027: Win a £1,000 Business Development Bursary, Expert Coaching and Six Months of Mentoring in the UK",
+   "url": "https://opportunitiesforyouth.org/2026/11/27/sara-davies-young-entrepreneurs-academy-2027-win-a-1000-business-development-bursary-expert-coaching-and-six-months-of-mentoring-in-the-uk/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Are you a young entrepreneur in the United Kingdom with a creative business idea or an existing product-based venture that you want to turn into a successful brand? The Young Entrepreneurs Academy, launched by Sara Davies MBE in partnership with Not On The…",
+   "type": "Course",
+   "degrees": [],
+   "fields": [],
+   "funding": "fully_funded",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-18",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-27",
+   "prestige": false,
+   "score": 24,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "fully_funded",
+     18,
+     null
+    ]
+   ],
+   "_key": "sara davies young entrepreneurs academy win a 1 000 business development bursary expert coaching six months mentoring uk",
+   "also_on": [],
+   "last_seen": "2026-12-12T14:47:57+00:00",
+   "first_seen": "2026-11-28T07:48:01+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-19T05:11:54+00:00",
+   "reopens": "2027-12-18",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "5bd3dd057590",
+   "title": "2026 Pan-Africa Policy Challenge by AESP and Innovations for Poverty Action | Win Up to $1,000",
+   "url": "https://opportunitiesforyouth.org/2026/12/10/2026-pan-africa-policy-challenge-by-aesp-and-innovations-for-poverty-action-win-up-to-1000/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Are you an undergraduate student interested in agricultural development, economic policy, food security, and finding practical solutions to Africa’s development challenges? The African Economic Scholars Program (AESP), in partnership with Innovations for…",
+   "type": "Competition",
+   "degrees": [
+    "bachelor"
+   ],
+   "fields": [
+    "data_science"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [
+    "Sub-Saharan Africa"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-18",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-10",
+   "prestige": false,
+   "score": 23,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     17,
+     [
+      "data_science"
+     ]
+    ]
+   ],
+   "_key": "pan africa policy challenge by aesp innovations poverty action",
+   "also_on": [],
+   "last_seen": "2026-12-17T05:51:55+00:00",
+   "first_seen": "2026-12-11T23:30:20+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-19T05:11:54+00:00",
+   "reopens": "2027-12-18",
+   "reopens_intake": "2027"
+  },
   {
    "id": "8ff9a8c1c0b8",
    "title": "GSMA Innovation Fund for AI-Enabled Financial Health 2026: Grant Funding and Venture-Building Support for AI Startups in Africa and Asia",
@@ -370,7 +1394,7 @@
    ],
    "_key": "wipo young experts eligibility benefits how to apply",
    "also_on": [],
-   "last_seen": "2026-12-17T19:44:58+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-12-05T11:57:10+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-18T00:35:21+00:00",
@@ -855,7 +1879,7 @@
    ],
    "_key": "girls who code pathways spring apply a 7 week online coding data science artificial intelligence web development cybersecurity game design",
    "also_on": [],
-   "last_seen": "2026-12-16T05:56:49+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-12-09T05:44:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-17T00:04:53+00:00",
@@ -1173,7 +2197,7 @@
    ],
    "_key": "mbzuai artificial intelligence scholarships uae",
    "also_on": [],
-   "last_seen": "2026-12-18T09:35:48+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-16T05:56:49+00:00",
@@ -1258,7 +2282,7 @@
    ],
    "_key": "mohamed bin zayed university mbzuai scholarships uae",
    "also_on": [],
-   "last_seen": "2026-12-18T21:58:55+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-11-15T06:32:09+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-16T05:56:49+00:00",
@@ -5628,7 +6652,7 @@
    ],
    "_key": "un economic commission africa senior fellowship prestigious 6 9 month fellowship experienced african professionals addis ababa",
    "also_on": [],
-   "last_seen": "2026-12-16T05:56:49+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-12-09T05:44:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-10T09:37:23+00:00",
@@ -6052,7 +7076,7 @@
    ],
    "_key": "microsoft senior manager intern innovation high level career opportunity united states",
    "also_on": [],
-   "last_seen": "2026-12-16T05:56:49+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-12-09T05:44:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-09T05:44:57+00:00",
@@ -6086,8 +7110,7 @@
    "deadline_note": null,
    "year_limit": null,
    "intakes": [
-    "2027",
-    "2027-ay"
+    "2027"
    ],
    "intake_inferred": false,
    "past_intake": false,
@@ -6127,18 +7150,13 @@
     ]
    ],
    "_key": "commonwealth shared scholarship uk",
-   "also_on": [
-    {
-     "source": "scholarshipscorner",
-     "url": "https://scholarshipscorner.website/commonwealth-shared-scholarships/"
-    }
-   ],
-   "last_seen": "2026-12-18T09:35:48+00:00",
+   "also_on": [],
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-12-09T05:44:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-09T05:44:57+00:00",
    "reopens": "2027-12-08",
-   "reopens_intake": "2027-ay"
+   "reopens_intake": "2027"
   },
   {
    "id": "f3d811fcedec",
@@ -6941,7 +7959,7 @@
    ],
    "_key": "huaqiao university csc scholarship master s phd",
    "also_on": [],
-   "last_seen": "2026-12-18T21:58:55+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-11-14T10:25:42+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-07T02:33:24+00:00",
@@ -7072,7 +8090,7 @@
    ],
    "_key": "smithsonian science education leadership summit apply by december 6 to build a k 12 stem teacher recruitment retention coalition",
    "also_on": [],
-   "last_seen": "2026-12-17T19:44:58+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-12-06T20:31:26+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-07T02:33:24+00:00",
@@ -10405,7 +11423,7 @@
    ],
    "_key": "university michigan seas phd environment sustainability",
    "also_on": [],
-   "last_seen": "2026-12-18T09:35:48+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-11-01T06:28:37+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-02T15:08:01+00:00",
@@ -12663,7 +13681,7 @@
    ],
    "_key": "mastercard foundation scholarship sciences po",
    "also_on": [],
-   "last_seen": "2026-12-18T09:35:48+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-11-06T10:53:29+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
@@ -15605,7 +16623,7 @@
    ],
    "_key": "erasmus mundus joint master resco scholarships",
    "also_on": [],
-   "last_seen": "2026-12-15T12:00:26+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-11-29T07:27:01+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-29T07:27:01+00:00",
@@ -15790,7 +16808,7 @@
    ],
    "_key": "sabanci university scholarship turkey",
    "also_on": [],
-   "last_seen": "2026-12-18T09:35:48+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
@@ -15938,7 +16956,7 @@
    ],
    "_key": "yeungnam university psps scholarship",
    "also_on": [],
-   "last_seen": "2026-12-18T09:35:48+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
@@ -18197,7 +19215,7 @@
    ],
    "_key": "chang gung university scholarship taiwan",
    "also_on": [],
-   "last_seen": "2026-12-18T21:58:55+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-11-23T12:39:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
@@ -18359,7 +19377,7 @@
    ],
    "_key": "tokyo institute technology mext scholarships",
    "also_on": [],
-   "last_seen": "2026-12-18T09:35:48+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
@@ -21882,13 +22900,8 @@
     ]
    ],
    "_key": "harvard lead fellowship usa",
-   "also_on": [
-    {
-     "source": "scholarshipscorner",
-     "url": "https://scholarshipscorner.website/harvard-lead-fellowship/"
-    }
-   ],
-   "last_seen": "2026-12-18T09:35:48+00:00",
+   "also_on": [],
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-16T06:29:34+00:00",
@@ -22070,7 +23083,7 @@
    ],
    "_key": "humboldt research fellowship germany",
    "also_on": [],
-   "last_seen": "2026-12-18T09:35:48+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-16T06:29:34+00:00",
@@ -24546,7 +25559,7 @@
    ],
    "_key": "chonnam national university scholarships south korea",
    "also_on": [],
-   "last_seen": "2026-12-18T09:35:48+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-12T00:43:54+00:00",
@@ -26492,7 +27505,7 @@
    ],
    "_key": "asia pacific university japanese government scholarship",
    "also_on": [],
-   "last_seen": "2026-12-18T09:35:48+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-06T01:33:04+00:00",
@@ -27717,7 +28730,7 @@
    ],
    "_key": "university brunei darussalam ubd graduate scholarship",
    "also_on": [],
-   "last_seen": "2026-12-18T09:35:48+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-01T06:28:37+00:00",
@@ -28520,7 +29533,7 @@
    ],
    "_key": "kyungpook national university scholarships south korea",
    "also_on": [],
-   "last_seen": "2026-12-18T09:35:48+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-31T01:41:31+00:00",
@@ -30023,7 +31036,7 @@
    ],
    "_key": "university science technology scholarships south korea",
    "also_on": [],
-   "last_seen": "2026-12-18T09:35:48+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -33149,7 +34162,7 @@
    ],
    "_key": "nordic scholarship sweden",
    "also_on": [],
-   "last_seen": "2026-12-18T09:35:48+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
@@ -34555,7 +35568,7 @@
    ],
    "_key": "cardiff university scholarships",
    "also_on": [],
-   "last_seen": "2026-12-18T09:35:48+00:00",
+   "last_seen": "2026-12-19T05:11:54+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
