@@ -1,105 +1,7 @@
 {
- "generated_at": "2026-12-21T05:40:18+00:00",
- "count": 479,
+ "generated_at": "2026-12-21T15:20:27+00:00",
+ "count": 477,
  "items": [
-  {
-   "id": "36033136a157",
-   "title": "Gates Cambridge Scholarship 2027 in UK | Fully Funded",
-   "url": "https://www.scholarshipsads.com/gates-cambridge-scholarship-uk",
-   "source": "scholarshipsads",
-   "org": null,
-   "summary": "Different for each course.",
-   "type": "Scholarship",
-   "degrees": [
-    "masters",
-    "phd"
-   ],
-   "fields": [
-    "ai_ml",
-    "data_science",
-    "computing",
-    "biomed",
-    "health",
-    "engineering",
-    "science"
-   ],
-   "funding": "fully_funded",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "International Students",
-   "deadline": "2026-12-08",
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [
-    "2027"
-   ],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": "high",
-   "gpa_note": "academic excellence",
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": false,
-   "published": null,
-   "prestige": true,
-   "score": 88,
-   "tier": "top",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     39,
-     [
-      "ai_ml",
-      "data_science",
-      "computing"
-     ]
-    ],
-    [
-     "fully_funded",
-     25,
-     null
-    ],
-    [
-     "prestige",
-     10,
-     "Gates Cambridge"
-    ],
-    [
-     "level",
-     8,
-     "masters"
-    ]
-   ],
-   "_key": "gates cambridge scholarship uk",
-   "also_on": [
-    {
-     "source": "opportunityportal",
-     "url": "https://opportunityportal.info/cambridge-university-gate-scholarship/"
-    }
-   ],
-   "last_seen": "2026-12-21T05:40:18+00:00",
-   "first_seen": "2026-12-20T12:15:24+00:00",
-   "archive_reason": "closed",
-   "archived_at": "2026-12-21T05:40:18+00:00",
-   "reopens": "2027-12-08",
-   "reopens_intake": "2027"
-  },
   {
    "id": "12fe37adaa58",
    "title": "BRAC Internships 2027 in Bangladesh: Apply for Human Resources, Finance and IT HelpDesk Internships with a Monthly Stipend of BDT 8,000",
@@ -199,101 +101,6 @@
    "reopens_intake": "2027"
   },
   {
-   "id": "abfaf9ceec3c",
-   "title": "Yokohama National University MEXT Scholarship 2027 in Japan | Fully Funded",
-   "url": "https://www.scholarshipsads.com/yokohama-national-university-mext-scholarship",
-   "source": "scholarshipsads",
-   "org": null,
-   "summary": "There is no single deadline.",
-   "type": "Scholarship",
-   "degrees": [
-    "bachelor",
-    "masters",
-    "phd"
-   ],
-   "fields": [
-    "computing",
-    "engineering",
-    "science"
-   ],
-   "funding": "fully_funded",
-   "country": "Japan",
-   "countries": [
-    "Japan"
-   ],
-   "regions": [
-    "Asia"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "International Students",
-   "deadline": "2026-12-10",
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [
-    "2027"
-   ],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": false,
-   "published": null,
-   "prestige": true,
-   "score": 65,
-   "tier": "high",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     16,
-     [
-      "computing",
-      "engineering",
-      "science"
-     ]
-    ],
-    [
-     "fully_funded",
-     25,
-     null
-    ],
-    [
-     "prestige",
-     10,
-     "MEXT"
-    ],
-    [
-     "level",
-     8,
-     "masters"
-    ]
-   ],
-   "_key": "yokohama national university mext scholarship japan",
-   "also_on": [
-    {
-     "source": "opportunityportal",
-     "url": "https://opportunityportal.info/yokohama-national-university-scholarships/"
-    }
-   ],
-   "last_seen": "2026-12-21T05:40:18+00:00",
-   "first_seen": "2026-12-20T12:15:24+00:00",
-   "archive_reason": "closed",
-   "archived_at": "2026-12-21T05:40:18+00:00",
-   "reopens": "2027-12-10",
-   "reopens_intake": "2027"
-  },
-  {
    "id": "b9887e1a71ad",
    "title": "UNESCO Junior Professional Officer (JPO) Programme 2027 in the Netherlands: P-2 Position in Artificial Intelligence, Youth and Digital Environments",
    "url": "https://opportunitiesforyouth.org/2026/12/16/unesco-junior-professional-officer-jpo-programme-2027-in-the-netherlands-p-2-position-in-artificial-intelligence-youth-and-digital-environments/",
@@ -364,7 +171,7 @@
    ],
    "_key": "unesco junior professional officer netherlands p 2 position artificial intelligence youth digital environments",
    "also_on": [],
-   "last_seen": "2026-12-21T05:40:18+00:00",
+   "last_seen": "2026-12-21T15:20:27+00:00",
    "first_seen": "2026-12-17T13:03:31+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-21T05:40:18+00:00",
@@ -1183,7 +990,7 @@
    ],
    "_key": "tokai university mext scholarship",
    "also_on": [],
-   "last_seen": "2026-12-21T05:40:18+00:00",
+   "last_seen": "2026-12-21T15:20:27+00:00",
    "first_seen": "2026-12-11T05:52:30+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-19T05:11:54+00:00",
@@ -3032,7 +2839,7 @@
    ],
    "_key": "mohamed bin zayed university mbzuai scholarships uae",
    "also_on": [],
-   "last_seen": "2026-12-21T05:40:18+00:00",
+   "last_seen": "2026-12-21T15:20:27+00:00",
    "first_seen": "2026-11-15T06:32:09+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-16T05:56:49+00:00",
@@ -8709,7 +8516,7 @@
    ],
    "_key": "huaqiao university csc scholarship master s phd",
    "also_on": [],
-   "last_seen": "2026-12-21T05:40:18+00:00",
+   "last_seen": "2026-12-21T15:20:27+00:00",
    "first_seen": "2026-11-14T10:25:42+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-07T02:33:24+00:00",
@@ -17373,7 +17180,7 @@
    ],
    "_key": "erasmus mundus joint master resco scholarships",
    "also_on": [],
-   "last_seen": "2026-12-21T05:40:18+00:00",
+   "last_seen": "2026-12-21T15:20:27+00:00",
    "first_seen": "2026-11-29T07:27:01+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-29T07:27:01+00:00",
