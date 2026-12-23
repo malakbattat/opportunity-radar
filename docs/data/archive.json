@@ -1,7 +1,400 @@
 {
- "generated_at": "2026-12-22T19:19:43+00:00",
- "count": 483,
+ "generated_at": "2026-12-23T01:24:27+00:00",
+ "count": 488,
  "items": [
+  {
+   "id": "5670cc9e7966",
+   "title": "WHO Internship 2027 in Switzerland: Performance, Financing and Delivery – A 24-Week Opportunity in Global Health Policy and Health Economics",
+   "url": "https://opportunitiesforyouth.org/2026/12/17/who-internship-2027-in-switzerland-performance-financing-and-delivery-a-24-week-opportunity-in-global-health-policy-and-health-economics/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Are you a university student or recent graduate interested in global health, health economics, public health policy, healthcare financing, and international development? The World Health Organization (WHO) is offering an exciting 24-week internship…",
+   "type": "Internship",
+   "degrees": [],
+   "fields": [
+    "health"
+   ],
+   "funding": "paid",
+   "country": "Switzerland",
+   "countries": [
+    "Switzerland"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-22",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-17",
+   "prestige": true,
+   "score": 54,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     18,
+     [
+      "health"
+     ]
+    ],
+    [
+     "paid",
+     11,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "World Health Organization"
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ],
+    [
+     "final_year",
+     6,
+     null
+    ]
+   ],
+   "_key": "who internship switzerland performance financing delivery a 24 week opportunity global health policy health economics",
+   "also_on": [],
+   "last_seen": "2026-12-23T01:24:27+00:00",
+   "first_seen": "2026-12-18T00:35:21+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-23T01:24:27+00:00",
+   "reopens": "2027-12-22",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "9a95156b5635",
+   "title": "NFL 2027 Summer Internship Program in the USA – Six Paid Internship Opportunities at the National Football League",
+   "url": "https://opportunitiesforyouth.org/2026/12/11/nfl-2027-summer-internship-program-in-the-usa-six-paid-internship-opportunities-at-the-national-football-league/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The National Football League (NFL) is offering multiple paid summer internship opportunities for 2027 in the United States. Students pursuing undergraduate, graduate, MBA, and law degrees can explore opportunities to gain professional experience with one of…",
+   "type": "Internship",
+   "degrees": [
+    "bachelor",
+    "masters"
+   ],
+   "fields": [
+    "data_science"
+   ],
+   "funding": "paid",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-22",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-summer"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-11",
+   "prestige": false,
+   "score": 58,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     17,
+     [
+      "data_science"
+     ]
+    ],
+    [
+     "paid",
+     16,
+     null
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ],
+    [
+     "current_undergrad",
+     8,
+     null
+    ]
+   ],
+   "_key": "nfl summer internship usa six internship opportunities national football league",
+   "also_on": [],
+   "last_seen": "2026-12-22T10:13:06+00:00",
+   "first_seen": "2026-12-13T05:57:44+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-23T01:24:27+00:00",
+   "reopens": "2027-12-22",
+   "reopens_intake": "2027-summer"
+  },
+  {
+   "id": "0a75461d641f",
+   "title": "Young Economic Forum Dubai 2027: Fully Funded Delegate Places",
+   "url": "https://www.scholarshipsads.com/young-economic-forum-dubai-delegate-places",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "Young Economic Forum Dubai 2027: Fully Funded Delegate Places Fully Funded, Partial Funding Short Training, Non-Degree International Economics, Economic Policy, International Political Economy International Students Dubai, UAE Deadline: 22 Dec 2026 Fully…",
+   "type": "Conference",
+   "degrees": [],
+   "fields": [],
+   "funding": "fully_funded",
+   "country": "United Arab Emirates",
+   "countries": [
+    "United Arab Emirates"
+   ],
+   "regions": [
+    "Middle East & North Africa"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International Students",
+   "deadline": "2026-12-22",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": "not_required",
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": null,
+   "prestige": false,
+   "score": 41,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "final_year",
+     6,
+     null
+    ],
+    [
+     "no_english_test",
+     4,
+     null
+    ]
+   ],
+   "_key": "young economic forum dubai delegate places",
+   "also_on": [],
+   "last_seen": "2026-12-13T05:57:44+00:00",
+   "first_seen": "2026-12-13T05:57:44+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-23T01:24:27+00:00",
+   "reopens": "2027-12-22",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "4d237ab81fad",
+   "title": "Green RISE Africa Fellowships 2027 (Leadership Training & Funding Access)",
+   "url": "https://www.scholarshipsads.com/green-rise-africa-fellowships",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "Green RISE Africa Fellowships 2027 (Leadership Training & Funding Access) Partial Funding Africa Universities Fellowship, Non-Degree Renewable Energy, Poverty Reduction, Climate Solutions, Green Jobs, Inclusive and Sustainable Enterprise Sub Saharan African…",
+   "type": "Research",
+   "degrees": [],
+   "fields": [
+    "engineering"
+   ],
+   "funding": "partial",
+   "country": null,
+   "countries": [],
+   "regions": [
+    "Sub-Saharan Africa"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-22",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": null,
+   "prestige": false,
+   "score": 38,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     12,
+     [
+      "engineering"
+     ]
+    ],
+    [
+     "partial",
+     6,
+     null
+    ],
+    [
+     "type",
+     14,
+     "Research"
+    ]
+   ],
+   "_key": "green rise africa fellowships",
+   "also_on": [],
+   "last_seen": "2026-12-13T21:35:44+00:00",
+   "first_seen": "2026-12-13T05:57:44+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-23T01:24:27+00:00",
+   "reopens": "2027-12-22",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "219ede6ae8cf",
+   "title": "Giving Women Project Circle 2027: Applications Open for Grassroots Organisations Supporting Women and Girls – Receive Free Expert Guidance and Capacity-Building Support",
+   "url": "https://opportunitiesforyouth.org/2026/11/24/giving-women-project-circle-2027-applications-open-for-grassroots-organisations-supporting-women-and-girls-receive-free-expert-guidance-and-capacity-building-support/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Giving Women Project Circle 2027 Call for Applications is now open, inviting eligible grassroots organisations working to improve the lives of women and girls in underserved communities to apply for professional guidance, strategic support and…",
+   "type": "Grant",
+   "degrees": [],
+   "fields": [
+    "health"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-22",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-24",
+   "prestige": false,
+   "score": 23,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     9,
+     [
+      "health"
+     ]
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "giving women project circle grassroots organisations supporting women girls receive expert guidance capacity building support",
+   "also_on": [],
+   "last_seen": "2026-12-18T09:35:48+00:00",
+   "first_seen": "2026-11-26T03:34:31+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-23T01:24:27+00:00",
+   "reopens": "2027-12-22",
+   "reopens_intake": "2027"
+  },
   {
    "id": "d6d2e46b09ba",
    "title": "Global Resilience Partnership (GRP) Programme Officer Job 2027: Apply for a Remote International Opportunity in Climate Resilience, Innovation, AI and Grant Management",
