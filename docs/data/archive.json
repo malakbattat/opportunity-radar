@@ -1,7 +1,166 @@
 {
- "generated_at": "2026-12-23T18:59:17+00:00",
- "count": 488,
+ "generated_at": "2026-12-24T01:28:50+00:00",
+ "count": 490,
  "items": [
+  {
+   "id": "2907394c2034",
+   "title": "University of Tsukuba MEXT Scholarship 2027 (Fully Funded)",
+   "url": "https://opportunityportal.info/university-of-tsukuba-mext-scholarship/",
+   "source": "opportunityportal",
+   "org": null,
+   "summary": "Are you an international student looking for a fully funded scholarship in Japan to pursue research in AI, robotics, health sciences, or engineering? The MEXT Scholarship 2027 at the University of Tsukuba, offered by Japan’s Ministry of Education, Culture…",
+   "type": "Scholarship",
+   "degrees": [
+    "bachelor",
+    "masters",
+    "phd"
+   ],
+   "fields": [
+    "ai_ml",
+    "medical_ai",
+    "health",
+    "engineering",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "Japan",
+   "countries": [
+    "Japan"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "international students",
+   "deadline": "2026-12-23",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": "moderate",
+   "gpa_note": "good academic standing",
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-12",
+   "prestige": true,
+   "score": 99,
+   "tier": "top",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     50,
+     [
+      "ai_ml",
+      "medical_ai",
+      "health"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "MEXT"
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ]
+   ],
+   "_key": "university tsukuba mext scholarship",
+   "also_on": [],
+   "last_seen": "2026-12-24T01:28:50+00:00",
+   "first_seen": "2026-12-12T14:47:57+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-24T01:28:50+00:00",
+   "reopens": "2027-12-23",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "3a8894dd3469",
+   "title": "Canada Controlled Environment Agriculture Growth Pathway Program 2026: Apply for Up to CAD $10 Million in Funding for Indoor Farming, Agricultural Technology and Food Production",
+   "url": "https://opportunitiesforyouth.org/2026/11/03/canada-controlled-environment-agriculture-growth-pathway-program-2026-apply-for-up-to-cad-10-million-in-funding-for-indoor-farming-agricultural-technology-and-food-production/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Application Deadline: December 23, 2026, at 12:00 PM (Noon) Eastern Time (EST) The Government of Canada, through Agriculture and Agri-Food Canada (AAFC), is inviting eligible agricultural producers, businesses, Indigenous communities, nonprofit organizations…",
+   "type": "Opportunity",
+   "degrees": [],
+   "fields": [
+    "ai_ml"
+   ],
+   "funding": null,
+   "country": "Canada",
+   "countries": [
+    "Canada"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-23",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-03",
+   "prestige": false,
+   "score": 24,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     18,
+     [
+      "ai_ml"
+     ]
+    ]
+   ],
+   "_key": "canada controlled environment agriculture growth pathway apply up to cad 10 million funding indoor farming agricultural technology food production",
+   "also_on": [],
+   "last_seen": "2026-11-13T10:58:35+00:00",
+   "first_seen": "2026-11-03T10:52:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-24T01:28:50+00:00",
+   "reopens": null,
+   "reopens_intake": null
+  },
   {
    "id": "5670cc9e7966",
    "title": "WHO Internship 2027 in Switzerland: Performance, Financing and Delivery – A 24-Week Opportunity in Global Health Policy and Health Economics",
@@ -82,7 +241,7 @@
    ],
    "_key": "who internship switzerland performance financing delivery a 24 week opportunity global health policy health economics",
    "also_on": [],
-   "last_seen": "2026-12-23T01:24:27+00:00",
+   "last_seen": "2026-12-24T01:28:50+00:00",
    "first_seen": "2026-12-18T00:35:21+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-23T01:24:27+00:00",
@@ -462,7 +621,7 @@
    ],
    "_key": "global resilience partnership officer job apply a remote international opportunity climate resilience innovation ai grant management",
    "also_on": [],
-   "last_seen": "2026-12-22T10:13:06+00:00",
+   "last_seen": "2026-12-24T01:28:50+00:00",
    "first_seen": "2026-12-17T13:03:31+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-22T00:35:27+00:00",
@@ -1045,7 +1204,7 @@
    ],
    "_key": "unesco junior professional officer netherlands p 2 position artificial intelligence youth digital environments",
    "also_on": [],
-   "last_seen": "2026-12-22T10:13:06+00:00",
+   "last_seen": "2026-12-24T01:28:50+00:00",
    "first_seen": "2026-12-17T13:03:31+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-21T05:40:18+00:00",
@@ -1864,7 +2023,7 @@
    ],
    "_key": "tokai university mext scholarship",
    "also_on": [],
-   "last_seen": "2026-12-23T18:59:17+00:00",
+   "last_seen": "2026-12-24T01:28:50+00:00",
    "first_seen": "2026-12-11T05:52:30+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-19T05:11:54+00:00",
@@ -3713,7 +3872,7 @@
    ],
    "_key": "mohamed bin zayed university mbzuai scholarships uae",
    "also_on": [],
-   "last_seen": "2026-12-23T18:59:17+00:00",
+   "last_seen": "2026-12-24T01:28:50+00:00",
    "first_seen": "2026-11-15T06:32:09+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-16T05:56:49+00:00",
@@ -7718,7 +7877,7 @@
    ],
    "_key": "commonwealth shared scholarships uk",
    "also_on": [],
-   "last_seen": "2026-12-23T18:59:17+00:00",
+   "last_seen": "2026-12-24T01:28:50+00:00",
    "first_seen": "2026-12-11T23:30:20+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-11T23:30:20+00:00",
@@ -8416,7 +8575,7 @@
    ],
    "_key": "white house internship usa",
    "also_on": [],
-   "last_seen": "2026-12-23T18:59:17+00:00",
+   "last_seen": "2026-12-24T01:28:50+00:00",
    "first_seen": "2026-12-09T20:58:02+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-09T20:58:02+00:00",
@@ -14959,7 +15118,7 @@
      "url": "https://opportunityportal.info/erasmus-mundus-joint-master-resco-scholarships/"
     }
    ],
-   "last_seen": "2026-12-23T18:59:17+00:00",
+   "last_seen": "2026-12-24T01:28:50+00:00",
    "first_seen": "2026-12-01T16:05:00+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
