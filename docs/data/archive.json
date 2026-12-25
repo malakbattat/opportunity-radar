@@ -1,7 +1,226 @@
 {
- "generated_at": "2026-12-24T18:44:41+00:00",
- "count": 490,
+ "generated_at": "2026-12-25T01:20:18+00:00",
+ "count": 493,
  "items": [
+  {
+   "id": "a9dd0e5c20a3",
+   "title": "UNESCO Chair on Health, Race and Human Rights Student Fellowship 2027: International Research Fellowship for Undergraduate, Graduate and Professional Students",
+   "url": "https://opportunitiesforyouth.org/2026/12/22/unesco-chair-on-health-race-and-human-rights-student-fellowship-2027-international-research-fellowship-for-undergraduate-graduate-and-professional-students/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The UNESCO Chair on Health, Race and Human Rights Student Fellowship Program 2027 is inviting applications from undergraduate, graduate, and professional students interested in contributing to research, policy, and advocacy at the intersection of health…",
+   "type": "Research",
+   "degrees": [
+    "bachelor"
+   ],
+   "fields": [
+    "ai_ml",
+    "health",
+    "science"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-24",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-22",
+   "prestige": false,
+   "score": 64,
+   "tier": "high",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     28,
+     [
+      "ai_ml",
+      "health",
+      "science"
+     ]
+    ],
+    [
+     "type",
+     14,
+     "Research"
+    ],
+    [
+     "current_undergrad",
+     8,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "unesco chair on health race human rights student fellowship international research fellowship undergraduate graduate professional students",
+   "also_on": [],
+   "last_seen": "2026-12-24T18:44:41+00:00",
+   "first_seen": "2026-12-23T09:58:57+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-25T01:20:18+00:00",
+   "reopens": "2027-12-24",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "bd18f93ff256",
+   "title": "ViiV Healthcare Positive Action Fund 2027: Momentum Paediatrics Grants of Up to £300,000 for Community-Based HIV Programmes in Africa",
+   "url": "https://opportunitiesforyouth.org/2026/12/10/viiv-healthcare-positive-action-fund-2027-momentum-paediatrics-grants-of-up-to-300000-for-community-based-hiv-programmes-in-africa/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The ViiV Healthcare Positive Action Fund 2027 Momentum Paediatrics Call for Proposals is inviting eligible non-governmental and community-based organisations to apply for funding to scale up proven community-led approaches that improve access to maternal…",
+   "type": "Grant",
+   "degrees": [],
+   "fields": [
+    "health",
+    "computing"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [
+    "Sub-Saharan Africa"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-24",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-10",
+   "prestige": false,
+   "score": 28,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     22,
+     [
+      "health",
+      "computing"
+     ]
+    ]
+   ],
+   "_key": "viiv healthcare positive action fund momentum paediatrics grants up to 300 000 community based hiv programmes africa",
+   "also_on": [],
+   "last_seen": "2026-12-22T10:13:06+00:00",
+   "first_seen": "2026-12-11T23:30:20+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-25T01:20:18+00:00",
+   "reopens": "2027-12-24",
+   "reopens_intake": "2027"
+  },
+  {
+   "id": "afb4755ff083",
+   "title": "Netherlands Government 2027 Internship: Earn €800 Monthly with the Orange Corners Youth Employment and Entrepreneurship Programme in The Hague",
+   "url": "https://opportunitiesforyouth.org/2026/12/09/netherlands-government-2027-internship-earn-e800-monthly-with-the-orange-corners-youth-employment-and-entrepreneurship-programme-in-the-hague/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Are you a university student interested in international development, entrepreneurship, economics, international relations, or business administration? The Netherlands Enterprise Agency (RVO) is inviting applications for its 2027 Internship in Youth…",
+   "type": "Internship",
+   "degrees": [],
+   "fields": [],
+   "funding": "paid",
+   "country": "Netherlands",
+   "countries": [
+    "Netherlands"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-24",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-09",
+   "prestige": false,
+   "score": 25,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "paid",
+     16,
+     null
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ]
+   ],
+   "_key": "netherlands government internship earn 800 monthly with orange corners youth employment entrepreneurship hague",
+   "also_on": [],
+   "last_seen": "2026-12-15T12:00:26+00:00",
+   "first_seen": "2026-12-11T05:52:30+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-25T01:20:18+00:00",
+   "reopens": "2027-12-24",
+   "reopens_intake": "2027"
+  },
   {
    "id": "2907394c2034",
    "title": "University of Tsukuba MEXT Scholarship 2027 (Fully Funded)",
@@ -241,7 +460,7 @@
    ],
    "_key": "who internship switzerland performance financing delivery a 24 week opportunity global health policy health economics",
    "also_on": [],
-   "last_seen": "2026-12-24T10:23:02+00:00",
+   "last_seen": "2026-12-25T01:20:18+00:00",
    "first_seen": "2026-12-18T00:35:21+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-23T01:24:27+00:00",
