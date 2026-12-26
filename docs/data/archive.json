@@ -1,7 +1,179 @@
 {
- "generated_at": "2026-12-25T18:43:08+00:00",
- "count": 491,
+ "generated_at": "2026-12-26T01:10:50+00:00",
+ "count": 493,
  "items": [
+  {
+   "id": "cc5f85beb14f",
+   "title": "UTRIP Summer Internship in Japan 2027 | Funded",
+   "url": "https://scholarshipscorner.website/utrip-summer-internship-japan/",
+   "source": "scholarshipscorner",
+   "org": null,
+   "summary": "The University of Tokyo Research Internship Program (UTRIP) is a summer internship in Japan for international students who have their majors in subjects relevant to natural science. Students who will take part in the UTRIP summer internship program will be…",
+   "type": "Internship",
+   "degrees": [
+    "bachelor",
+    "masters"
+   ],
+   "fields": [
+    "science"
+   ],
+   "funding": "paid",
+   "country": "Japan",
+   "countries": [
+    "Japan"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "international students",
+   "deadline": "2026-12-25",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-summer"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": "required",
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-14",
+   "prestige": true,
+   "score": 63,
+   "tier": "high",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     12,
+     [
+      "science"
+     ]
+    ],
+    [
+     "paid",
+     16,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "University of Tokyo"
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ],
+    [
+     "current_undergrad",
+     8,
+     null
+    ]
+   ],
+   "_key": "utrip summer internship japan",
+   "also_on": [],
+   "last_seen": "2026-12-25T10:31:30+00:00",
+   "first_seen": "2026-11-14T10:25:42+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-26T01:10:50+00:00",
+   "reopens": "2027-12-25",
+   "reopens_intake": "2027-summer"
+  },
+  {
+   "id": "f1255943f016",
+   "title": "Best Summer Programs 2027 in Japan | Fully Funded | Summer in Japan",
+   "url": "https://scholarshipscorner.website/best-summer-programs-in-japan/",
+   "source": "scholarshipscorner",
+   "org": null,
+   "summary": "Japan is one of the best places for students who want to learn, explore, and grow during the summer. Every year, Japan offers amazing fully funded summer programs for international students. These programs include summer research programs and internships, and…",
+   "type": "Internship",
+   "degrees": [],
+   "fields": [
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "Japan",
+   "countries": [
+    "Japan"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "international students",
+   "deadline": "2026-12-25",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-summer"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-23",
+   "prestige": false,
+   "score": 40,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     6,
+     [
+      "science"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ]
+   ],
+   "_key": "best summer programs japan",
+   "also_on": [],
+   "last_seen": "2026-12-25T10:31:30+00:00",
+   "first_seen": "2026-11-23T12:39:57+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-26T01:10:50+00:00",
+   "reopens": "2027-12-25",
+   "reopens_intake": "2027-summer"
+  },
   {
    "id": "afb4755ff083",
    "title": "Netherlands Government 2027 Internship: Earn €800 Monthly with the Orange Corners Youth Employment and Entrepreneurship Programme in The Hague",
@@ -155,7 +327,7 @@
    ],
    "_key": "university tsukuba mext scholarship",
    "also_on": [],
-   "last_seen": "2026-12-25T18:43:08+00:00",
+   "last_seen": "2026-12-26T01:10:50+00:00",
    "first_seen": "2026-12-12T14:47:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-24T01:28:50+00:00",
@@ -2091,7 +2263,7 @@
    ],
    "_key": "tokai university mext scholarship",
    "also_on": [],
-   "last_seen": "2026-12-25T18:43:08+00:00",
+   "last_seen": "2026-12-26T01:10:50+00:00",
    "first_seen": "2026-12-11T05:52:30+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-19T05:11:54+00:00",
@@ -7945,7 +8117,7 @@
    ],
    "_key": "commonwealth shared scholarships uk",
    "also_on": [],
-   "last_seen": "2026-12-25T18:43:08+00:00",
+   "last_seen": "2026-12-26T01:10:50+00:00",
    "first_seen": "2026-12-11T23:30:20+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-11T23:30:20+00:00",
@@ -8643,7 +8815,7 @@
    ],
    "_key": "white house internship usa",
    "also_on": [],
-   "last_seen": "2026-12-25T18:43:08+00:00",
+   "last_seen": "2026-12-26T01:10:50+00:00",
    "first_seen": "2026-12-09T20:58:02+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-09T20:58:02+00:00",
@@ -15186,7 +15358,7 @@
      "url": "https://opportunityportal.info/erasmus-mundus-joint-master-resco-scholarships/"
     }
    ],
-   "last_seen": "2026-12-25T18:43:08+00:00",
+   "last_seen": "2026-12-26T01:10:50+00:00",
    "first_seen": "2026-12-01T16:05:00+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
