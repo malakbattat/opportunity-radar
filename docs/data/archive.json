@@ -1,7 +1,182 @@
 {
- "generated_at": "2026-12-27T19:46:39+00:00",
- "count": 492,
+ "generated_at": "2026-12-28T01:05:09+00:00",
+ "count": 494,
  "items": [
+  {
+   "id": "f15d3820da1e",
+   "title": "Fully Funded A&A Excursion to CERN 2027 in Switzerland for High School and University Students",
+   "url": "https://opportunitiesforyouth.org/2026/10/30/fully-funded-aa-excursion-to-cern-2027-in-switzerland-for-high-school-and-university-students/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Students passionate about physics, astronomy, astrophysics, cosmology, and scientific research now have an extraordinary opportunity to experience one of the world’s most prestigious scientific institutions. The A&A Excursion to CERN 2027 is a fully funded…",
+   "type": "Opportunity",
+   "degrees": [
+    "bachelor"
+   ],
+   "fields": [
+    "data_science",
+    "computing",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "Switzerland",
+   "countries": [
+    "Switzerland"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "students worldwide",
+   "deadline": "2026-12-27",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-10-30",
+   "prestige": true,
+   "score": 74,
+   "tier": "high",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     25,
+     [
+      "data_science",
+      "computing",
+      "science"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "CERN"
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "a a excursion to cern switzerland high school university students",
+   "also_on": [],
+   "last_seen": "2026-11-11T06:19:20+00:00",
+   "first_seen": "2026-10-30T22:10:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-28T01:05:09+00:00",
+   "reopens": null,
+   "reopens_intake": null
+  },
+  {
+   "id": "4947e2a3b90a",
+   "title": "U.S. Mission to the Netherlands Political-Economic Internship 2027: Apply for a 16-Week Diplomatic Internship in The Hague",
+   "url": "https://opportunitiesforyouth.org/2026/12/09/u-s-mission-to-the-netherlands-political-economic-internship-2027-apply-for-a-16-week-diplomatic-internship-in-the-hague/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The U.S. Mission to the Netherlands Political-Economic Internship 2027 offers eligible students an opportunity to gain practical experience in diplomacy, international relations, political analysis, economic research, and government policy monitoring. Based…",
+   "type": "Internship",
+   "degrees": [
+    "bachelor",
+    "masters"
+   ],
+   "fields": [
+    "data_science"
+   ],
+   "funding": null,
+   "country": "United States",
+   "countries": [
+    "United States",
+    "Netherlands"
+   ],
+   "regions": [
+    "North America",
+    "Europe"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-27",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-09",
+   "prestige": false,
+   "score": 42,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     17,
+     [
+      "data_science"
+     ]
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ],
+    [
+     "current_undergrad",
+     8,
+     null
+    ]
+   ],
+   "_key": "u s mission to netherlands political economic internship apply a 16 week diplomatic internship hague",
+   "also_on": [],
+   "last_seen": "2026-12-25T10:31:30+00:00",
+   "first_seen": "2026-12-11T23:30:20+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2026-12-28T01:05:09+00:00",
+   "reopens": "2027-12-27",
+   "reopens_intake": "2027"
+  },
   {
    "id": "cc5f85beb14f",
    "title": "UTRIP Summer Internship in Japan 2027 | Funded",
@@ -250,7 +425,7 @@
    ],
    "_key": "university tsukuba mext scholarship",
    "also_on": [],
-   "last_seen": "2026-12-27T19:46:39+00:00",
+   "last_seen": "2026-12-28T01:05:09+00:00",
    "first_seen": "2026-12-12T14:47:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-24T01:28:50+00:00",
@@ -2186,7 +2361,7 @@
    ],
    "_key": "tokai university mext scholarship",
    "also_on": [],
-   "last_seen": "2026-12-27T19:46:39+00:00",
+   "last_seen": "2026-12-28T01:05:09+00:00",
    "first_seen": "2026-12-11T05:52:30+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-19T05:11:54+00:00",
@@ -8040,7 +8215,7 @@
    ],
    "_key": "commonwealth shared scholarships uk",
    "also_on": [],
-   "last_seen": "2026-12-27T19:46:39+00:00",
+   "last_seen": "2026-12-28T01:05:09+00:00",
    "first_seen": "2026-12-11T23:30:20+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-11T23:30:20+00:00",
@@ -8738,7 +8913,7 @@
    ],
    "_key": "white house internship usa",
    "also_on": [],
-   "last_seen": "2026-12-27T19:46:39+00:00",
+   "last_seen": "2026-12-28T01:05:09+00:00",
    "first_seen": "2026-12-09T20:58:02+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-09T20:58:02+00:00",
@@ -15281,7 +15456,7 @@
      "url": "https://opportunityportal.info/erasmus-mundus-joint-master-resco-scholarships/"
     }
    ],
-   "last_seen": "2026-12-27T19:46:39+00:00",
+   "last_seen": "2026-12-28T01:05:09+00:00",
    "first_seen": "2026-12-01T16:05:00+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
