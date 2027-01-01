@@ -1,300 +1,7 @@
 {
- "generated_at": "2027-01-01T06:53:59+00:00",
- "count": 547,
+ "generated_at": "2027-01-01T17:24:19+00:00",
+ "count": 544,
  "items": [
-  {
-   "id": "b4382ea2ab30",
-   "title": "DAAD In-Region Scholarship 2027 | Fully Funded",
-   "url": "https://www.scholarshipsads.com/daad-in-region-scholarship-fully-funded",
-   "source": "scholarshipsads",
-   "org": null,
-   "summary": "There is no single application deadline.",
-   "type": "Scholarship",
-   "degrees": [
-    "masters",
-    "phd"
-   ],
-   "fields": [
-    "computing",
-    "health",
-    "engineering",
-    "science",
-    "biomed"
-   ],
-   "funding": "fully_funded",
-   "country": "Germany",
-   "countries": [
-    "Germany"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "developing countries",
-   "deadline": "2026-12-21",
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [
-    "2027"
-   ],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": false,
-   "published": null,
-   "prestige": true,
-   "score": 88,
-   "tier": "top",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     39,
-     [
-      "computing",
-      "health",
-      "engineering"
-     ]
-    ],
-    [
-     "fully_funded",
-     25,
-     null
-    ],
-    [
-     "prestige",
-     10,
-     "DAAD"
-    ],
-    [
-     "level",
-     8,
-     "masters"
-    ]
-   ],
-   "_key": "daad region scholarship",
-   "also_on": [
-    {
-     "source": "opportunitiesforyouth",
-     "url": "https://opportunitiesforyouth.org/2026/12/07/daad-in-country-in-region-scholarships-2027-for-sub-saharan-africa-masters-and-phd-funding-monthly-stipends-and-study-opportunities/"
-    },
-    {
-     "source": "opportunityportal",
-     "url": "https://opportunityportal.info/daad-in-country-in-region-scholarship/"
-    }
-   ],
-   "last_seen": "2027-01-01T06:53:59+00:00",
-   "first_seen": "2026-12-28T22:27:53+00:00",
-   "archive_reason": "closed",
-   "archived_at": "2027-01-01T06:53:59+00:00",
-   "reopens": "2027-12-21",
-   "reopens_intake": "2028"
-  },
-  {
-   "id": "36033136a157",
-   "title": "Gates Cambridge Scholarship 2027 in UK | Fully Funded",
-   "url": "https://www.scholarshipsads.com/gates-cambridge-scholarship-uk",
-   "source": "scholarshipsads",
-   "org": null,
-   "summary": "Different for each course.",
-   "type": "Scholarship",
-   "degrees": [
-    "masters",
-    "phd"
-   ],
-   "fields": [
-    "ai_ml",
-    "data_science",
-    "computing",
-    "biomed",
-    "health",
-    "engineering",
-    "science"
-   ],
-   "funding": "fully_funded",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "International Students",
-   "deadline": "2026-12-08",
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [
-    "2027"
-   ],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": "high",
-   "gpa_note": "academic excellence",
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": false,
-   "published": null,
-   "prestige": true,
-   "score": 88,
-   "tier": "top",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     39,
-     [
-      "ai_ml",
-      "data_science",
-      "computing"
-     ]
-    ],
-    [
-     "fully_funded",
-     25,
-     null
-    ],
-    [
-     "prestige",
-     10,
-     "Gates Cambridge"
-    ],
-    [
-     "level",
-     8,
-     "masters"
-    ]
-   ],
-   "_key": "gates cambridge scholarship uk",
-   "also_on": [
-    {
-     "source": "opportunityportal",
-     "url": "https://opportunityportal.info/cambridge-university-gate-scholarship/"
-    }
-   ],
-   "last_seen": "2027-01-01T06:53:59+00:00",
-   "first_seen": "2026-12-31T17:12:23+00:00",
-   "archive_reason": "closed",
-   "archived_at": "2027-01-01T06:53:59+00:00",
-   "reopens": "2027-12-08",
-   "reopens_intake": "2028"
-  },
-  {
-   "id": "abfaf9ceec3c",
-   "title": "Yokohama National University MEXT Scholarship 2027 in Japan | Fully Funded",
-   "url": "https://www.scholarshipsads.com/yokohama-national-university-mext-scholarship",
-   "source": "scholarshipsads",
-   "org": null,
-   "summary": "There is no single deadline.",
-   "type": "Scholarship",
-   "degrees": [
-    "bachelor",
-    "masters",
-    "phd"
-   ],
-   "fields": [
-    "computing",
-    "engineering",
-    "science"
-   ],
-   "funding": "fully_funded",
-   "country": "Japan",
-   "countries": [
-    "Japan"
-   ],
-   "regions": [
-    "Asia"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "International Students",
-   "deadline": "2026-12-10",
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [
-    "2027"
-   ],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": false,
-   "published": null,
-   "prestige": true,
-   "score": 65,
-   "tier": "high",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     16,
-     [
-      "computing",
-      "engineering",
-      "science"
-     ]
-    ],
-    [
-     "fully_funded",
-     25,
-     null
-    ],
-    [
-     "prestige",
-     10,
-     "MEXT"
-    ],
-    [
-     "level",
-     8,
-     "masters"
-    ]
-   ],
-   "_key": "yokohama national university mext scholarship japan",
-   "also_on": [
-    {
-     "source": "opportunityportal",
-     "url": "https://opportunityportal.info/yokohama-national-university-scholarships/"
-    }
-   ],
-   "last_seen": "2027-01-01T06:53:59+00:00",
-   "first_seen": "2026-12-31T17:12:23+00:00",
-   "archive_reason": "closed",
-   "archived_at": "2027-01-01T06:53:59+00:00",
-   "reopens": "2027-12-10",
-   "reopens_intake": "2028"
-  },
   {
    "id": "a9dd0e5c20a3",
    "title": "UNESCO Chair on Health, Race and Human Rights Student Fellowship 2027: International Research Fellowship for Undergraduate, Graduate and Professional Students",
@@ -628,7 +335,7 @@
    ],
    "_key": "wto ethics risk compliance internship switzerland apply a 6 month international internship geneva",
    "also_on": [],
-   "last_seen": "2027-01-01T06:53:59+00:00",
+   "last_seen": "2027-01-01T17:24:19+00:00",
    "first_seen": "2026-12-23T09:58:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2027-01-01T06:53:59+00:00",
@@ -731,16 +438,14 @@
    "url": "https://www.scholarshipsads.com/saudi-government-scholarships-for-international-students-march232026",
    "source": "scholarshipsads",
    "org": null,
-   "summary": "Saudi Government Scholarships for International Students 2026 Fully Funded Saudi Arabia Universities Masters, PhD, Bachelor All Subjects International Students Saudi Arabia Fully Funded Saudi Arabia Universities Masters, PhD, Bachelor All Subjects…",
+   "summary": "Saudi Government Scholarships for International Students 2026 Fully Funded Saudi Arabia Universities Masters, PhD, Bachelor All Subjects International Students Saudi Arabia",
    "type": "Scholarship",
    "degrees": [
     "bachelor",
     "masters",
     "phd"
    ],
-   "fields": [
-    "health"
-   ],
+   "fields": [],
    "funding": "fully_funded",
    "country": "Saudi Arabia",
    "countries": [
@@ -765,13 +470,13 @@
    "english_min": null,
    "gpa_level": null,
    "gpa_note": null,
-   "for_women": true,
+   "for_women": false,
    "targets_me": false,
    "phd_level": false,
    "rolling": false,
    "published": null,
    "prestige": false,
-   "score": 53,
+   "score": 51,
    "tier": "standard",
    "why": [
     [
@@ -780,11 +485,9 @@
      null
     ],
     [
-     "topic",
-     9,
-     [
-      "health"
-     ]
+     "open_field",
+     12,
+     null
     ],
     [
      "fully_funded",
@@ -795,16 +498,11 @@
      "level",
      8,
      "masters"
-    ],
-    [
-     "women",
-     5,
-     null
     ]
    ],
    "_key": "saudi government scholarships",
    "also_on": [],
-   "last_seen": "2027-01-01T06:53:59+00:00",
+   "last_seen": "2027-01-01T17:24:19+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "past_intake",
    "archived_at": "2027-01-01T06:53:59+00:00",
@@ -3349,7 +3047,7 @@
    ],
    "_key": "health justice fellowship california usa fully stipend supported opportunity college students interested public health healthcare policy community leadership",
    "also_on": [],
-   "last_seen": "2026-12-31T23:36:47+00:00",
+   "last_seen": "2027-01-01T17:24:19+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00",
    "archive_reason": "closed",
    "archived_at": "2027-01-01T06:53:59+00:00",
@@ -3649,7 +3347,7 @@
    ],
    "_key": "unidir research assistant job geneva switzerland apply a 12 month full time united nations opportunity",
    "also_on": [],
-   "last_seen": "2027-01-01T06:53:59+00:00",
+   "last_seen": "2027-01-01T17:24:19+00:00",
    "first_seen": "2026-12-23T09:58:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-31T06:21:00+00:00",
@@ -3726,7 +3424,7 @@
    ],
    "_key": "mit climate energy prize student led climate tech startups innovative energy solutions",
    "also_on": [],
-   "last_seen": "2026-12-31T17:12:23+00:00",
+   "last_seen": "2027-01-01T17:24:19+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-31T06:21:00+00:00",
@@ -3803,7 +3501,7 @@
    ],
    "_key": "young economic forum dubai uae",
    "also_on": [],
-   "last_seen": "2027-01-01T06:53:59+00:00",
+   "last_seen": "2027-01-01T17:24:19+00:00",
    "first_seen": "2026-12-26T09:58:20+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-31T06:21:00+00:00",
@@ -4128,7 +3826,7 @@
    ],
    "_key": "chang gung university scholarship taiwan",
    "also_on": [],
-   "last_seen": "2027-01-01T06:53:59+00:00",
+   "last_seen": "2027-01-01T17:24:19+00:00",
    "first_seen": "2026-12-20T04:59:35+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-30T06:25:53+00:00",
@@ -4763,7 +4461,7 @@
    ],
    "_key": "university tsukuba mext scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T06:53:59+00:00",
+   "last_seen": "2027-01-01T17:24:19+00:00",
    "first_seen": "2026-12-12T14:47:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-24T01:28:50+00:00",
@@ -6699,7 +6397,7 @@
    ],
    "_key": "tokai university mext scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T06:53:59+00:00",
+   "last_seen": "2027-01-01T17:24:19+00:00",
    "first_seen": "2026-12-11T05:52:30+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-19T05:11:54+00:00",
@@ -12553,7 +12251,7 @@
    ],
    "_key": "commonwealth shared scholarships uk",
    "also_on": [],
-   "last_seen": "2026-12-31T23:36:47+00:00",
+   "last_seen": "2027-01-01T17:24:19+00:00",
    "first_seen": "2026-12-11T23:30:20+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-11T23:30:20+00:00",
@@ -13251,7 +12949,7 @@
    ],
    "_key": "white house internship usa",
    "also_on": [],
-   "last_seen": "2027-01-01T06:53:59+00:00",
+   "last_seen": "2027-01-01T17:24:19+00:00",
    "first_seen": "2026-12-09T20:58:02+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-09T20:58:02+00:00",
