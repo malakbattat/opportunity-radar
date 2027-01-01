@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:24:19+00:00",
+ "generated_at": "2027-01-01T23:37:17+00:00",
  "site": {
   "title": "Opportunity Radar",
   "tagline": "Scholarships, research, fellowships and internships in STEM and AI.",
@@ -44,8 +44,8 @@
     "count": 50,
     "error": null
    },
-   "last_ok": "2027-01-01T17:24:19+00:00",
-   "items": 426
+   "last_ok": "2027-01-01T23:37:17+00:00",
+   "items": 436
   },
   "opportunityportal": {
    "name": "Opportunity Portal",
@@ -55,8 +55,8 @@
     "count": 50,
     "error": null
    },
-   "last_ok": "2027-01-01T17:24:19+00:00",
-   "items": 162
+   "last_ok": "2027-01-01T23:37:17+00:00",
+   "items": 161
   },
   "scholarshipscorner": {
    "name": "Scholarships Corner",
@@ -66,7 +66,7 @@
     "count": 50,
     "error": null
    },
-   "last_ok": "2027-01-01T17:24:19+00:00",
+   "last_ok": "2027-01-01T23:37:17+00:00",
    "items": 104
   },
   "scholarshipsads": {
@@ -77,7 +77,7 @@
     "count": 20,
     "error": null
    },
-   "last_ok": "2027-01-01T17:24:19+00:00",
+   "last_ok": "2027-01-01T23:37:17+00:00",
    "items": 183
   },
   "researchlist": {
@@ -88,7 +88,7 @@
     "count": 33,
     "error": null
    },
-   "last_ok": "2027-01-01T17:24:19+00:00",
+   "last_ok": "2027-01-01T23:37:17+00:00",
    "items": 31
   },
   "zapply": {
@@ -99,7 +99,7 @@
     "count": 140,
     "error": null
    },
-   "last_ok": "2027-01-01T17:24:19+00:00",
+   "last_ok": "2027-01-01T23:37:17+00:00",
    "items": 49
   },
   "csprograms": {
@@ -110,7 +110,7 @@
     "count": 34,
     "error": null
    },
-   "last_ok": "2027-01-01T17:24:19+00:00",
+   "last_ok": "2027-01-01T23:37:17+00:00",
    "items": 26
   },
   "ugresearch": {
@@ -121,11 +121,11 @@
     "count": 67,
     "error": null
    },
-   "last_ok": "2027-01-01T17:24:19+00:00",
+   "last_ok": "2027-01-01T23:37:17+00:00",
    "items": 64
   }
  },
- "count": 1030,
+ "count": 1039,
  "items": [
   {
    "id": "8645a8a66d4c",
@@ -584,7 +584,7 @@
    ],
    "_key": "insait summer undergraduate research fellowship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -872,93 +872,6 @@
    "first_seen": "2026-10-30T22:10:51+00:00"
   },
   {
-   "id": "36b227e5ba8a",
-   "title": "Harvard Berkman Klein Center Fellowship 2027–2028 | Fully Funded Fellowship Offering Up to $75,000 Stipend",
-   "url": "https://opportunitiesforyouth.org/2026/12/08/harvard-berkman-klein-center-fellowship-2027-2028-fully-funded-fellowship-offering-up-to-75000-stipend/",
-   "source": "opportunitiesforyouth",
-   "org": null,
-   "summary": "The Berkman Klein Center for Internet & Society at Harvard University is inviting applications for its 2027–2028 Fellowship Program, offering an exciting opportunity for established and emerging academics, researchers, technology professionals, and…",
-   "type": "Fellowship",
-   "degrees": [],
-   "fields": [
-    "ai_ml",
-    "computing",
-    "science"
-   ],
-   "funding": "fully_funded",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "eligibility": null,
-   "eligibility_note": null,
-   "deadline": "2027-01-08",
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [
-    "2027-ay"
-   ],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
-   "for_women": false,
-   "targets_me": true,
-   "phd_level": false,
-   "rolling": false,
-   "published": "2026-12-08",
-   "prestige": true,
-   "score": 99,
-   "tier": "top",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     42,
-     [
-      "ai_ml",
-      "computing",
-      "science"
-     ]
-    ],
-    [
-     "fully_funded",
-     25,
-     null
-    ],
-    [
-     "prestige",
-     10,
-     "Harvard"
-    ],
-    [
-     "type",
-     8,
-     "Fellowship"
-    ],
-    [
-     "nationality",
-     8,
-     "Palestine"
-    ]
-   ],
-   "_key": "harvard berkman klein center fellowship",
-   "also_on": [],
-   "last_seen": "2027-01-01T06:53:59+00:00",
-   "first_seen": "2026-12-09T05:44:57+00:00"
-  },
-  {
    "id": "ad9e3191e3ad",
    "title": "Hamad Bin Khalifa University (HBKU) Scholarship 2027 | Qatar",
    "url": "https://www.scholarshipsads.com/scholarship-hammad-bin-khalifa-university-qatar",
@@ -1045,7 +958,7 @@
    ],
    "_key": "hamad bin khalifa university scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -1130,7 +1043,7 @@
    ],
    "_key": "maths disc erasmus mundus joint master scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-30T06:25:53+00:00"
   },
   {
@@ -1924,7 +1837,7 @@
    ],
    "_key": "mats summer research fellowship usa uk",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-23T18:59:17+00:00"
   },
   {
@@ -2199,6 +2112,93 @@
    "first_seen": "2026-11-15T22:49:00+00:00"
   },
   {
+   "id": "b43700047c57",
+   "title": "Harvard Berkman Klein Center 2027–2028 Fellowship Program: Apply for a Research Fellowship in Artificial Intelligence, Youth Safety and AI Transparency with Funding of Up to $75,000",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/harvard-berkman-klein-center-2027-2028-fellowship-program-apply-for-a-research-fellowship-in-artificial-intelligence-youth-safety-and-ai-transparency-with-funding-of-up-to-75000/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Berkman Klein Center for Internet & Society at Harvard University is inviting applications for its prestigious 2027–2028 Fellowship Program, an opportunity designed for researchers, professionals, practitioners and other qualified individuals interested…",
+   "type": "Research",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "computing",
+    "science"
+   ],
+   "funding": "paid",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2027-01-08",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-ay"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-31",
+   "prestige": true,
+   "score": 93,
+   "tier": "top",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     44,
+     [
+      "ai_ml",
+      "computing",
+      "science"
+     ]
+    ],
+    [
+     "paid",
+     11,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "Harvard"
+    ],
+    [
+     "type",
+     14,
+     "Research"
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "harvard berkman klein center fellowship apply a research fellowship artificial intelligence youth safety ai transparency with funding up to 75 000",
+   "also_on": [],
+   "last_seen": "2027-01-01T23:37:17+00:00",
+   "first_seen": "2027-01-01T23:37:17+00:00"
+  },
+  {
    "id": "bad44143755a",
    "title": "Hammad Bin Khalifa University Qatar Scholarship 2027 (Fully Funded)",
    "url": "https://opportunityportal.info/hammad-bin-khalifa-university-qatar-scholarship/",
@@ -2286,7 +2286,7 @@
    ],
    "_key": "hammad bin khalifa university qatar scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00"
   },
   {
@@ -2376,7 +2376,7 @@
    ],
    "_key": "stanford university ai governance policy fellowship usa",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-22T00:35:27+00:00"
   },
   {
@@ -2821,7 +2821,7 @@
    ],
    "_key": "cern technical student switzerland",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-28T11:29:19+00:00",
    "reopened_at": "2026-12-28T11:29:19+00:00"
   },
@@ -2992,7 +2992,7 @@
    ],
    "_key": "tech supply chain fellowship african women non binary people to receive 1 500 stipend through a 12 week virtual",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
@@ -3078,7 +3078,7 @@
    ],
    "_key": "daad region scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2027-01-01T17:24:19+00:00",
    "reopened_at": "2027-01-01T17:24:19+00:00"
   },
@@ -3254,7 +3254,7 @@
    ],
    "_key": "ntu singapore undergraduate research experience on campus",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -3327,7 +3327,7 @@
    ],
    "_key": "openai foundation fellowship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-11T05:52:30+00:00"
   },
   {
@@ -3503,7 +3503,7 @@
    ],
    "_key": "hungary government scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-30T06:25:53+00:00"
   },
   {
@@ -3999,7 +3999,7 @@
    ],
    "_key": "france eiffel excellence scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -4077,7 +4077,7 @@
    ],
    "_key": "cern openlab summer student",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2027-01-01T17:24:19+00:00"
   },
   {
@@ -4168,7 +4168,7 @@
    ],
    "_key": "nus iris research internship singapore",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-19T21:17:31+00:00",
    "reopened_at": "2026-12-19T21:17:31+00:00"
   },
@@ -4510,7 +4510,7 @@
    ],
    "_key": "toyohashi university mext japanese government scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-18T09:35:48+00:00"
   },
   {
@@ -4593,7 +4593,7 @@
    ],
    "_key": "erasmus mundus each scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-29T17:15:43+00:00"
   },
   {
@@ -5031,85 +5031,6 @@
    "first_seen": "2026-11-16T19:36:54+00:00"
   },
   {
-   "id": "e525b3cc9cd0",
-   "title": "Data & Society New Futures Fellowship 2027: Earn a US$10,000 Stipend Through a Remote AI Policy Research Fellowship",
-   "url": "https://opportunitiesforyouth.org/2026/12/06/data-society-new-futures-fellowship-2027-earn-a-us10000-stipend-through-a-remote-ai-policy-research-fellowship/",
-   "source": "opportunitiesforyouth",
-   "org": null,
-   "summary": "Are you a policy professional, researcher or scholar interested in artificial intelligence, technology governance, industrial policy and the future of democratic institutions? The Data & Society New Futures Fellowship 2027 offers an opportunity to join a…",
-   "type": "Research",
-   "degrees": [],
-   "fields": [
-    "ai_ml",
-    "computing",
-    "science"
-   ],
-   "funding": "paid",
-   "country": "United States",
-   "countries": [
-    "United States",
-    "Online"
-   ],
-   "regions": [
-    "North America",
-    "Online"
-   ],
-   "eligibility": null,
-   "eligibility_note": null,
-   "deadline": "2027-01-15",
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [
-    "2027"
-   ],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": false,
-   "published": "2026-12-06",
-   "prestige": false,
-   "score": 80,
-   "tier": "top",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     44,
-     [
-      "ai_ml",
-      "computing",
-      "science"
-     ]
-    ],
-    [
-     "paid",
-     16,
-     null
-    ],
-    [
-     "type",
-     14,
-     "Research"
-    ]
-   ],
-   "_key": "data society new futures fellowship earn a us 10 000 stipend through a remote ai policy research fellowship",
-   "also_on": [],
-   "last_seen": "2027-01-01T06:53:59+00:00",
-   "first_seen": "2026-12-06T20:31:26+00:00"
-  },
-  {
    "id": "2604ec7ca5b3",
    "title": "New Futures Fellowship 2027 at Data & Society: $10,000 Stipend for AI Policy Researchers in the United States",
    "url": "https://opportunitiesforyouth.org/2026/12/30/new-futures-fellowship-2027-at-data-society-10000-stipend-for-ai-policy-researchers-in-the-united-states/",
@@ -5188,8 +5109,87 @@
    ],
    "_key": "new futures fellowship data society 10 000 stipend ai policy researchers united states",
    "also_on": [],
-   "last_seen": "2026-12-31T17:12:23+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
+  },
+  {
+   "id": "e525b3cc9cd0",
+   "title": "Data & Society New Futures Fellowship 2027: Earn a US$10,000 Stipend Through a Remote AI Policy Research Fellowship",
+   "url": "https://opportunitiesforyouth.org/2026/12/06/data-society-new-futures-fellowship-2027-earn-a-us10000-stipend-through-a-remote-ai-policy-research-fellowship/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Are you a policy professional, researcher or scholar interested in artificial intelligence, technology governance, industrial policy and the future of democratic institutions? The Data & Society New Futures Fellowship 2027 offers an opportunity to join a…",
+   "type": "Research",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "computing",
+    "science"
+   ],
+   "funding": "paid",
+   "country": "United States",
+   "countries": [
+    "United States",
+    "Online"
+   ],
+   "regions": [
+    "North America",
+    "Online"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2027-01-15",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-06",
+   "prestige": false,
+   "score": 80,
+   "tier": "top",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     44,
+     [
+      "ai_ml",
+      "computing",
+      "science"
+     ]
+    ],
+    [
+     "paid",
+     16,
+     null
+    ],
+    [
+     "type",
+     14,
+     "Research"
+    ]
+   ],
+   "_key": "data society new futures fellowship earn a us 10 000 stipend through a remote ai policy research fellowship",
+   "also_on": [],
+   "last_seen": "2027-01-01T06:53:59+00:00",
+   "first_seen": "2026-12-06T20:31:26+00:00"
   },
   {
    "id": "cb263889862b",
@@ -5273,7 +5273,7 @@
    ],
    "_key": "cornell maryland max planck pre doctoral research school computer science",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -5444,7 +5444,7 @@
    ],
    "_key": "applied physics ml research intern summer nvidia",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-16T05:56:49+00:00"
   },
   {
@@ -5686,7 +5686,7 @@
    ],
    "_key": "uiuc summer research software engineering",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -6089,7 +6089,7 @@
    ],
    "_key": "research internship ai",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -6425,7 +6425,7 @@
    ],
    "_key": "broad summer research usa",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-08T18:25:32+00:00"
   },
   {
@@ -7327,7 +7327,7 @@
    ],
    "_key": "masakhane research foundation principal investigator fellowship earn 10 000 to lead your own african languages ai research project",
    "also_on": [],
-   "last_seen": "2026-12-31T17:12:23+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
@@ -7852,7 +7852,7 @@
      "url": "https://www.aalto.fi/en/aalto-science-institute-asci/aalto-science-institute-international-summer-research-programme"
     }
    ],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -8008,7 +8008,7 @@
    ],
    "_key": "robotics institute summer scholars cmu",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -8404,7 +8404,7 @@
    ],
    "_key": "vienna biocenter summer school austria",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-30T06:25:53+00:00"
   },
   {
@@ -9000,7 +9000,7 @@
      "url": "https://summer.epfl.ch/"
     }
    ],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -9275,7 +9275,7 @@
    ],
    "_key": "aalto summer research finland",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-25T18:43:08+00:00"
   },
   {
@@ -10802,7 +10802,7 @@
    ],
    "_key": "bell labs applied ai ml research solutions intern nokia",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-18T00:35:21+00:00"
   },
   {
@@ -10877,7 +10877,7 @@
    ],
    "_key": "research intern ai agent evaluation generation summer nvidia",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-11T05:52:30+00:00"
   },
   {
@@ -11127,7 +11127,7 @@
    ],
    "_key": "desy summer student germany",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-16T05:56:49+00:00"
   },
   {
@@ -11215,7 +11215,7 @@
    ],
    "_key": "woods hole summer student fellowship usa",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-11T23:30:20+00:00"
   },
   {
@@ -11719,7 +11719,7 @@
      "url": "https://opportunityportal.info/taiwan-icdf-scholarship-2026/"
     }
    ],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-02T15:08:01+00:00"
   },
   {
@@ -11806,7 +11806,7 @@
    ],
    "_key": "bilkent unam university scholarship turkey",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-05T11:57:10+00:00"
   },
   {
@@ -12153,7 +12153,7 @@
      "url": "https://opportunityportal.info/deakin-university-scholarship-2027/"
     }
    ],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-29T17:15:43+00:00"
   },
   {
@@ -12334,7 +12334,7 @@
      "url": "https://phd.pages.ist.ac.at/isternship/"
     }
    ],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -12491,7 +12491,7 @@
    ],
    "_key": "allen institute ai research engineering internships",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -12736,7 +12736,7 @@
    ],
    "_key": "erasmus mundus joint master s infectious diseases one health",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-28T22:27:53+00:00"
   },
   {
@@ -12903,7 +12903,7 @@
    ],
    "_key": "erasmus mundus imsoglo scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-14T14:04:21+00:00"
   },
   {
@@ -13035,7 +13035,7 @@
    "targets_me": false,
    "phd_level": false,
    "rolling": true,
-   "published": "2026-12-25",
+   "published": "2026-12-18",
    "prestige": false,
    "score": 67,
    "tier": "high",
@@ -13067,7 +13067,7 @@
    ],
    "_key": "summer intern machine learning intern autonomous vehicles software validation general motors",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-18T09:35:48+00:00"
   },
   {
@@ -13148,7 +13148,7 @@
    ],
    "_key": "summer ai machine learning engineering intern master s phd applied materials",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-18T09:35:48+00:00"
   },
   {
@@ -13227,7 +13227,7 @@
    ],
    "_key": "performance marketing analytics internship quinstreet",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-10T09:37:23+00:00"
   },
   {
@@ -13787,7 +13787,7 @@
    ],
    "_key": "undergraduate research intern college engineering department biomedical engineering carnegie mellon university",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-16T05:56:49+00:00"
   },
   {
@@ -13867,7 +13867,7 @@
    ],
    "_key": "summer undergraduate engineering research berkeley information technology students",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -13947,7 +13947,7 @@
    ],
    "_key": "max planck institute software systems",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -14027,7 +14027,7 @@
    ],
    "_key": "cern openlab computer science undergraduates",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -14203,7 +14203,7 @@
    ],
    "_key": "nig summer internship japan",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-17T13:03:31+00:00"
   },
   {
@@ -14442,7 +14442,7 @@
    ],
    "_key": "erasmus mundus amir scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-04T09:40:42+00:00"
   },
   {
@@ -14615,7 +14615,7 @@
      "url": "https://scholarshipscorner.website/university-of-hong-kong-summer-program/"
     }
    ],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-22T10:13:06+00:00"
   },
   {
@@ -15345,6 +15345,76 @@
    "first_seen": "2026-11-14T18:01:38+00:00"
   },
   {
+   "id": "f80f7d53e0b2",
+   "title": "AI for Good Humanitarian Challenge 2027: Apply for Advanced AI, GPU Computing, Cloud Credits and Technical Support to Develop Humanitarian Solutions",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/ai-for-good-humanitarian-challenge-2027-apply-for-advanced-ai-gpu-computing-cloud-credits-and-technical-support-to-develop-humanitarian-solutions/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The AI for Good Humanitarian Challenge 2027, organized by the Spirit of St. Louis AI Innovation Center, is inviting researchers, entrepreneurs, startups, small businesses, technology innovators and humanitarian organizations to develop practical artificial…",
+   "type": "Competition",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "computing",
+    "data_science",
+    "health",
+    "science"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2027-01-04",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-31",
+   "prestige": false,
+   "score": 64,
+   "tier": "high",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     50,
+     [
+      "ai_ml",
+      "computing",
+      "data_science"
+     ]
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "ai good humanitarian challenge apply advanced ai gpu computing cloud credits technical support to develop humanitarian solutions",
+   "also_on": [],
+   "last_seen": "2027-01-01T23:37:17+00:00",
+   "first_seen": "2027-01-01T23:37:17+00:00"
+  },
+  {
    "id": "80fa221f6857",
    "title": "ACS Public Policy Fellowships 2027: Fully Funded Science Policy Fellowship Opportunities in the United States – Apply by January 5, 2027",
    "url": "https://opportunitiesforyouth.org/2026/11/23/acs-public-policy-fellowships-2027-fully-funded-science-policy-fellowship-opportunities-in-the-united-states-apply-by-january-5-2027/",
@@ -15598,7 +15668,7 @@
    ],
    "_key": "global undergraduate exchange usa",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-06T11:53:46+00:00",
    "reopened_at": "2026-12-06T11:53:46+00:00"
   },
@@ -15814,7 +15884,7 @@
    ],
    "_key": "digital health innovation fund competition ii apply approximately 70 million canadian funding ai health data digital health research projects",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-30T06:25:53+00:00"
   },
   {
@@ -15973,7 +16043,7 @@
    ],
    "_key": "seoul national university scholarship south korea",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
@@ -16049,7 +16119,7 @@
    ],
    "_key": "berkeley lab computing sciences summer",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -16125,7 +16195,7 @@
    ],
    "_key": "mlh fellowship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -16813,7 +16883,7 @@
      "url": "https://scholarshipscorner.website/stipendium-hungaricum-scholarship/"
     }
    ],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-13T05:57:44+00:00"
   },
   {
@@ -16971,7 +17041,7 @@
    ],
    "_key": "anu australian government research training scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-18T09:35:48+00:00"
   },
   {
@@ -17627,7 +17697,7 @@
    ],
    "_key": "digicrea erasmus mundus joint master digital creativity arts science",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-30T06:25:53+00:00"
   },
   {
@@ -17788,7 +17858,7 @@
    ],
    "_key": "erasmus mundus geospatial technologies scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-05T11:57:10+00:00"
   },
   {
@@ -17865,7 +17935,7 @@
    ],
    "_key": "yokohama national university mext scholarship japan",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2027-01-01T17:24:19+00:00",
    "reopened_at": "2027-01-01T17:24:19+00:00"
   },
@@ -17943,7 +18013,7 @@
    ],
    "_key": "gates cambridge scholarship uk",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2027-01-01T17:24:19+00:00",
    "reopened_at": "2027-01-01T17:24:19+00:00"
   },
@@ -18522,7 +18592,7 @@
      "url": "https://opportunityportal.info/aalto-university-scholarship/"
     }
    ],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-18T17:43:11+00:00"
   },
   {
@@ -18600,7 +18670,7 @@
    ],
    "_key": "sophie germain scholarship france",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-25T10:31:30+00:00"
   },
   {
@@ -18932,7 +19002,7 @@
    ],
    "_key": "university padova international excellence scholarship italy",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00"
   },
   {
@@ -19002,7 +19072,7 @@
    ],
    "_key": "audio machine learning research intern summer bose",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-09T20:58:02+00:00"
   },
   {
@@ -19908,7 +19978,7 @@
    ],
    "_key": "eui leadership italy",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-27T13:16:03+00:00"
   },
   {
@@ -20072,80 +20142,8 @@
    ],
    "_key": "quarmen scholarships europe",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-28T11:29:19+00:00"
-  },
-  {
-   "id": "75485091741d",
-   "title": "Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks at BMO",
-   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860-2?utm_source=zapply",
-   "source": "zapply",
-   "org": "BMO",
-   "summary": "Chicago, IL, USA",
-   "type": "Internship",
-   "degrees": [],
-   "fields": [
-    "ai_ml",
-    "data_science",
-    "science"
-   ],
-   "funding": null,
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "International applicants",
-   "deadline": null,
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [
-    "2027-summer"
-   ],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": true,
-   "published": "2026-12-29",
-   "prestige": false,
-   "score": 59,
-   "tier": "standard",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     50,
-     [
-      "ai_ml",
-      "data_science",
-      "science"
-     ]
-    ],
-    [
-     "type",
-     3,
-     "Internship"
-    ]
-   ],
-   "_key": "regulatory data analyst summer weeks bmo",
-   "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
-   "first_seen": "2026-12-29T17:15:43+00:00"
   },
   {
    "id": "3d0973f110d7",
@@ -20217,8 +20215,80 @@
    ],
    "_key": "intern data ai ml engineering plymouth mn summer philips",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-29T23:38:24+00:00"
+  },
+  {
+   "id": "75485091741d",
+   "title": "Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks at BMO",
+   "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860-2?utm_source=zapply",
+   "source": "zapply",
+   "org": "BMO",
+   "summary": "Chicago, IL, USA",
+   "type": "Internship",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "data_science",
+    "science"
+   ],
+   "funding": null,
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International applicants",
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-summer"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": true,
+   "published": "2026-12-29",
+   "prestige": false,
+   "score": 59,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     50,
+     [
+      "ai_ml",
+      "data_science",
+      "science"
+     ]
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ]
+   ],
+   "_key": "regulatory data analyst summer weeks bmo",
+   "also_on": [],
+   "last_seen": "2027-01-01T23:37:17+00:00",
+   "first_seen": "2026-12-29T17:15:43+00:00"
   },
   {
    "id": "d953ae3664b1",
@@ -20289,7 +20359,7 @@
    ],
    "_key": "ai intern summer weeks bmo",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-28T11:29:19+00:00"
   },
   {
@@ -20361,7 +20431,7 @@
    ],
    "_key": "agent evaluation evolution machine learning engineer intern summer bytedance",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-24T10:23:02+00:00"
   },
   {
@@ -20433,7 +20503,7 @@
    ],
    "_key": "intern gtm ai engineer intern adobe",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-24T01:28:50+00:00"
   },
   {
@@ -20505,7 +20575,7 @@
    ],
    "_key": "internship data engineer fleet data self driving tesla",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-23T01:24:27+00:00"
   },
   {
@@ -20575,7 +20645,7 @@
    ],
    "_key": "intern real world data analytics biogen",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-18T21:58:55+00:00"
   },
   {
@@ -20646,7 +20716,7 @@
    ],
    "_key": "forward deployed ai engineering fellow johnson johnson",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2027-01-01T17:24:19+00:00"
   },
   {
@@ -20718,7 +20788,7 @@
    ],
    "_key": "summer internship data science analytics home depot",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-16T05:56:49+00:00"
   },
   {
@@ -20788,7 +20858,7 @@
    ],
    "_key": "industrial vlm knowledge ai intern hitachi",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-18T09:35:48+00:00"
   },
   {
@@ -20860,8 +20930,78 @@
    ],
    "_key": "ai intern vertiv",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-17T19:44:58+00:00"
+  },
+  {
+   "id": "92be6f00991f",
+   "title": "AI Engineer Intern at Copart",
+   "url": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247?utm_source=zapply",
+   "source": "zapply",
+   "org": "Copart",
+   "summary": "Dallas, TX - Headquarters",
+   "type": "Internship",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "data_science",
+    "science"
+   ],
+   "funding": null,
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International applicants",
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": true,
+   "published": "2026-12-18",
+   "prestige": false,
+   "score": 59,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     50,
+     [
+      "ai_ml",
+      "data_science",
+      "science"
+     ]
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ]
+   ],
+   "_key": "ai engineer intern copart",
+   "also_on": [],
+   "last_seen": "2027-01-01T23:37:17+00:00",
+   "first_seen": "2026-12-17T00:04:53+00:00"
   },
   {
    "id": "4a89b4963519",
@@ -20932,77 +21072,7 @@
    ],
    "_key": "internship summer data analytics crm red bull",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
-   "first_seen": "2026-12-17T00:04:53+00:00"
-  },
-  {
-   "id": "92be6f00991f",
-   "title": "AI Engineer Intern at Copart",
-   "url": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247?utm_source=zapply",
-   "source": "zapply",
-   "org": "Copart",
-   "summary": "Dallas, TX - Headquarters",
-   "type": "Internship",
-   "degrees": [],
-   "fields": [
-    "ai_ml",
-    "data_science",
-    "science"
-   ],
-   "funding": null,
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "International applicants",
-   "deadline": null,
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": true,
-   "published": "2026-12-18",
-   "prestige": false,
-   "score": 59,
-   "tier": "standard",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     50,
-     [
-      "ai_ml",
-      "data_science",
-      "science"
-     ]
-    ],
-    [
-     "type",
-     3,
-     "Internship"
-    ]
-   ],
-   "_key": "ai engineer intern copart",
-   "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-17T00:04:53+00:00"
   },
   {
@@ -21072,7 +21142,7 @@
    ],
    "_key": "bell labs machine learning ai intern nokia",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-17T00:04:53+00:00"
   },
   {
@@ -21142,7 +21212,7 @@
    ],
    "_key": "ai engineer intern apex analytix",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-16T05:56:49+00:00"
   },
   {
@@ -21212,7 +21282,7 @@
    ],
    "_key": "agentic ai data science analytics intel",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-16T05:56:49+00:00"
   },
   {
@@ -21284,7 +21354,7 @@
    ],
    "_key": "internship summer data science red bull",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-15T12:00:26+00:00"
   },
   {
@@ -21357,7 +21427,7 @@
    ],
    "_key": "data engineering intern apex analytix",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-14T14:04:21+00:00"
   },
   {
@@ -21429,7 +21499,7 @@
    ],
    "_key": "data science intern apex analytix",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-14T14:04:21+00:00"
   },
   {
@@ -21501,7 +21571,7 @@
    ],
    "_key": "intern adas product benchmarking analytics summer lucid motors",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-11T05:52:30+00:00"
   },
   {
@@ -21571,7 +21641,7 @@
    ],
    "_key": "ai intern education proofpoint",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-11T05:52:30+00:00"
   },
   {
@@ -21643,7 +21713,7 @@
    ],
    "_key": "applied ai engineer intern summer goaly",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-13T05:57:44+00:00"
   },
   {
@@ -21714,7 +21784,7 @@
    ],
    "_key": "ai engineering intern forward networks",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-14T14:04:21+00:00"
   },
   {
@@ -21784,7 +21854,7 @@
    ],
    "_key": "scpo supply chain planning ai intern intel",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-09T05:44:57+00:00"
   },
   {
@@ -21856,7 +21926,7 @@
    ],
    "_key": "data science analytics graduate intern new intel",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-26T09:58:20+00:00"
   },
   {
@@ -21929,7 +21999,7 @@
    ],
    "_key": "intern it ai engineering summer lucid motors",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-26T17:40:33+00:00"
   },
   {
@@ -22004,7 +22074,7 @@
    ],
    "_key": "physical ai technical marketing engineering intern events fall nvidia",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-29T07:06:21+00:00"
   },
   {
@@ -22894,7 +22964,7 @@
      "url": "https://admissions.oist.jp/oist-research-internship-program-description"
     }
    ],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -22967,7 +23037,7 @@
    ],
    "_key": "eth student summer research fellowship computer science",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-11-19T20:37:48+00:00"
   },
   {
@@ -23048,7 +23118,7 @@
    ],
    "_key": "monash university scholarships australia",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-27T05:44:41+00:00"
   },
   {
@@ -23119,7 +23189,7 @@
    ],
    "_key": "uiuc siebel school summer research",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -23190,7 +23260,7 @@
    ],
    "_key": "yale cs research internship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -23262,7 +23332,7 @@
    ],
    "_key": "internship software engineer si reinforcement learning tesla",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-30T06:25:53+00:00"
   },
   {
@@ -23305,7 +23375,7 @@
    "targets_me": false,
    "phd_level": false,
    "rolling": true,
-   "published": "2026-12-29",
+   "published": "2026-12-28",
    "prestige": false,
    "score": 58,
    "tier": "standard",
@@ -23332,7 +23402,7 @@
    ],
    "_key": "ai software engineering summer intern intel",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-28T22:27:53+00:00"
   },
   {
@@ -23402,7 +23472,7 @@
    ],
    "_key": "computer vision software engineering intern intuitive",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-22T19:19:43+00:00"
   },
   {
@@ -23472,7 +23542,7 @@
    ],
    "_key": "software internships general kodiak robotics",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-22T00:35:27+00:00"
   },
   {
@@ -23542,8 +23612,80 @@
    ],
    "_key": "software intern controls logistics robotics stretch team boston dynamics",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-18T17:43:11+00:00"
+  },
+  {
+   "id": "2724c16661fd",
+   "title": "Embedded Software Engineering Intern \\[Summer 2027\\] at Figure AI",
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4736969006?utm_source=zapply",
+   "source": "zapply",
+   "org": "Figure AI",
+   "summary": "San Jose, CA",
+   "type": "Internship",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "computing",
+    "engineering"
+   ],
+   "funding": null,
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International applicants",
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-summer"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": true,
+   "published": "2026-12-18",
+   "prestige": false,
+   "score": 58,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     49,
+     [
+      "ai_ml",
+      "computing",
+      "engineering"
+     ]
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ]
+   ],
+   "_key": "embedded software engineering intern figure ai",
+   "also_on": [],
+   "last_seen": "2027-01-01T23:37:17+00:00",
+   "first_seen": "2026-12-17T00:04:53+00:00"
   },
   {
    "id": "3a356f8a79a5",
@@ -23612,78 +23754,6 @@
    "_key": "openai faculty studio january educators to learn how to transform teaching academic work with artificial intelligence",
    "also_on": [],
    "last_seen": "2027-01-01T06:53:59+00:00",
-   "first_seen": "2026-12-17T00:04:53+00:00"
-  },
-  {
-   "id": "2724c16661fd",
-   "title": "Embedded Software Engineering Intern \\[Summer 2027\\] at Figure AI",
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4736969006?utm_source=zapply",
-   "source": "zapply",
-   "org": "Figure AI",
-   "summary": "San Jose, CA",
-   "type": "Internship",
-   "degrees": [],
-   "fields": [
-    "ai_ml",
-    "computing",
-    "engineering"
-   ],
-   "funding": null,
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "International applicants",
-   "deadline": null,
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [
-    "2027-summer"
-   ],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": true,
-   "published": "2026-12-17",
-   "prestige": false,
-   "score": 58,
-   "tier": "standard",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     49,
-     [
-      "ai_ml",
-      "computing",
-      "engineering"
-     ]
-    ],
-    [
-     "type",
-     3,
-     "Internship"
-    ]
-   ],
-   "_key": "embedded software engineering intern figure ai",
-   "also_on": [],
-   "last_seen": "2026-12-31T23:36:47+00:00",
    "first_seen": "2026-12-17T00:04:53+00:00"
   },
   {
@@ -25031,7 +25101,7 @@
    ],
    "_key": "taiwan international internship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-25T18:43:08+00:00"
   },
   {
@@ -25493,75 +25563,6 @@
    "first_seen": "2026-12-22T19:19:43+00:00"
   },
   {
-   "id": "86283159cf1e",
-   "title": "OpenAI Careers 2027: 893 Global Job Vacancies Across AI Research, Engineering, Technology, Business, Sales and Operations",
-   "url": "https://opportunitiesforyouth.org/2026/12/22/openai-careers-2027-893-global-job-vacancies-across-ai-research-engineering-technology-business-sales-and-operations/",
-   "source": "opportunitiesforyouth",
-   "org": null,
-   "summary": "OpenAI is offering a wide range of career opportunities for professionals interested in contributing to the development, deployment and responsible use of artificial intelligence. The organisation’s careers listing features 893 job openings across different…",
-   "type": "Job",
-   "degrees": [
-    "bachelor"
-   ],
-   "fields": [
-    "ai_ml",
-    "computing",
-    "data_science",
-    "engineering",
-    "biomed",
-    "health",
-    "science"
-   ],
-   "funding": null,
-   "country": null,
-   "countries": [],
-   "regions": [],
-   "eligibility": null,
-   "eligibility_note": null,
-   "deadline": null,
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [
-    "2027"
-   ],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": false,
-   "published": "2026-12-22",
-   "prestige": false,
-   "score": 56,
-   "tier": "standard",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     50,
-     [
-      "ai_ml",
-      "computing",
-      "data_science"
-     ]
-    ]
-   ],
-   "_key": "openai careers 893 global job vacancies across ai research engineering technology business sales operations",
-   "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
-   "first_seen": "2026-12-23T09:58:57+00:00"
-  },
-  {
    "id": "565ba1443101",
    "title": "Luddy School of Informatics, Computing, and Engineering Global Talent Attraction Program (GTAP)",
    "url": "https://luddy.indiana.edu/research/student-research/fellowship.html",
@@ -25633,8 +25634,77 @@
    ],
    "_key": "luddy school informatics computing engineering global talent attraction",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
+  },
+  {
+   "id": "86283159cf1e",
+   "title": "OpenAI Careers 2027: 893 Global Job Vacancies Across AI Research, Engineering, Technology, Business, Sales and Operations",
+   "url": "https://opportunitiesforyouth.org/2026/12/22/openai-careers-2027-893-global-job-vacancies-across-ai-research-engineering-technology-business-sales-and-operations/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "OpenAI is offering a wide range of career opportunities for professionals interested in contributing to the development, deployment and responsible use of artificial intelligence. The organisation’s careers listing features 893 job openings across different…",
+   "type": "Job",
+   "degrees": [
+    "bachelor"
+   ],
+   "fields": [
+    "ai_ml",
+    "computing",
+    "data_science",
+    "engineering",
+    "biomed",
+    "health",
+    "science"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-22",
+   "prestige": false,
+   "score": 56,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     50,
+     [
+      "ai_ml",
+      "computing",
+      "data_science"
+     ]
+    ]
+   ],
+   "_key": "openai careers 893 global job vacancies across ai research engineering technology business sales operations",
+   "also_on": [],
+   "last_seen": "2027-01-01T17:24:19+00:00",
+   "first_seen": "2026-12-23T09:58:57+00:00"
   },
   {
    "id": "83fa9c133a96",
@@ -26050,7 +26120,7 @@
    ],
    "_key": "erasmus mundus geotech scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-07T13:25:11+00:00"
   },
   {
@@ -26516,7 +26586,7 @@
    ],
    "_key": "phd studentship university college london receive 23 805 annual stipend full tuition funding to research women led urban food production india",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
@@ -26788,7 +26858,7 @@
    ],
    "_key": "ukri ai cdt biomedical innovation phd studentships",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-28T22:27:53+00:00"
   },
   {
@@ -26956,7 +27026,7 @@
    ],
    "_key": "ai governance taskforce spring apply a 12 week global remote frontier ai governance policy research",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
@@ -27038,7 +27108,7 @@
    ],
    "_key": "taiwan international graduate scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-26T09:58:20+00:00"
   },
   {
@@ -27294,7 +27364,7 @@
    ],
    "_key": "futurehouse fellowship ai scientific research fellowship phd md graduates apply by 19 february",
    "also_on": [],
-   "last_seen": "2026-12-31T17:12:23+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
@@ -27383,7 +27453,7 @@
    ],
    "_key": "rand summer associate",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-11-30T08:33:21+00:00"
   },
   {
@@ -27478,7 +27548,7 @@
    ],
    "_key": "mbzuai aspire ph d fellowship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -27567,7 +27637,7 @@
    ],
    "_key": "data scientist research intern phd summer google",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-24T10:23:02+00:00"
   },
   {
@@ -28370,7 +28440,7 @@
    ],
    "_key": "rockefeller university surf",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -28688,7 +28758,7 @@
    ],
    "_key": "trail bits",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -28755,7 +28825,7 @@
    ],
    "_key": "coding it forward fellowship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -29151,7 +29221,7 @@
      "url": "https://opportunityportal.info/mext-teacher-training-scholarship/"
     }
    ],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-22T00:35:27+00:00"
   },
   {
@@ -29313,7 +29383,7 @@
    ],
    "_key": "desy summer exchange germany",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-21T05:40:18+00:00"
   },
   {
@@ -29703,7 +29773,7 @@
    ],
    "_key": "cmu lti language technology all summer internship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -29852,7 +29922,7 @@
    ],
    "_key": "internship robotics mechanical design engineer optimus tesla",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
@@ -30409,7 +30479,7 @@
    ],
    "_key": "government brunei darussalam scholarships",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-18T09:35:48+00:00"
   },
   {
@@ -30487,7 +30557,7 @@
    ],
    "_key": "documents required stipendium hungaricum",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-20T12:15:24+00:00"
   },
   {
@@ -30874,7 +30944,7 @@
    ],
    "_key": "policy fellowship germany cha nhf pre doctoral postdoctoral researchers berlin",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
@@ -31272,7 +31342,7 @@
    ],
    "_key": "world press institute fellowship usa",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-06T11:53:46+00:00"
   },
   {
@@ -31573,7 +31643,7 @@
    ],
    "_key": "kissinger summer academy england one week international on nuclear weapons global security grand strategy johns hopkins university",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
@@ -31725,7 +31795,7 @@
    ],
    "_key": "ntust scholarship taiwan",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-05T11:57:10+00:00"
   },
   {
@@ -31940,7 +32010,7 @@
    ],
    "_key": "qatar government scholarships",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00"
   },
   {
@@ -32013,7 +32083,7 @@
    ],
    "_key": "spain government scholarships",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00"
   },
   {
@@ -32086,7 +32156,7 @@
    ],
    "_key": "warwick statistics internship scheme university warwick",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -32371,7 +32441,7 @@
    ],
    "_key": "university pecs stipendium hungaricum scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-20T04:59:35+00:00"
   },
   {
@@ -32862,7 +32932,7 @@
    ],
    "_key": "university galway scholarships ireland",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2027-01-01T17:24:19+00:00"
   },
   {
@@ -32935,7 +33005,7 @@
    ],
    "_key": "aapm global research mentorship fellowships",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -32997,7 +33067,7 @@
    ],
    "_key": "break through tech ai fellowship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -33075,7 +33145,7 @@
    ],
    "_key": "nasa caltech summer undergraduate research fellowship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -33153,7 +33223,7 @@
    ],
    "_key": "summer undergraduate research fellowship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -33231,7 +33301,7 @@
    ],
    "_key": "summer undergraduate research fellowship stanford university",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -33309,7 +33379,7 @@
    ],
    "_key": "max planck institute gravitational physics",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -33387,7 +33457,7 @@
    ],
    "_key": "research fellowship eth zurich",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-11-19T20:37:48+00:00"
   },
   {
@@ -33465,7 +33535,7 @@
    ],
    "_key": "cern summer student",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -33542,7 +33612,7 @@
    ],
    "_key": "insa iasc nasi srfp",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -34450,7 +34520,7 @@
    ],
    "_key": "national university taiwan scholarships",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-15T12:00:26+00:00",
    "reopened_at": "2026-12-15T12:00:26+00:00"
   },
@@ -34734,7 +34804,7 @@
    ],
    "_key": "ku leuven erasmus mundus sports ethics integrity scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-30T06:25:53+00:00"
   },
   {
@@ -34975,7 +35045,7 @@
    ],
    "_key": "okayama university mext scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-27T05:44:41+00:00"
   },
   {
@@ -35047,7 +35117,7 @@
    ],
    "_key": "weidenfeld hoffmann scholarships oxford university",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-11-11T17:08:07+00:00"
   },
   {
@@ -35766,7 +35836,7 @@
    ],
    "_key": "australian government scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-26T09:58:20+00:00"
   },
   {
@@ -35843,7 +35913,7 @@
    ],
    "_key": "tianjin university csc scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-22T10:13:06+00:00"
   },
   {
@@ -36139,7 +36209,7 @@
    ],
    "_key": "east china normal university chinese government scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-13T05:57:44+00:00"
   },
   {
@@ -36216,7 +36286,7 @@
    ],
    "_key": "northeast agricultural university chinese government scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-25T10:31:30+00:00"
   },
   {
@@ -36290,7 +36360,7 @@
    ],
    "_key": "flatiron institute pre doctoral",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -36788,7 +36858,7 @@
    ],
    "_key": "ygs conference china",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-11T23:30:20+00:00"
   },
   {
@@ -37643,6 +37713,84 @@
    "first_seen": "2026-11-09T22:21:44+00:00"
   },
   {
+   "id": "20018e4bfc0c",
+   "title": "Japan Sophia University Scholarships 2027 (Fully Funded)",
+   "url": "https://opportunityportal.info/japan-sophia-university-scholarships/",
+   "source": "opportunityportal",
+   "org": null,
+   "summary": "Application is invited to apply for the Sophia University Scholarship 2027 in Tokyo. This fully funded scholarship in Japan for international students includes the New Student Scholarship and the Adachi (Benefactors’) Scholarship, both designed to reduce…",
+   "type": "Scholarship",
+   "degrees": [
+    "bachelor",
+    "masters"
+   ],
+   "fields": [
+    "engineering",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "Japan",
+   "countries": [
+    "Japan"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "international students",
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-25",
+   "prestige": false,
+   "score": 47,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     8,
+     [
+      "engineering",
+      "science"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ]
+   ],
+   "_key": "japan sophia university scholarships",
+   "also_on": [],
+   "last_seen": "2027-01-01T23:37:17+00:00",
+   "first_seen": "2026-12-25T10:31:30+00:00"
+  },
+  {
    "id": "dd2b43690377",
    "title": "The British Council GREAT Scholarships 2027-28: Fully Funded Study in the UK",
    "url": "https://opportunitiesforyouth.org/2026/12/27/the-british-council-great-scholarships-2025-26-fully-funded-study-in-the-uk/",
@@ -37791,84 +37939,6 @@
    "also_on": [],
    "last_seen": "2027-01-01T17:24:19+00:00",
    "first_seen": "2026-12-23T18:59:17+00:00"
-  },
-  {
-   "id": "20018e4bfc0c",
-   "title": "Japan Sophia University Scholarships 2027 (Fully Funded)",
-   "url": "https://opportunityportal.info/japan-sophia-university-scholarships/",
-   "source": "opportunityportal",
-   "org": null,
-   "summary": "Application is invited to apply for the Sophia University Scholarship 2027 in Tokyo. This fully funded scholarship in Japan for international students includes the New Student Scholarship and the Adachi (Benefactors’) Scholarship, both designed to reduce…",
-   "type": "Scholarship",
-   "degrees": [
-    "bachelor",
-    "masters"
-   ],
-   "fields": [
-    "engineering",
-    "science"
-   ],
-   "funding": "fully_funded",
-   "country": "Japan",
-   "countries": [
-    "Japan"
-   ],
-   "regions": [
-    "Asia"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "international students",
-   "deadline": null,
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [
-    "2027"
-   ],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": null,
-   "gpa_note": null,
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": false,
-   "published": "2026-12-25",
-   "prestige": false,
-   "score": 47,
-   "tier": "standard",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     8,
-     [
-      "engineering",
-      "science"
-     ]
-    ],
-    [
-     "fully_funded",
-     25,
-     null
-    ],
-    [
-     "level",
-     8,
-     "masters"
-    ]
-   ],
-   "_key": "japan sophia university scholarships",
-   "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
-   "first_seen": "2026-12-25T10:31:30+00:00"
   },
   {
    "id": "c22f0d9001a2",
@@ -38572,7 +38642,7 @@
    ],
    "_key": "mit summer geometry initiative",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -38718,7 +38788,7 @@
    ],
    "_key": "washu international student research internship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -38792,7 +38862,7 @@
      "url": "https://vsrp.kaust.edu.sa/"
     }
    ],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -39896,7 +39966,7 @@
    ],
    "_key": "hse university moscow computer science internships",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -40654,7 +40724,7 @@
    ],
    "_key": "fusep summer exchange china",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-26T17:40:33+00:00"
   },
   {
@@ -40718,7 +40788,7 @@
    ],
    "_key": "jane street infocus",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -40782,7 +40852,7 @@
    ],
    "_key": "google lime",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -40846,7 +40916,7 @@
    ],
    "_key": "generation google scholars",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -40921,7 +40991,7 @@
    ],
    "_key": "international student research internship mckelvey school engineering",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -40996,7 +41066,7 @@
    ],
    "_key": "icts long term visiting students",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -41071,7 +41141,7 @@
    ],
    "_key": "unsw civil environmental engineering research internship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -41677,7 +41747,7 @@
    ],
    "_key": "pheprr fellowship west africa apply a six month public health emergency preparedness response recovery training nigeria",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
@@ -42129,7 +42199,7 @@
    ],
    "_key": "european youth press support y youth newsroom opportunities young journalists content creators europe",
    "also_on": [],
-   "last_seen": "2026-12-31T17:12:23+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
@@ -42514,7 +42584,7 @@
    ],
    "_key": "fatima fellowship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -42585,7 +42655,7 @@
    ],
    "_key": "nus soc summer research internship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -42649,84 +42719,8 @@
    ],
    "_key": "susa summer fellowship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
-  },
-  {
-   "id": "4692a805d702",
-   "title": "Émile Boutmy Science Po University Scholarship in France 2027 (Funded)",
-   "url": "https://opportunityportal.info/emile-boutmy-science-po-scholarship/",
-   "source": "opportunityportal",
-   "org": null,
-   "summary": "Applications are now invited for the Émile Boutmy Scholarship 2027 at Sciences Po — one of the most prestigious and financially generous merit-based scholarships in France for non-EU international students — offering outstanding undergraduate and postgraduate…",
-   "type": "Scholarship",
-   "degrees": [
-    "bachelor",
-    "masters"
-   ],
-   "fields": [
-    "science"
-   ],
-   "funding": "paid",
-   "country": "France",
-   "countries": [
-    "France"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "eligibility": "open",
-   "eligibility_note": "non-EU",
-   "deadline": null,
-   "deadline_estimated": false,
-   "deadline_note": null,
-   "year_limit": null,
-   "intakes": [
-    "2027"
-   ],
-   "intake_inferred": false,
-   "past_intake": false,
-   "diversity": false,
-   "english_test": null,
-   "english_min": null,
-   "gpa_level": "high",
-   "gpa_note": "outstanding academic achievement",
-   "for_women": false,
-   "targets_me": false,
-   "phd_level": false,
-   "rolling": false,
-   "published": "2026-10-29",
-   "prestige": false,
-   "score": 42,
-   "tier": "standard",
-   "why": [
-    [
-     "base",
-     6,
-     null
-    ],
-    [
-     "topic",
-     12,
-     [
-      "science"
-     ]
-    ],
-    [
-     "paid",
-     16,
-     null
-    ],
-    [
-     "level",
-     8,
-     "masters"
-    ]
-   ],
-   "_key": "mile boutmy science po university scholarship france",
-   "also_on": [],
-   "last_seen": "2027-01-01T06:53:59+00:00",
-   "first_seen": "2026-10-30T22:10:51+00:00"
   },
   {
    "id": "995832081bb4",
@@ -43095,6 +43089,91 @@
    "also_on": [],
    "last_seen": "2026-12-25T10:31:30+00:00",
    "first_seen": "2026-12-11T23:30:20+00:00"
+  },
+  {
+   "id": "f63ba25cef77",
+   "title": "Smithsonian-Mason School of Conservation Summer 2027 Research Opportunity: Fully Funded 10-Week Conservation Research Programme Offering $7,000 Stipend, Travel Support, Accommodation and Meals",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/smithsonian-mason-school-of-conservation-summer-2027-research-opportunity-fully-funded-10-week-conservation-research-programme-offering-7000-stipend-travel-support-accommodation-and-meals/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Students interested in conservation biology, wildlife research, biodiversity protection, ecological studies and environmental sustainability have an opportunity to gain practical research experience through the Smithsonian-Mason School of Conservation (SMSC)…",
+   "type": "Research",
+   "degrees": [
+    "bachelor"
+   ],
+   "fields": [
+    "biomed",
+    "data_science",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": "restricted",
+   "eligibility_note": "U.S. citizens",
+   "deadline": "2027-01-15",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-summer"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-31",
+   "prestige": false,
+   "score": 41,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     28,
+     [
+      "biomed",
+      "data_science",
+      "science"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "type",
+     14,
+     "Research"
+    ],
+    [
+     "current_undergrad",
+     8,
+     null
+    ],
+    [
+     "not_open",
+     -40,
+     "U.S. citizens"
+    ]
+   ],
+   "_key": "smithsonian mason school conservation summer research opportunity 10 week conservation research offering 7 000 stipend travel support accommodation meals",
+   "also_on": [],
+   "last_seen": "2027-01-01T23:37:17+00:00",
+   "first_seen": "2027-01-01T23:37:17+00:00"
   },
   {
    "id": "be87a0bb3707",
@@ -43758,7 +43837,7 @@
    ],
    "_key": "empowered youth advisory group apply a 150 monthly stipend to shape global comprehensive sexuality education",
    "also_on": [],
-   "last_seen": "2026-12-31T17:12:23+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
@@ -44580,7 +44659,7 @@
    ],
    "_key": "google summer code",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -44653,7 +44732,7 @@
    ],
    "_key": "faculty engineering kasetsart university internship training research programs",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -44726,7 +44805,7 @@
    ],
    "_key": "unsw research internship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -44795,7 +44874,7 @@
    ],
    "_key": "ux research internship red hat",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -45219,7 +45298,7 @@
    ],
    "_key": "chongqing university chinese government scholarship scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-17T05:51:55+00:00"
   },
   {
@@ -45284,7 +45363,7 @@
    ],
    "_key": "islamic development bank scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-09T05:44:57+00:00"
   },
   {
@@ -45368,7 +45447,7 @@
    ],
    "_key": "ista phd scholarship austria",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-02T15:08:01+00:00"
   },
   {
@@ -45855,7 +45934,7 @@
    ],
    "_key": "ohchr minorities fellowship switzerland italy",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-22T00:35:27+00:00"
   },
   {
@@ -46716,7 +46795,7 @@
    ],
    "_key": "sbw berlin scholarship germany",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-27T05:44:41+00:00"
   },
   {
@@ -46778,7 +46857,7 @@
    ],
    "_key": "tokyo metropolitan university global partner scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-19T05:11:54+00:00"
   },
   {
@@ -46856,7 +46935,7 @@
    ],
    "_key": "maxsip",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -46934,7 +47013,7 @@
    ],
    "_key": "summer intern kupcinet getz international summer science school weizmann institute science",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -48238,7 +48317,7 @@
    ],
    "_key": "yale university summer research usa",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-20T21:36:55+00:00"
   },
   {
@@ -48541,7 +48620,7 @@
    ],
    "_key": "university southern denmark danish government scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00"
   },
   {
@@ -48610,7 +48689,7 @@
    ],
    "_key": "caltech surf",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -48679,7 +48758,7 @@
    ],
    "_key": "summer research princeton university",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -48748,7 +48827,7 @@
    ],
    "_key": "e3 epfl",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -48823,7 +48902,7 @@
    ],
    "_key": "icts sn bhatt memorial excellence fellowship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -49794,7 +49873,7 @@
    ],
    "_key": "master mind scholarship belgium",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-20T12:15:24+00:00"
   },
   {
@@ -50092,7 +50171,7 @@
    ],
    "_key": "asu summer research initiative",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -51286,7 +51365,7 @@
    ],
    "_key": "natsec connect mentorship apply an exclusive national security foreign policy mentorship opportunity united states",
    "also_on": [],
-   "last_seen": "2026-12-31T17:12:23+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
@@ -51359,7 +51438,7 @@
    ],
    "_key": "glf landscape leadership camp kenya apply a fully or opportunity to empower africa s next generation environmental leaders",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
@@ -51743,7 +51822,7 @@
    ],
    "_key": "uniqlo global management tokyo",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-29T07:06:21+00:00"
   },
   {
@@ -51815,7 +51894,7 @@
    ],
    "_key": "massey university undergraduate international study grants",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T17:12:23+00:00"
   },
   {
@@ -51884,7 +51963,7 @@
    ],
    "_key": "ivisp hkust",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -52363,7 +52442,7 @@
    ],
    "_key": "hoffmann leaders planetary futures global leadership climate nature leaders",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-30T06:25:53+00:00"
   },
   {
@@ -53286,7 +53365,7 @@
    ],
    "_key": "uc berkeley amgen scholars",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -54555,7 +54634,7 @@
    ],
    "_key": "global youth convention berlin germany",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-06T20:31:26+00:00"
   },
   {
@@ -54616,6 +54695,76 @@
    "also_on": [],
    "last_seen": "2026-12-18T09:35:48+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00"
+  },
+  {
+   "id": "3eecffc0b3f7",
+   "title": "IESE Business School: Explore World-Class MBA, Master’s, PhD and Executive Education Programmes Across Five Global Campuses",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/iese-business-school-explore-world-class-mba-masters-phd-and-executive-education-programmes-across-five-global-campuses/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Are you looking to advance your career, develop your leadership capabilities, strengthen your business knowledge or pursue postgraduate education at an internationally recognised business school? IESE Business School offers a wide range of management…",
+   "type": "Scholarship",
+   "degrees": [
+    "masters",
+    "phd"
+   ],
+   "fields": [
+    "health"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": "open",
+   "eligibility_note": "Worldwide",
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-31",
+   "prestige": false,
+   "score": 31,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     9,
+     [
+      "health"
+     ]
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "iese business school explore world class mba master s phd executive education programmes across five global campuses",
+   "also_on": [],
+   "last_seen": "2027-01-01T23:37:17+00:00",
+   "first_seen": "2027-01-01T23:37:17+00:00"
   },
   {
    "id": "0a084ea66cc0",
@@ -55343,6 +55492,70 @@
    "reopened_at": "2026-12-13T05:57:44+00:00"
   },
   {
+   "id": "f703c17fcc34",
+   "title": "Global Artivism Program Director 2027: Remote Global Opportunity Offering $5,000–$6,000 Monthly for Movement-Building and Cultural Activism Leaders",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/global-artivism-program-director-2027-remote-global-opportunity-offering-5000-6000-monthly-for-movement-building-and-cultural-activism-leaders/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Global Artivism is inviting expressions of interest from experienced program leaders, movement organisers, cultural activists and arts practitioners for the position of Program Director. This is a fully remote, globally open independent contractor engagement…",
+   "type": "Fellowship",
+   "degrees": [],
+   "fields": [],
+   "funding": "paid",
+   "country": "Online",
+   "countries": [
+    "Online"
+   ],
+   "regions": [
+    "Online"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2027-01-08",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-31",
+   "prestige": false,
+   "score": 30,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "paid",
+     16,
+     null
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ]
+   ],
+   "_key": "global artivism director remote global opportunity offering 5 000 6 000 monthly movement building cultural activism leaders",
+   "also_on": [],
+   "last_seen": "2027-01-01T23:37:17+00:00",
+   "first_seen": "2027-01-01T23:37:17+00:00"
+  },
+  {
    "id": "5ab7976030d3",
    "title": "Global UGRAD 2027–2028: Undergraduate Exchange Programme Offers One Semester of Study at a U.S. University",
    "url": "https://opportunitiesforyouth.org/2026/12/02/global-ugrad-2027-2028-undergraduate-exchange-programme-offers-one-semester-of-study-at-a-u-s-university/",
@@ -55701,7 +55914,7 @@
    ],
    "_key": "university st andrews global fellowship uk",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-23T09:58:57+00:00"
   },
   {
@@ -55765,7 +55978,7 @@
    ],
    "_key": "daad rise germany",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -55842,7 +56055,7 @@
    ],
    "_key": "genusian scholarship indonesia",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-19T05:11:54+00:00"
   },
   {
@@ -55904,7 +56117,7 @@
    ],
    "_key": "daad rise worldwide",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -55962,7 +56175,7 @@
    ],
    "_key": "outreachy",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -56020,7 +56233,7 @@
    ],
    "_key": "bellingcat tech fellow",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -56093,7 +56306,7 @@
    ],
    "_key": "space astronomy summer space telescope science institute",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -56657,7 +56870,7 @@
    ],
    "_key": "university pecs hungary scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-17T13:03:31+00:00"
   },
   {
@@ -56729,7 +56942,7 @@
    ],
    "_key": "doha institute graduate studies scholarship qatar",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -56979,7 +57192,7 @@
    ],
    "_key": "jsps unu postdoctoral fellowship japan",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-09T20:58:02+00:00"
   },
   {
@@ -57717,7 +57930,7 @@
    ],
    "_key": "a star graduate scholarship singapore",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-17T19:44:58+00:00"
   },
   {
@@ -57790,7 +58003,7 @@
    ],
    "_key": "lpi summer intern planetary science",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -57863,7 +58076,7 @@
    ],
    "_key": "faculty engineering king mongkut university north bangkok exchange internship programs",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -58952,7 +59165,7 @@
    ],
    "_key": "developing solutions masters scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-07T13:25:11+00:00"
   },
   {
@@ -59019,7 +59232,7 @@
    ],
    "_key": "predoc org research assistant opportunities",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59083,7 +59296,7 @@
    ],
    "_key": "santa fe institute summer research experience",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59147,7 +59360,7 @@
    ],
    "_key": "global research experience advanced technologies uc davis",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59211,7 +59424,7 @@
    ],
    "_key": "ict summer research",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59275,7 +59488,7 @@
    ],
    "_key": "summer research opportunities purdue university",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59339,7 +59552,7 @@
    ],
    "_key": "ipam ucla",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59403,7 +59616,7 @@
    ],
    "_key": "university alberta research experience",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59467,7 +59680,7 @@
    ],
    "_key": "hzdr dresden summer student",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59531,7 +59744,7 @@
    ],
    "_key": "urop international rwth aachen",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59595,7 +59808,7 @@
    ],
    "_key": "visual geometry group",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59659,7 +59872,7 @@
    ],
    "_key": "swissnex",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59723,7 +59936,7 @@
    ],
    "_key": "sabanc niversitesi pure summer research",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59787,7 +60000,7 @@
    ],
    "_key": "zye niversitesi undergraduate research summer internship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59851,7 +60064,7 @@
    ],
    "_key": "nims",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59915,7 +60128,7 @@
    ],
    "_key": "teep asia",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -59979,7 +60192,7 @@
    ],
    "_key": "surp cuhk",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -60043,7 +60256,7 @@
    ],
    "_key": "surp",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -60398,7 +60611,7 @@
    ],
    "_key": "james marshall public policy postdoctoral fellowship united states 60 000 annual stipend social scientists researchers",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
@@ -61037,6 +61250,81 @@
    "first_seen": "2026-10-30T22:10:51+00:00"
   },
   {
+   "id": "6ccdd005acd9",
+   "title": "Asian Development Bank (ADB) Gender Specialist Job 2027 in the Philippines: Apply for a Senior International Development Career in Gender Equality and Women’s Empowerment",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/asian-development-bank-adb-gender-specialist-job-2027-in-the-philippines-apply-for-a-senior-international-development-career-in-gender-equality-and-womens-empowerment/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Asian Development Bank (ADB) is inviting applications for the position of Gender Specialist (Job ID: 260589) at its headquarters in Manila, Philippines. This is an opportunity for experienced professionals in gender equality, women’s empowerment…",
+   "type": "Job",
+   "degrees": [
+    "bachelor"
+   ],
+   "fields": [
+    "engineering"
+   ],
+   "funding": null,
+   "country": "Philippines",
+   "countries": [
+    "Philippines"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2027-01-04",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-31",
+   "prestige": false,
+   "score": 26,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     6,
+     [
+      "engineering"
+     ]
+    ],
+    [
+     "final_year",
+     6,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "asian development bank gender specialist job philippines apply a senior international development career gender equality women s empowerment",
+   "also_on": [],
+   "last_seen": "2027-01-01T23:37:17+00:00",
+   "first_seen": "2027-01-01T23:37:17+00:00"
+  },
+  {
    "id": "3f2194e1d764",
    "title": "Westminster Foundation for Democracy Programme Manager, Africa Team 2027: UK-Based International Development Job Paying £40,000 Per Year",
    "url": "https://opportunitiesforyouth.org/2026/12/18/westminster-foundation-for-democracy-programme-manager-africa-team-2027-uk-based-international-development-job-paying-40000-per-year/",
@@ -61103,6 +61391,78 @@
    "also_on": [],
    "last_seen": "2026-12-31T06:21:00+00:00",
    "first_seen": "2026-12-19T05:11:54+00:00"
+  },
+  {
+   "id": "8195ee103997",
+   "title": "Émile Boutmy Scholarship 2027 at Sciences Po, France: Financial Support for International Undergraduate and Master’s Students",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/emile-boutmy-scholarship-2027-at-sciences-po-france-financial-support-for-international-undergraduate-and-masters-students/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "International students looking to study in France may be eligible for the Émile Boutmy Scholarship at Sciences Po, a merit-based scholarship created to attract outstanding students from outside the European Union. Named after Sciences Po’s founder, the…",
+   "type": "Scholarship",
+   "degrees": [
+    "bachelor",
+    "masters"
+   ],
+   "fields": [],
+   "funding": "partial",
+   "country": "France",
+   "countries": [
+    "France"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International students",
+   "deadline": "2027-01-13",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": "high",
+   "gpa_note": "academic excellence",
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-31",
+   "prestige": false,
+   "score": 26,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "partial",
+     4,
+     null
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "mile boutmy scholarship sciences po france financial support international undergraduate master s students",
+   "also_on": [],
+   "last_seen": "2027-01-01T23:37:17+00:00",
+   "first_seen": "2027-01-01T23:37:17+00:00"
   },
   {
    "id": "14bb2bd3cf43",
@@ -61525,6 +61885,70 @@
    "first_seen": "2026-12-22T19:19:43+00:00"
   },
   {
+   "id": "b103dd6087b0",
+   "title": "Political Officer in the Political Section at the EU Delegation to the United States, 2027",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/political-officer-in-the-political-section-at-the-eu-delegation-to-the-united-states-2027/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The European Union Delegation to the United States of America is inviting applications for the position of Political Officer (Group I) in its Political Section, based in Washington, D.C. This is an opportunity for experienced political affairs and public…",
+   "type": "Job",
+   "degrees": [],
+   "fields": [],
+   "funding": "paid",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2027-01-11",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-31",
+   "prestige": false,
+   "score": 25,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "paid",
+     11,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "political officer political section eu delegation to united states",
+   "also_on": [],
+   "last_seen": "2027-01-01T23:37:17+00:00",
+   "first_seen": "2027-01-01T23:37:17+00:00"
+  },
+  {
    "id": "e51e2963980e",
    "title": "IMLEX Erasmus Mundus Joint Master Scholarships 2027 (Fully Funded)",
    "url": "https://opportunityportal.info/imlex-erasmus-mundus-joint-master/",
@@ -61604,7 +62028,7 @@
    ],
    "_key": "imlex erasmus mundus joint master scholarships",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-17T05:51:55+00:00"
   },
   {
@@ -62194,6 +62618,68 @@
    "first_seen": "2026-11-18T00:57:33+00:00"
   },
   {
+   "id": "f6b78569c815",
+   "title": "One Family Foundation Regional Engagement Fellowship 2027 in Europe: Full-Time Opportunity for Policy, International Development and Social Innovation Professionals",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/one-family-foundation-regional-engagement-fellowship-2027-in-europe-full-time-opportunity-for-policy-international-development-and-social-innovation-professionals/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Are you a graduate with experience in public policy, international relations, government affairs, political science or international development? Are you passionate about social innovation, sustainable development, government engagement and building…",
+   "type": "Fellowship",
+   "degrees": [],
+   "fields": [],
+   "funding": "paid",
+   "country": null,
+   "countries": [],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-31",
+   "prestige": false,
+   "score": 25,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "paid",
+     11,
+     null
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ]
+   ],
+   "_key": "one family foundation regional engagement fellowship europe full time opportunity policy international development social innovation professionals",
+   "also_on": [],
+   "last_seen": "2027-01-01T23:37:17+00:00",
+   "first_seen": "2027-01-01T23:37:17+00:00"
+  },
+  {
    "id": "e939f4252ed9",
    "title": "Singapore Government Scholarships 2027 (Fully Funded)",
    "url": "https://opportunityportal.info/singapore-government-scholarships/",
@@ -62633,7 +63119,7 @@
    ],
    "_key": "world press photo contest",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-11T23:30:20+00:00"
   },
   {
@@ -64160,7 +64646,7 @@
    ],
    "_key": "united nations italian fellowships apply 42 international fellowship positions with opportunities to gain professional experience un offices",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
@@ -64410,7 +64896,7 @@
    ],
    "_key": "post harvest loss reduction initiative shell foundation good machine invite companies africa india to apply 12 18 months technical manufacturing support",
    "also_on": [],
-   "last_seen": "2026-12-31T17:12:23+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
@@ -64529,7 +65015,7 @@
    ],
    "_key": "united nations economic commission africa integrated development planning training online course african professionals",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-30T06:25:53+00:00"
   },
   {
@@ -64779,7 +65265,7 @@
    ],
    "_key": "hackny fellowship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -64843,7 +65329,7 @@
    ],
    "_key": "dssgx uk summer fellowship university warwick",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -64903,7 +65389,7 @@
    ],
    "_key": "amgen scholars",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -65972,7 +66458,7 @@
    ],
    "_key": "jane street insight",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -66528,7 +67014,7 @@
    ],
    "_key": "nrich international cultural heritage cooperation icpc opens south korea",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
@@ -66583,7 +67069,7 @@
    ],
    "_key": "air writing mentorship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -66645,7 +67131,7 @@
    ],
    "_key": "taipei tech international graduate scholarship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-24T01:28:50+00:00"
   },
   {
@@ -67922,7 +68408,7 @@
    ],
    "_key": "bond university hdr scholarships australia",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-21T05:40:18+00:00"
   },
   {
@@ -68132,6 +68618,65 @@
    "also_on": [],
    "last_seen": "2026-12-18T09:35:48+00:00",
    "first_seen": "2026-11-26T16:54:35+00:00"
+  },
+  {
+   "id": "ec27ed551264",
+   "title": "Expertise France RTIA Foundational Learning and Numeracy Thematic Expert 2027: Apply for a 12-Month International Education Consultancy Contract Supporting Teacher Development Across Africa",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/expertise-france-rtia-foundational-learning-and-numeracy-thematic-expert-2027-apply-for-a-12-month-international-education-consultancy-contract-supporting-teacher-development-across-africa/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Education professionals, researchers, policy specialists and experienced consultants with expertise in foundational learning and numeracy have an opportunity to contribute to education development across Africa through an international consultancy assignment…",
+   "type": "Job",
+   "degrees": [],
+   "fields": [],
+   "funding": "paid",
+   "country": "France",
+   "countries": [
+    "France"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2027-01-10",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-31",
+   "prestige": false,
+   "score": 17,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "paid",
+     11,
+     null
+    ]
+   ],
+   "_key": "expertise france rtia foundational learning numeracy thematic expert apply a 12 month international education consultancy contract supporting teacher development across africa",
+   "also_on": [],
+   "last_seen": "2027-01-01T23:37:17+00:00",
+   "first_seen": "2027-01-01T23:37:17+00:00"
   },
   {
    "id": "5c7a9dc7e0b3",
@@ -68397,7 +68942,7 @@
    ],
    "_key": "uncac chapter iii iv gap analysis civil society organisations ghana kenya south africa can apply up to 8 000 project support",
    "also_on": [],
-   "last_seen": "2026-12-31T17:12:23+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
@@ -68517,7 +69062,7 @@
    ],
    "_key": "sony world photography awards",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-28T11:29:19+00:00"
   },
   {
@@ -68581,7 +69126,7 @@
    ],
    "_key": "oecd internship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -68645,7 +69190,7 @@
    ],
    "_key": "hennge global internship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -68709,7 +69254,7 @@
    ],
    "_key": "internet initiative japan internship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -68773,7 +69318,7 @@
    ],
    "_key": "gist global internship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -68837,7 +69382,7 @@
    ],
    "_key": "itri global internship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -68901,7 +69446,7 @@
    ],
    "_key": "teep internship taiwan",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -68965,7 +69510,7 @@
    ],
    "_key": "institut teknologi sepuluh nopember lab based internship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -69781,7 +70326,7 @@
    ],
    "_key": "jane street focus",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -70237,7 +70782,7 @@
    ],
    "_key": "srcd u s policy fellowship united states apply state congressional nonprofit policy placements child development",
    "also_on": [],
-   "last_seen": "2026-12-31T17:12:23+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
@@ -70849,7 +71394,7 @@
    ],
    "_key": "19th apng camp malaysia",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-22T19:19:43+00:00"
   },
   {
@@ -72010,7 +72555,7 @@
    ],
    "_key": "philanthropy solutions group join an exclusive global philanthropy network nonprofit leaders fundraising professionals consultants grantmaking experts",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
@@ -72072,7 +72617,7 @@
    ],
    "_key": "great scholarships uk",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-27T19:46:39+00:00"
   },
   {
@@ -72125,7 +72670,7 @@
    ],
    "_key": "year up",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -72178,7 +72723,7 @@
    ],
    "_key": "impact labs fellowship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -72231,7 +72776,7 @@
    ],
    "_key": "neo scholar",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -72284,7 +72829,7 @@
    ],
    "_key": "emma bowen foundation fellowship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -72337,7 +72882,7 @@
    ],
    "_key": "inroads",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -72390,7 +72935,7 @@
    ],
    "_key": "8vc fellowship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -72443,7 +72988,7 @@
    ],
    "_key": "kleiner perkins fellows",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -72496,7 +73041,7 @@
    ],
    "_key": "ggv nextgen fellowship",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -72549,7 +73094,7 @@
    ],
    "_key": "yes internships",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -72602,7 +73147,7 @@
    ],
    "_key": "code2040 fellows",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -72655,7 +73200,7 @@
    ],
    "_key": "hack diversity",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00"
   },
   {
@@ -73692,6 +74237,96 @@
    "first_seen": "2026-10-30T22:10:51+00:00"
   },
   {
+   "id": "8ca2ca536421",
+   "title": "White House Fellowship 2027–2028: Paid Leadership and Public Service Opportunity in Washington, D.C. for U.S. Citizens",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/white-house-fellowship-2027-2028-paid-leadership-and-public-service-opportunity-in-washington-d-c-for-u-s-citizens/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The White House Fellows Program is accepting applications for its 2027–2028 class, offering an opportunity for outstanding individuals to gain first-hand experience in the United States federal government while working alongside senior government leaders…",
+   "type": "Fellowship",
+   "degrees": [
+    "bachelor"
+   ],
+   "fields": [
+    "health"
+   ],
+   "funding": "paid",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "restricted",
+   "eligibility_note": "U.S. Citizens",
+   "deadline": "2027-01-14",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-ay"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-31",
+   "prestige": false,
+   "score": 13,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     9,
+     [
+      "health"
+     ]
+    ],
+    [
+     "paid",
+     16,
+     null
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "current_undergrad",
+     8,
+     null
+    ],
+    [
+     "final_year",
+     6,
+     null
+    ],
+    [
+     "not_open",
+     -40,
+     "U.S. Citizens"
+    ]
+   ],
+   "_key": "white house fellowship leadership public service opportunity washington d c u s citizens",
+   "also_on": [],
+   "last_seen": "2027-01-01T23:37:17+00:00",
+   "first_seen": "2027-01-01T23:37:17+00:00"
+  },
+  {
    "id": "0f1e563c0b40",
    "title": "Fulbright UK Summer Institutes 2027 | Fully Funded",
    "url": "https://scholarshipscorner.website/fulbright-uk-summer-institutes/",
@@ -73910,7 +74545,7 @@
    ],
    "_key": "fao gef small grants apply up to 75 000 to fund community led environmental sustainable development projects uganda",
    "also_on": [],
-   "last_seen": "2026-12-31T17:12:23+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
@@ -73969,7 +74604,7 @@
    ],
    "_key": "michael elliott award excellence african storytelling",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-28T22:27:53+00:00"
   },
   {
@@ -74236,7 +74871,7 @@
    ],
    "_key": "hult scholar grant full tuition undergraduates",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-30T06:25:53+00:00"
   },
   {
@@ -74299,7 +74934,7 @@
    ],
    "_key": "african skills hubs competition ilo unido humana people to people launch pan african initiative offering up to us 10 000 funding innovative skills development hubs",
    "also_on": [],
-   "last_seen": "2027-01-01T17:24:19+00:00",
+   "last_seen": "2027-01-01T23:37:17+00:00",
    "first_seen": "2026-12-31T06:21:00+00:00"
   },
   {
