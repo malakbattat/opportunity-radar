@@ -1,7 +1,3579 @@
 {
- "generated_at": "2026-12-31T23:36:47+00:00",
- "count": 503,
+ "generated_at": "2027-01-01T06:53:59+00:00",
+ "count": 547,
  "items": [
+  {
+   "id": "b4382ea2ab30",
+   "title": "DAAD In-Region Scholarship 2027 | Fully Funded",
+   "url": "https://www.scholarshipsads.com/daad-in-region-scholarship-fully-funded",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "There is no single application deadline.",
+   "type": "Scholarship",
+   "degrees": [
+    "masters",
+    "phd"
+   ],
+   "fields": [
+    "computing",
+    "health",
+    "engineering",
+    "science",
+    "biomed"
+   ],
+   "funding": "fully_funded",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "developing countries",
+   "deadline": "2026-12-21",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": null,
+   "prestige": true,
+   "score": 88,
+   "tier": "top",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     39,
+     [
+      "computing",
+      "health",
+      "engineering"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "DAAD"
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ]
+   ],
+   "_key": "daad region scholarship",
+   "also_on": [
+    {
+     "source": "opportunitiesforyouth",
+     "url": "https://opportunitiesforyouth.org/2026/12/07/daad-in-country-in-region-scholarships-2027-for-sub-saharan-africa-masters-and-phd-funding-monthly-stipends-and-study-opportunities/"
+    },
+    {
+     "source": "opportunityportal",
+     "url": "https://opportunityportal.info/daad-in-country-in-region-scholarship/"
+    }
+   ],
+   "last_seen": "2027-01-01T06:53:59+00:00",
+   "first_seen": "2026-12-28T22:27:53+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-21",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "36033136a157",
+   "title": "Gates Cambridge Scholarship 2027 in UK | Fully Funded",
+   "url": "https://www.scholarshipsads.com/gates-cambridge-scholarship-uk",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "Different for each course.",
+   "type": "Scholarship",
+   "degrees": [
+    "masters",
+    "phd"
+   ],
+   "fields": [
+    "ai_ml",
+    "data_science",
+    "computing",
+    "biomed",
+    "health",
+    "engineering",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International Students",
+   "deadline": "2026-12-08",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": "high",
+   "gpa_note": "academic excellence",
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": null,
+   "prestige": true,
+   "score": 88,
+   "tier": "top",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     39,
+     [
+      "ai_ml",
+      "data_science",
+      "computing"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "Gates Cambridge"
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ]
+   ],
+   "_key": "gates cambridge scholarship uk",
+   "also_on": [
+    {
+     "source": "opportunityportal",
+     "url": "https://opportunityportal.info/cambridge-university-gate-scholarship/"
+    }
+   ],
+   "last_seen": "2027-01-01T06:53:59+00:00",
+   "first_seen": "2026-12-31T17:12:23+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-08",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "abfaf9ceec3c",
+   "title": "Yokohama National University MEXT Scholarship 2027 in Japan | Fully Funded",
+   "url": "https://www.scholarshipsads.com/yokohama-national-university-mext-scholarship",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "There is no single deadline.",
+   "type": "Scholarship",
+   "degrees": [
+    "bachelor",
+    "masters",
+    "phd"
+   ],
+   "fields": [
+    "computing",
+    "engineering",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "Japan",
+   "countries": [
+    "Japan"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International Students",
+   "deadline": "2026-12-10",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": null,
+   "prestige": true,
+   "score": 65,
+   "tier": "high",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     16,
+     [
+      "computing",
+      "engineering",
+      "science"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "MEXT"
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ]
+   ],
+   "_key": "yokohama national university mext scholarship japan",
+   "also_on": [
+    {
+     "source": "opportunityportal",
+     "url": "https://opportunityportal.info/yokohama-national-university-scholarships/"
+    }
+   ],
+   "last_seen": "2027-01-01T06:53:59+00:00",
+   "first_seen": "2026-12-31T17:12:23+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-10",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "a9dd0e5c20a3",
+   "title": "UNESCO Chair on Health, Race and Human Rights Student Fellowship 2027: International Research Fellowship for Undergraduate, Graduate and Professional Students",
+   "url": "https://opportunitiesforyouth.org/2026/12/22/unesco-chair-on-health-race-and-human-rights-student-fellowship-2027-international-research-fellowship-for-undergraduate-graduate-and-professional-students/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The UNESCO Chair on Health, Race and Human Rights Student Fellowship Program 2027 is inviting applications from undergraduate, graduate, and professional students interested in contributing to research, policy, and advocacy at the intersection of health…",
+   "type": "Research",
+   "degrees": [
+    "bachelor"
+   ],
+   "fields": [
+    "ai_ml",
+    "health",
+    "science"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-22",
+   "prestige": false,
+   "score": 64,
+   "tier": "high",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     28,
+     [
+      "ai_ml",
+      "health",
+      "science"
+     ]
+    ],
+    [
+     "type",
+     14,
+     "Research"
+    ],
+    [
+     "current_undergrad",
+     8,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "unesco chair on health race human rights student fellowship international research fellowship undergraduate graduate professional students",
+   "also_on": [],
+   "last_seen": "2027-01-01T06:53:59+00:00",
+   "first_seen": "2026-12-25T18:43:08+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "de80558416e2",
+   "title": "Nanyang President’s Graduate Scholarship 2027 (Fully Funded)",
+   "url": "https://opportunityportal.info/nanyang-presidents-graduate-scholarship/",
+   "source": "opportunityportal",
+   "org": null,
+   "summary": "Applications are now open to apply for the Nanyang University Singapore Scholarship 2027 for international students. This is a fully funded scholarship program offering opportunities to pursue Bachelor’s, Master’s, and Doctoral degrees at one of Asia’s…",
+   "type": "Scholarship",
+   "degrees": [
+    "masters"
+   ],
+   "fields": [
+    "health",
+    "engineering",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "Singapore",
+   "countries": [
+    "Singapore"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "international students",
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": "required",
+   "english_min": null,
+   "gpa_level": "high",
+   "gpa_note": "outstanding academic performance",
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-10-26",
+   "prestige": true,
+   "score": 62,
+   "tier": "high",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     13,
+     [
+      "health",
+      "engineering",
+      "science"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "Nanyang"
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ]
+   ],
+   "_key": "nanyang president s graduate scholarship",
+   "also_on": [],
+   "last_seen": "2027-01-01T06:53:59+00:00",
+   "first_seen": "2026-11-17T15:59:43+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "839499ac3434",
+   "title": "Anthropic Hiring 2026: Policy Development, Competition Expert Job in the USA – Earn Up to $295,000 Annually",
+   "url": "https://opportunitiesforyouth.org/2026/12/16/anthropic-hiring-2026-policy-development-competition-expert-job-in-the-usa-earn-up-to-295000-annually/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Anthropic, one of the leading artificial intelligence companies focused on developing safe, reliable, and beneficial AI systems, is inviting experienced professionals to apply for its Policy Development, Competition position in the United States. This…",
+   "type": "Competition",
+   "degrees": [],
+   "fields": [
+    "ai_ml"
+   ],
+   "funding": "paid",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "international candidates",
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": true,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-16",
+   "prestige": false,
+   "score": 61,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     36,
+     [
+      "ai_ml"
+     ]
+    ],
+    [
+     "paid",
+     11,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "anthropic hiring policy development competition expert job usa earn up to 295 000 annually",
+   "also_on": [],
+   "last_seen": "2027-01-01T06:53:59+00:00",
+   "first_seen": "2026-12-17T00:04:53+00:00",
+   "archive_reason": "past_intake",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": null,
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "81e90aa88e05",
+   "title": "WTO Ethics, Risk and Compliance Internship 2027 in Switzerland – Apply for a 6-Month International Internship in Geneva",
+   "url": "https://opportunitiesforyouth.org/2026/12/22/wto-ethics-risk-and-compliance-internship-2027-in-switzerland-apply-for-a-6-month-international-internship-in-geneva/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The World Trade Organization (WTO) is inviting applications for an exciting six-month internship opportunity in its Ethics, Risk and Compliance Office in Geneva, Switzerland. This opportunity is designed for qualified postgraduate students and recent…",
+   "type": "Internship",
+   "degrees": [
+    "masters"
+   ],
+   "fields": [
+    "ai_ml",
+    "computing"
+   ],
+   "funding": "paid",
+   "country": "Switzerland",
+   "countries": [
+    "Switzerland"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-22",
+   "prestige": false,
+   "score": 58,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     22,
+     [
+      "ai_ml",
+      "computing"
+     ]
+    ],
+    [
+     "paid",
+     11,
+     null
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "wto ethics risk compliance internship switzerland apply a 6 month international internship geneva",
+   "also_on": [],
+   "last_seen": "2027-01-01T06:53:59+00:00",
+   "first_seen": "2026-12-23T09:58:57+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "b487223b3109",
+   "title": "Zhejiang University CSC Scholarship 2027 (Fully Funded)",
+   "url": "https://opportunityportal.info/zhejiang-university-csc-scholarship-2027/",
+   "source": "opportunityportal",
+   "org": null,
+   "summary": "Applications are now open for the Zhejiang University Scholarship 2027 in China, one of the most prestigious and fully funded scholarships in China for international students. Funded by the Chinese Government Scholarship (CSC) 2027, this opportunity allows…",
+   "type": "Scholarship",
+   "degrees": [
+    "bachelor",
+    "masters",
+    "phd"
+   ],
+   "fields": [
+    "health",
+    "engineering",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "China",
+   "countries": [
+    "China"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "international students",
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": "not_required",
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-12",
+   "prestige": false,
+   "score": 56,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     13,
+     [
+      "health",
+      "engineering",
+      "science"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ],
+    [
+     "no_english_test",
+     4,
+     null
+    ]
+   ],
+   "_key": "zhejiang university csc scholarship",
+   "also_on": [],
+   "last_seen": "2027-01-01T06:53:59+00:00",
+   "first_seen": "2026-11-12T11:09:19+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "6c5b46371330",
+   "title": "Saudi Government Scholarships for International Students 2026",
+   "url": "https://www.scholarshipsads.com/saudi-government-scholarships-for-international-students-march232026",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "Saudi Government Scholarships for International Students 2026 Fully Funded Saudi Arabia Universities Masters, PhD, Bachelor All Subjects International Students Saudi Arabia Fully Funded Saudi Arabia Universities Masters, PhD, Bachelor All Subjects…",
+   "type": "Scholarship",
+   "degrees": [
+    "bachelor",
+    "masters",
+    "phd"
+   ],
+   "fields": [
+    "health"
+   ],
+   "funding": "fully_funded",
+   "country": "Saudi Arabia",
+   "countries": [
+    "Saudi Arabia"
+   ],
+   "regions": [
+    "Middle East & North Africa"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International Students",
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": true,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": true,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": null,
+   "prestige": false,
+   "score": 53,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     9,
+     [
+      "health"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ],
+    [
+     "women",
+     5,
+     null
+    ]
+   ],
+   "_key": "saudi government scholarships",
+   "also_on": [],
+   "last_seen": "2027-01-01T06:53:59+00:00",
+   "first_seen": "2026-10-30T22:10:51+00:00",
+   "archive_reason": "past_intake",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": null,
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "f13b12723bdb",
+   "title": "Student Energy Youth Climate Corps 2026: Paid Climate and Clean Energy Job Opportunities for Young People in Canada – Up to $13,000 in Wage Support",
+   "url": "https://opportunitiesforyouth.org/2026/12/07/student-energy-youth-climate-corps-2026-paid-climate-and-clean-energy-job-opportunities-for-young-people-in-canada-up-to-13000-in-wage-support/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Are you a young professional interested in climate action, renewable energy, sustainability, and the global transition toward clean energy? The Student Energy Youth Climate Corps (YCC) is creating opportunities for young people to gain meaningful professional…",
+   "type": "Job",
+   "degrees": [],
+   "fields": [
+    "data_science",
+    "computing",
+    "engineering",
+    "science"
+   ],
+   "funding": "paid",
+   "country": "Canada",
+   "countries": [
+    "Canada"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": true,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-07",
+   "prestige": false,
+   "score": 50,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     28,
+     [
+      "data_science",
+      "computing",
+      "engineering"
+     ]
+    ],
+    [
+     "paid",
+     16,
+     null
+    ]
+   ],
+   "_key": "student energy youth climate corps climate clean energy job opportunities young people canada up to 13 000 wage support",
+   "also_on": [],
+   "last_seen": "2027-01-01T06:53:59+00:00",
+   "first_seen": "2026-12-09T05:44:57+00:00",
+   "archive_reason": "past_intake",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": null,
+   "reopens_intake": null
+  },
+  {
+   "id": "520c9817aa57",
+   "title": "2026 Health System Impact Fellowship: Apply for a Fully Funded Research Opportunity to Build Leadership Skills and Transform Healthcare Systems",
+   "url": "https://opportunitiesforyouth.org/2026/12/07/2026-health-system-impact-fellowship-apply-for-a-fully-funded-research-opportunity-to-build-leadership-skills-and-transform-healthcare-systems/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The 2026 Health System Impact Fellowship is now open for applications, offering an exciting opportunity for PhD trainees and postdoctoral researchers interested in advancing healthcare research, strengthening health systems, and developing their leadership…",
+   "type": "Research",
+   "degrees": [
+    "phd",
+    "postdoc"
+   ],
+   "fields": [
+    "health"
+   ],
+   "funding": "fully_funded",
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": true,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": true,
+   "rolling": false,
+   "published": "2026-12-07",
+   "prestige": false,
+   "score": 49,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     18,
+     [
+      "health"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "type",
+     14,
+     "Research"
+    ],
+    [
+     "phd_only",
+     -22,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "health system impact fellowship apply a research opportunity to build leadership skills transform healthcare systems",
+   "also_on": [],
+   "last_seen": "2027-01-01T06:53:59+00:00",
+   "first_seen": "2026-12-08T04:24:05+00:00",
+   "archive_reason": "past_intake",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": null,
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "85a1e62350ac",
+   "title": "Erasmus Mundus EMLE Scholarship 2027–2028 | Fully Funded",
+   "url": "https://scholarshipscorner.website/erasmus-mundus-emle-scholarship/",
+   "source": "scholarshipscorner",
+   "org": null,
+   "summary": "Applications are open for the Erasmus Mundus EMLE Scholarship 2027–2028. The Erasmus scholarship gives students from around the world a chance to study at international universities. Selected students can receive up to €1,400 per month to help cover their…",
+   "type": "Scholarship",
+   "degrees": [
+    "masters"
+   ],
+   "fields": [],
+   "funding": "fully_funded",
+   "country": null,
+   "countries": [],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International Students",
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-ay"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-17",
+   "prestige": true,
+   "score": 49,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "Erasmus Mundus"
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ]
+   ],
+   "_key": "erasmus mundus emle scholarship",
+   "also_on": [],
+   "last_seen": "2027-01-01T06:53:59+00:00",
+   "first_seen": "2026-11-17T15:59:43+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2027-ay"
+  },
+  {
+   "id": "9e63efea5a30",
+   "title": "Women’s Entrepreneurship EXPO 2026: Open Call for Volunteer Mentors – Support Women Entrepreneurs and Share Your Professional Expertise",
+   "url": "https://opportunitiesforyouth.org/2026/12/16/womens-entrepreneurship-expo-2026-open-call-for-volunteer-mentors-support-women-entrepreneurs-and-share-your-professional-expertise/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Women’s Entrepreneurship EXPO 2026 has announced an open call for experienced professionals, business leaders, technology specialists, investment experts, and other qualified individuals to join its volunteer mentorship program. This initiative seeks…",
+   "type": "Volunteering",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "health"
+   ],
+   "funding": "paid",
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": true,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-16",
+   "prestige": false,
+   "score": 46,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     21,
+     [
+      "ai_ml",
+      "health"
+     ]
+    ],
+    [
+     "paid",
+     11,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "women s entrepreneurship expo volunteer mentors support women entrepreneurs share your professional expertise",
+   "also_on": [],
+   "last_seen": "2027-01-01T06:53:59+00:00",
+   "first_seen": "2026-12-17T00:04:53+00:00",
+   "archive_reason": "past_intake",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": null,
+   "reopens_intake": null
+  },
+  {
+   "id": "a15835c482f8",
+   "title": "Copper Rose Zambia Youth Leadership Program 2027: Applications Open for Young Graduates | Fully Funded Training, Digital Skills and Six-Month Community Placement",
+   "url": "https://opportunitiesforyouth.org/2026/12/14/copper-rose-zambia-youth-leadership-program-2027-applications-open-for-young-graduates-fully-funded-training-digital-skills-and-six-month-community-placement/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Young graduates in Zambia have an opportunity to develop their leadership, digital, entrepreneurship, and community development skills through the Copper Rose Zambia Youth Leadership Program 2027. The initiative, implemented by Copper Rose Zambia in…",
+   "type": "Course",
+   "degrees": [],
+   "fields": [],
+   "funding": "fully_funded",
+   "country": null,
+   "countries": [],
+   "regions": [
+    "Sub-Saharan Africa"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-14",
+   "prestige": true,
+   "score": 41,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "Mastercard Foundation"
+    ]
+   ],
+   "_key": "copper rose zambia youth leadership young graduates",
+   "also_on": [],
+   "last_seen": "2027-01-01T06:53:59+00:00",
+   "first_seen": "2026-12-15T12:00:26+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "c8e348b888a2",
+   "title": "NPU President Scholarship 2027 in China | Fully Funded Scholarships",
+   "url": "https://scholarshipscorner.website/npu-president-scholarship-china/",
+   "source": "scholarshipscorner",
+   "org": null,
+   "summary": "Studying in China with a scholarship can help students reduce the cost of higher education. The NPU President Scholarship 2027 offers fully funded scholarships for international students. Students can apply for Bachelor’s, Master’s, and PhD degree programs at…",
+   "type": "Scholarship",
+   "degrees": [
+    "masters",
+    "phd"
+   ],
+   "fields": [],
+   "funding": "fully_funded",
+   "country": "China",
+   "countries": [
+    "China"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "international students",
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": "moderate",
+   "gpa_note": "at least 75%",
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-23",
+   "prestige": false,
+   "score": 39,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ]
+   ],
+   "_key": "npu president scholarship china",
+   "also_on": [],
+   "last_seen": "2027-01-01T06:53:59+00:00",
+   "first_seen": "2026-11-24T02:12:34+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "6c92ede7ed4b",
+   "title": "J-PAL Global Policy Manager Job 2026: Join MIT to Advance Evidence-Based Humanitarian Policy and International Development",
+   "url": "https://opportunitiesforyouth.org/2026/12/15/j-pal-global-policy-manager-job-2026-join-mit-to-advance-evidence-based-humanitarian-policy-and-international-development/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Applications are open for the Policy Manager – New Humanitarian Workstream position at the Abdul Latif Jameel Poverty Action Lab (J-PAL) Global, based at the Massachusetts Institute of Technology (MIT) in Cambridge, Massachusetts, United States. This is a…",
+   "type": "Job",
+   "degrees": [
+    "bachelor"
+   ],
+   "fields": [
+    "computing",
+    "health"
+   ],
+   "funding": null,
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": true,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-15",
+   "prestige": true,
+   "score": 37,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     15,
+     [
+      "computing",
+      "health"
+     ]
+    ],
+    [
+     "prestige",
+     10,
+     "MIT"
+    ],
+    [
+     "final_year",
+     6,
+     null
+    ]
+   ],
+   "_key": "j pal global policy manager job join mit to advance evidence based humanitarian policy international development",
+   "also_on": [],
+   "last_seen": "2027-01-01T06:53:59+00:00",
+   "first_seen": "2026-12-17T00:04:53+00:00",
+   "archive_reason": "past_intake",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": null,
+   "reopens_intake": null
+  },
+  {
+   "id": "5a40cf3fbbb5",
+   "title": "Free IOM Online Courses with Certificates 2026: Explore Migration, Human Rights, Climate Change, Public Health and Global Development Training",
+   "url": "https://opportunitiesforyouth.org/2026/12/08/free-iom-online-courses-with-certificates-2026-explore-migration-human-rights-climate-change-public-health-and-global-development-training/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Are you looking for free online courses with certificates that can strengthen your professional knowledge, improve your career prospects and expand your understanding of global development issues? The International Organization for Migration (IOM) offers an…",
+   "type": "Course",
+   "degrees": [],
+   "fields": [
+    "health"
+   ],
+   "funding": null,
+   "country": "Online",
+   "countries": [
+    "Online"
+   ],
+   "regions": [
+    "Online"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": null,
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": true,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-08",
+   "prestige": false,
+   "score": 32,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     18,
+     [
+      "health"
+     ]
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "iom online courses with certificates explore migration human rights climate change public health global development training",
+   "also_on": [],
+   "last_seen": "2027-01-01T06:53:59+00:00",
+   "first_seen": "2026-12-11T05:52:30+00:00",
+   "archive_reason": "past_intake",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": null,
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "94faba858e6e",
+   "title": "IOM CAPACITY Research and Innovation Partner 2027–2028: Request for Proposals to Develop Innovative Approaches to Migration Governance",
+   "url": "https://opportunitiesforyouth.org/2026/12/21/iom-capacity-research-and-innovation-partner-2027-2028-request-for-proposals-to-develop-innovative-approaches-to-migration-governance/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The International Organization for Migration (IOM) has announced a Request for Proposal (RFP) under its CAPACITY Programme, seeking a qualified Research and Innovation Partner to undertake the CAPACITY Strategic Opportunity and Research Initiative…",
+   "type": "Job",
+   "degrees": [],
+   "fields": [
+    "computing"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-ay"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-21",
+   "prestige": false,
+   "score": 26,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     12,
+     [
+      "computing"
+     ]
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "iom capacity research innovation partner request proposals to develop innovative approaches to migration governance",
+   "also_on": [],
+   "last_seen": "2027-01-01T06:53:59+00:00",
+   "first_seen": "2026-12-22T19:19:43+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": null,
+   "reopens_intake": null
+  },
+  {
+   "id": "78bdd61b2b98",
+   "title": "Harvard Growth Lab Policy Research Fellowship 2027: Paid One-Year Research Opportunity in Economic Development and Public Policy at Harvard University, USA",
+   "url": "https://opportunitiesforyouth.org/2026/12/02/harvard-growth-lab-policy-research-fellowship-2027-paid-one-year-research-opportunity-in-economic-development-and-public-policy-at-harvard-university-usa/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Harvard Growth Lab Policy Research Fellowship is an opportunity for qualified economists, policy researchers, development specialists, and data analysts to contribute to applied economic research at Harvard University in Cambridge, Massachusetts, USA…",
+   "type": "Research",
+   "degrees": [
+    "bachelor",
+    "masters"
+   ],
+   "fields": [
+    "data_science",
+    "computing",
+    "science"
+   ],
+   "funding": "paid",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "developing countries",
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-02",
+   "prestige": true,
+   "score": 95,
+   "tier": "top",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     25,
+     [
+      "data_science",
+      "computing",
+      "science"
+     ]
+    ],
+    [
+     "paid",
+     16,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "Harvard"
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ],
+    [
+     "type",
+     14,
+     "Research"
+    ],
+    [
+     "current_undergrad",
+     8,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "harvard growth lab policy research fellowship one year research opportunity economic development public policy harvard university usa",
+   "also_on": [],
+   "last_seen": "2026-12-17T19:44:58+00:00",
+   "first_seen": "2026-12-05T11:57:10+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "f647bcef95ab",
+   "title": "UNDP Seoul Policy Centre Internships 2027: Six Full-Time Opportunities with Stipend in Administration, Communications, Digital Innovation, Governance, Green Transition and Private Sector Partnerships",
+   "url": "https://opportunitiesforyouth.org/2026/12/01/undp-seoul-policy-centre-internships-2027-six-full-time-opportunities-in-administration-communications-digital-innovation-governance-green-transition-and-private-sector-partnerships/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Overview of the UNDP Seoul Policy Centre Internship Programme The United Nations Development Programme (UNDP) Seoul Policy Centre (USPC) is recruiting interns for six internship opportunities in Seoul, Republic of Korea, for the 2027 placement period. The…",
+   "type": "Internship",
+   "degrees": [
+    "masters"
+   ],
+   "fields": [
+    "ai_ml",
+    "data_science",
+    "computing",
+    "science"
+   ],
+   "funding": "paid",
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-01",
+   "prestige": true,
+   "score": 87,
+   "tier": "top",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     30,
+     [
+      "ai_ml",
+      "data_science",
+      "computing"
+     ]
+    ],
+    [
+     "paid",
+     16,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "UNDP"
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ],
+    [
+     "type",
+     3,
+     "Internship"
+    ],
+    [
+     "final_year",
+     6,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "undp seoul policy centre internships six full time opportunities with stipend administration communications digital innovation governance green transition private sector partnerships",
+   "also_on": [],
+   "last_seen": "2026-12-17T19:44:58+00:00",
+   "first_seen": "2026-12-04T09:40:42+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "94f5e07cdb73",
+   "title": "FFVT Fellowship Programme 2027 in Germany: Fully Funded Research Fellowship for PhD Candidates, Postdoctoral Researchers and Senior Scholars",
+   "url": "https://opportunitiesforyouth.org/2026/11/11/ffvt-fellowship-programme-2027-in-germany-fully-funded-research-fellowship-for-phd-candidates-postdoctoral-researchers-and-senior-scholars/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Forced Migration and Refugee Studies: Networking and Knowledge Transfer (FFVT) Fellowship Programme 2027 is inviting applications from qualified researchers, PhD candidates, postdoctoral researchers, and established academics interested in advancing…",
+   "type": "Research",
+   "degrees": [
+    "bachelor",
+    "phd",
+    "postdoc"
+   ],
+   "fields": [
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-11",
+   "prestige": false,
+   "score": 81,
+   "tier": "top",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     12,
+     [
+      "science"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "level",
+     2,
+     "phd"
+    ],
+    [
+     "type",
+     14,
+     "Research"
+    ],
+    [
+     "current_undergrad",
+     8,
+     null
+    ],
+    [
+     "final_year",
+     6,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "ffvt fellowship germany research fellowship phd candidates postdoctoral researchers senior scholars",
+   "also_on": [],
+   "last_seen": "2026-11-28T07:48:01+00:00",
+   "first_seen": "2026-11-11T17:08:07+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "745f8df3b9f4",
+   "title": "WAHO 36 Fully Funded Master’s and PhD Scholarships in Public Health 2026-2027 | Study in West Africa",
+   "url": "https://opportunitiesforyouth.org/2026/12/09/waho-36-fully-funded-masters-and-phd-scholarships-in-public-health-2026-2027-study-in-west-africa/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The West African Health Organisation (WAHO), in collaboration with the Association Galien Africa (AGA), is inviting applications for its 2026–2027 Public Health Scholarship Programme. This initiative offers 36 fully funded scholarships to eligible young…",
+   "type": "Scholarship",
+   "degrees": [
+    "masters",
+    "phd"
+   ],
+   "fields": [
+    "medical_ai",
+    "ai_ml",
+    "health",
+    "data_science"
+   ],
+   "funding": "fully_funded",
+   "country": null,
+   "countries": [],
+   "regions": [
+    "Sub-Saharan Africa"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026-ay"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-09",
+   "prestige": false,
+   "score": 80,
+   "tier": "top",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     41,
+     [
+      "medical_ai",
+      "ai_ml",
+      "health"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ]
+   ],
+   "_key": "waho 36 master s phd scholarships public health",
+   "also_on": [],
+   "last_seen": "2026-12-15T12:00:26+00:00",
+   "first_seen": "2026-12-11T05:52:30+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2027-ay"
+  },
+  {
+   "id": "ffe113e0da33",
+   "title": "IMF Research Analyst Program (RAP) 2027: International Monetary Fund Jobs in Washington, D.C. for Recent Graduates",
+   "url": "https://opportunitiesforyouth.org/2026/11/04/imf-research-analyst-program-rap-2027-international-monetary-fund-jobs-in-washington-d-c-for-recent-graduates/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Are you a recent graduate with a strong academic background in economics, statistics, mathematics, finance, computer science, data science, or another quantitative discipline? The International Monetary Fund (IMF) Research Analyst Program (RAP) offers an…",
+   "type": "Job",
+   "degrees": [
+    "bachelor"
+   ],
+   "fields": [
+    "data_science",
+    "computing",
+    "science"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": "high",
+   "gpa_note": "GPA of at least 3.5",
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-04",
+   "prestige": false,
+   "score": 67,
+   "tier": "high",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     47,
+     [
+      "data_science",
+      "computing",
+      "science"
+     ]
+    ],
+    [
+     "final_year",
+     6,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "imf research analyst international monetary fund jobs washington d c recent graduates",
+   "also_on": [],
+   "last_seen": "2026-11-16T06:29:34+00:00",
+   "first_seen": "2026-11-04T19:45:13+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": null,
+   "reopens_intake": null
+  },
+  {
+   "id": "eca2377265d6",
+   "title": "a16z FDE Fellowship 2027: Apply for an Eight-Week Fellowship for Forward Deployed Engineers and Applied AI Leaders",
+   "url": "https://opportunitiesforyouth.org/2026/11/24/a16z-fde-fellowship-2027-apply-for-an-eight-week-fellowship-for-forward-deployed-engineers-and-applied-ai-leaders/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The a16z FDE Fellowship 2027 is an opportunity for experienced Forward Deployed Engineers (FDEs), Applied AI professionals, and leaders of AI deployment teams to connect with some of the most influential people working in artificial intelligence. Organized by…",
+   "type": "Fellowship",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "computing",
+    "engineering"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-24",
+   "prestige": false,
+   "score": 64,
+   "tier": "high",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     42,
+     [
+      "ai_ml",
+      "computing",
+      "engineering"
+     ]
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "a16z fde fellowship apply an eight week fellowship forward deployed engineers applied ai leaders",
+   "also_on": [],
+   "last_seen": "2026-12-17T05:51:55+00:00",
+   "first_seen": "2026-11-26T03:34:31+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "0b453a693870",
+   "title": "Google Gemini Student Plan 2026 | Google AI Plus Free for 1 Year",
+   "url": "https://scholarshipscorner.website/google-gemini-student-plan/",
+   "source": "scholarshipscorner",
+   "org": null,
+   "summary": "Google is offering the Google Gemini Student Plan 2026 for eligible university students. Students can get Google AI Plus free for 12 months. It is open to students worldwide. The plan offers powerful AI tools for study, research, writing, and exam…",
+   "type": "Course",
+   "degrees": [],
+   "fields": [
+    "ai_ml"
+   ],
+   "funding": "paid",
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": "open",
+   "eligibility_note": "students worldwide",
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-08-22",
+   "prestige": true,
+   "score": 63,
+   "tier": "high",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     36,
+     [
+      "ai_ml"
+     ]
+    ],
+    [
+     "paid",
+     11,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "Google"
+    ]
+   ],
+   "_key": "google gemini student plan",
+   "also_on": [],
+   "last_seen": "2026-12-02T15:08:01+00:00",
+   "first_seen": "2026-10-30T22:10:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "c160c562a9c7",
+   "title": "The Pivot Academic Paid Research & Writing Opportunity 2026: Earn $300–$500 Per Research Report Through a Fully Remote Freelance Opportunity",
+   "url": "https://opportunitiesforyouth.org/2026/12/11/the-pivot-academic-paid-research-writing-opportunity-2026-earn-300-500-per-research-report-through-a-fully-remote-freelance-opportunity/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Are you a graduate student, early-career researcher, independent scholar, or aspiring academic writer looking for a paid international research opportunity that allows you to work remotely? Do you have an interest in international relations, public policy…",
+   "type": "Job",
+   "degrees": [
+    "masters"
+   ],
+   "fields": [
+    "ai_ml"
+   ],
+   "funding": "paid",
+   "country": "Online",
+   "countries": [
+    "Online"
+   ],
+   "regions": [
+    "Online"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "worldwide",
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-11",
+   "prestige": false,
+   "score": 56,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     18,
+     [
+      "ai_ml"
+     ]
+    ],
+    [
+     "paid",
+     16,
+     null
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "pivot academic research writing opportunity earn 300 500 per research report through a fully remote freelance opportunity",
+   "also_on": [],
+   "last_seen": "2026-12-17T05:51:55+00:00",
+   "first_seen": "2026-12-13T05:57:44+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": null,
+   "reopens_intake": null
+  },
+  {
+   "id": "1b0f6965ab99",
+   "title": "University of Pretoria Postdoctoral Research Fellowship 2027",
+   "url": "https://www.scholarshipsads.com/university-of-pretoria-postdoctoral-research-fellowship",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "University of Pretoria Postdoctoral Research Fellowship 2027 Fully Funded University of Pretoria Fellowship, Post Doctorate Natural Resource Governance, constitutional law, Human Rights Law, Comparative Constitutional Law, Public Law, Democratic Governance +8…",
+   "type": "Research",
+   "degrees": [
+    "phd",
+    "postdoc"
+   ],
+   "fields": [
+    "ai_ml",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "South Africa",
+   "countries": [
+    "South Africa"
+   ],
+   "regions": [
+    "Sub-Saharan Africa"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International Students",
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": true,
+   "rolling": false,
+   "published": null,
+   "prestige": false,
+   "score": 55,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     40,
+     [
+      "ai_ml",
+      "science"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "type",
+     14,
+     "Research"
+    ],
+    [
+     "phd_only",
+     -22,
+     null
+    ],
+    [
+     "phd_cap",
+     -8,
+     null
+    ]
+   ],
+   "_key": "university pretoria postdoctoral research fellowship",
+   "also_on": [],
+   "last_seen": "2026-12-12T14:47:57+00:00",
+   "first_seen": "2026-12-11T05:52:30+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "757760056ed9",
+   "title": "Camp Rising Sun 2027: Fully Funded International Leadership Summer Program in New York",
+   "url": "https://opportunitiesforyouth.org/2026/11/19/camp-rising-sun-by-the-louis-august-jonas-foundation-fully-funded-summer-leadership-program-in-new-york/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "About Camp Rising Sun 2027 Camp Rising Sun (CRS) 2027, organized by the Louis August Jonas Foundation (LAJF), is an international summer leadership program designed to develop ethical, compassionate, thoughtful and engaged young leaders. The program brings…",
+   "type": "Summer school",
+   "degrees": [],
+   "fields": [
+    "health"
+   ],
+   "funding": "fully_funded",
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-19",
+   "prestige": false,
+   "score": 52,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     9,
+     [
+      "health"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "type",
+     4,
+     "Summer school"
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "camp rising sun international leadership summer new york",
+   "also_on": [],
+   "last_seen": "2026-12-25T10:31:30+00:00",
+   "first_seen": "2026-11-19T20:37:48+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "b8fc022b9710",
+   "title": "UNDP and Tencent Youth AI4SDGs Impact Challenge 2027: Grants of $5,000–$10,000 for Youth-Led AI Solutions",
+   "url": "https://opportunitiesforyouth.org/2026/10/28/undp-and-tencent-youth-ai4sdgs-impact-challenge-2027-grants-of-5000-10000-for-youth-led-ai-solutions/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The UNDP and Tencent Youth AI4SDGs Impact Challenge 2027 is an opportunity for young innovators, entrepreneurs, and youth-led organizations across Asia and the Pacific to develop and scale artificial intelligence (AI) solutions that address real-world…",
+   "type": "Competition",
+   "degrees": [],
+   "fields": [
+    "ai_ml"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [
+    "Asia"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-10-28",
+   "prestige": true,
+   "score": 52,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     36,
+     [
+      "ai_ml"
+     ]
+    ],
+    [
+     "prestige",
+     10,
+     "UNDP"
+    ]
+   ],
+   "_key": "undp tencent youth ai4sdgs impact challenge grants 5 000 10 000 youth led ai solutions",
+   "also_on": [],
+   "last_seen": "2026-11-09T11:31:34+00:00",
+   "first_seen": "2026-10-30T22:10:51+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "63ec03dd3039",
+   "title": "UNICEF Is Recruiting Global Child Protection Consultants for 2027–2030: Three Remote Consultancy Rosters Now Open Worldwide",
+   "url": "https://opportunitiesforyouth.org/2026/12/09/unicef-is-recruiting-global-child-protection-consultants-for-2027-2030-three-remote-consultancy-rosters-now-open-worldwide/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "UNICEF is inviting qualified and experienced professionals from around the world to apply for three Global Consultant Rosters under its Child Protection and Migration Practice, within the Global Programme Division (GPD). These international consultancy…",
+   "type": "Job",
+   "degrees": [
+    "masters"
+   ],
+   "fields": [
+    "ai_ml",
+    "computing",
+    "health",
+    "science"
+   ],
+   "funding": null,
+   "country": "Online",
+   "countries": [
+    "Online"
+   ],
+   "regions": [
+    "Online"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "Worldwide",
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-09",
+   "prestige": true,
+   "score": 51,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     27,
+     [
+      "ai_ml",
+      "computing",
+      "health"
+     ]
+    ],
+    [
+     "prestige",
+     10,
+     "UNICEF"
+    ],
+    [
+     "level",
+     8,
+     "masters"
+    ]
+   ],
+   "_key": "unicef is recruiting global child protection consultants three remote consultancy rosters worldwide",
+   "also_on": [],
+   "last_seen": "2026-12-20T04:59:35+00:00",
+   "first_seen": "2026-12-11T05:52:30+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": null,
+   "reopens_intake": null
+  },
+  {
+   "id": "7fc1a68e35c2",
+   "title": "Gil Herrera Fellowship in Quantum Information Science 2027",
+   "url": "https://www.scholarshipsads.com/gil-herrera-fellowship-quantum-information-science",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "Gil Herrera Fellowship in Quantum Information Science 2027 Fully Funded USA Universities Fellowship, Post Doctorate Chemistry, Mathematics, Computer Science, Physics, Engineering, Quantum Information Science International Students USA Deadline: 31 Dec 2026",
+   "type": "Fellowship",
+   "degrees": [
+    "phd",
+    "postdoc"
+   ],
+   "fields": [
+    "computing",
+    "engineering",
+    "science"
+   ],
+   "funding": "fully_funded",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International Students",
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": true,
+   "rolling": false,
+   "published": null,
+   "prestige": false,
+   "score": 49,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     32,
+     [
+      "computing",
+      "engineering",
+      "science"
+     ]
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "phd_only",
+     -22,
+     null
+    ]
+   ],
+   "_key": "gil herrera fellowship quantum information science",
+   "also_on": [],
+   "last_seen": "2026-12-19T12:06:25+00:00",
+   "first_seen": "2026-12-17T19:44:58+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "0668e8473284",
+   "title": "Morris B. Abram Fellowship 2027–2028 at UN Watch – One-Year Paid Fellowship in Geneva, Switzerland or Jerusalem, Israel",
+   "url": "https://opportunitiesforyouth.org/2026/11/16/morris-b-abram-fellowship-2027-2028-at-un-watch-one-year-paid-fellowship-in-geneva-switzerland-or-jerusalem-israel/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Morris B. Abram Fellowship 2027–2028 at UN Watch is now accepting applications from qualified recent university graduates interested in international relations, human rights, diplomacy, journalism, international law, and the work of the United Nations…",
+   "type": "Fellowship",
+   "degrees": [
+    "bachelor"
+   ],
+   "fields": [],
+   "funding": "paid",
+   "country": "Switzerland",
+   "countries": [
+    "Switzerland",
+    "Israel"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East & North Africa"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027-ay"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-16",
+   "prestige": false,
+   "score": 46,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "paid",
+     16,
+     null
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "current_undergrad",
+     8,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "morris b abram fellowship un watch one year fellowship geneva switzerland or jerusalem israel",
+   "also_on": [],
+   "last_seen": "2026-12-25T10:31:30+00:00",
+   "first_seen": "2026-11-17T15:59:43+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2027-ay"
+  },
+  {
+   "id": "1c320fbba8dd",
+   "title": "L'Oréal USA Fellowship 2027 for US Undergraduates",
+   "url": "https://www.scholarshipsads.com/loreal-usa-fellowship-us-undergraduates",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "L'Oréal USA Fellowship 2027 for US Undergraduates Partial Funding USA Universities Fellowship, Undergraduate All Subjects International Students USA Deadline: 31 Dec 2026 Partial Funding USA Universities Fellowship, Undergraduate All Subjects International…",
+   "type": "Fellowship",
+   "degrees": [
+    "bachelor"
+   ],
+   "fields": [],
+   "funding": "partial",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International Students",
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": null,
+   "prestige": false,
+   "score": 46,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "open_field",
+     12,
+     null
+    ],
+    [
+     "partial",
+     6,
+     null
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "current_undergrad",
+     8,
+     null
+    ],
+    [
+     "final_year",
+     6,
+     null
+    ]
+   ],
+   "_key": "l or al usa fellowship us undergraduates",
+   "also_on": [],
+   "last_seen": "2026-12-10T09:37:23+00:00",
+   "first_seen": "2026-12-07T13:25:11+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "b00d87447076",
+   "title": "2027 Ocean Decade Conference in Rio de Janeiro, Brazil: Registration, Travel Support, Key Dates and Participation Opportunities",
+   "url": "https://opportunitiesforyouth.org/2026/12/02/2027-ocean-decade-conference-in-rio-de-janeiro-brazil-registration-travel-support-key-dates-and-participation-opportunities/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The global ocean community is invited to take part in the 2027 Ocean Decade Conference, which will be held in Rio de Janeiro, Brazil, from 7 to 9 April 2027. The Conference is a major milestone in the United Nations Decade of Ocean Science for Sustainable…",
+   "type": "Conference",
+   "degrees": [],
+   "fields": [
+    "science",
+    "health"
+   ],
+   "funding": "paid",
+   "country": "Brazil",
+   "countries": [
+    "Brazil"
+   ],
+   "regions": [
+    "Latin America"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-02",
+   "prestige": false,
+   "score": 45,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     15,
+     [
+      "science",
+      "health"
+     ]
+    ],
+    [
+     "paid",
+     16,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "ocean decade conference rio de janeiro brazil registration travel support key dates participation opportunities",
+   "also_on": [],
+   "last_seen": "2026-12-17T19:44:58+00:00",
+   "first_seen": "2026-12-04T09:40:42+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "025cfdfe2098",
+   "title": "L’Oréal Paris Women for Worth Award 2027: Win an AU$32,000 Grant, 12-Month Mentorship and Global Recognition for Advancing Women’s Empowerment",
+   "url": "https://opportunitiesforyouth.org/2026/12/11/loreal-paris-women-for-worth-award-2027-win-an-au32000-grant-12-month-mentorship-and-global-recognition-for-advancing-womens-empowermen/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "L’Oréal Paris has launched the Women for Worth Award 2027, an initiative designed to recognise and support individuals who are making meaningful contributions to women’s empowerment, gender equality and social progress. Through this award, the global beauty…",
+   "type": "Competition",
+   "degrees": [],
+   "fields": [
+    "ai_ml",
+    "computing",
+    "science"
+   ],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-11",
+   "prestige": false,
+   "score": 30,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     24,
+     [
+      "ai_ml",
+      "computing",
+      "science"
+     ]
+    ]
+   ],
+   "_key": "l or al paris women worth award win an au 32 000 grant 12 month mentorship global recognition advancing women s empowerment",
+   "also_on": [],
+   "last_seen": "2026-12-28T11:29:19+00:00",
+   "first_seen": "2026-12-13T05:57:44+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "45661a67dda9",
+   "title": "Youth Climate Grants 2026: Get Up to $1,000 for Your Climate Action Project",
+   "url": "https://opportunitiesforyouth.org/2026/12/11/youth-climate-grants-2026-get-up-to-1000-for-your-climate-action-project/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Have a climate solution for your community? Youth climate grants of up to US$1,000 are open until December 31, 2026. The Global Youth Climate Action Fund (GYCAF) will select up to five youth-led projects in its 2026 Microgrants cycle. Here is who qualifies…",
+   "type": "Grant",
+   "degrees": [],
+   "fields": [],
+   "funding": "paid",
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": "open",
+   "eligibility_note": "worldwide",
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": "moderate",
+   "gpa_note": "At least 80%",
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-11",
+   "prestige": false,
+   "score": 30,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "paid",
+     16,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "youth climate grants get up to 1 000 your climate action project",
+   "also_on": [],
+   "last_seen": "2026-12-25T10:31:30+00:00",
+   "first_seen": "2026-12-13T05:57:44+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "728a1215151f",
+   "title": "Become a Woman in STEM Mentor in Kenya 2026: Apply to Inspire and Empower the Next Generation of Women in STEM",
+   "url": "https://opportunitiesforyouth.org/2026/12/10/become-a-woman-in-stem-mentor-in-kenya-2026-apply-to-inspire-and-empower-the-next-generation-of-women-in-stem/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "Introduction Are you a woman working in Science, Technology, Engineering and Mathematics (STEM), and would you like to use your professional experience to inspire and guide the next generation of female innovators? The Mabinti: STEM Mabinti Green Futures…",
+   "type": "Volunteering",
+   "degrees": [],
+   "fields": [
+    "engineering",
+    "science"
+   ],
+   "funding": null,
+   "country": "Kenya",
+   "countries": [
+    "Kenya"
+   ],
+   "regions": [
+    "Sub-Saharan Africa"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": true,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-10",
+   "prestige": false,
+   "score": 27,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     16,
+     [
+      "engineering",
+      "science"
+     ]
+    ],
+    [
+     "women",
+     5,
+     null
+    ]
+   ],
+   "_key": "become a woman stem mentor kenya apply to inspire empower next generation women stem",
+   "also_on": [],
+   "last_seen": "2026-12-25T10:31:30+00:00",
+   "first_seen": "2026-12-11T23:30:20+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": null,
+   "reopens_intake": null
+  },
+  {
+   "id": "f82054b4f8b4",
+   "title": "UNCCD Youth Caucus Leadership Opportunities 2026: Applications Open for Thematic, Regional, Communications and Partnerships Leaders Across Central and Eastern Europe",
+   "url": "https://opportunitiesforyouth.org/2026/12/11/unccd-youth-caucus-leadership-opportunities-2026-applications-open-for-thematic-regional-communications-and-partnerships-leaders-across-central-and-eastern-europe/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "An Exciting International Youth Leadership Opportunity in Land Restoration, Climate Action and Environmental Policy Are you a young leader passionate about environmental sustainability, climate action, land restoration and international advocacy? Are you…",
+   "type": "Fellowship",
+   "degrees": [],
+   "fields": [],
+   "funding": "paid",
+   "country": null,
+   "countries": [],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-11",
+   "prestige": false,
+   "score": 25,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "paid",
+     11,
+     null
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ]
+   ],
+   "_key": "unccd youth caucus leadership opportunities thematic regional communications partnerships leaders across central eastern europe",
+   "also_on": [],
+   "last_seen": "2026-12-28T11:29:19+00:00",
+   "first_seen": "2026-12-13T05:57:44+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "ccaa87c00f48",
+   "title": "Berlian Scholarship 2027 at Nusa Putra University, Indonesia",
+   "url": "https://www.scholarshipsads.com/berlian-scholarship-nusa-putra-university",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "Berlian Scholarship 2027 at Nusa Putra University, Indonesia Full tuition fee Nusa Putra University Bachelor, Undergraduate Civil Engineering, Electrical Engineering, Law, Accounting, Management, visual communication design +4 More , Mechanical Engineering…",
+   "type": "Scholarship",
+   "degrees": [
+    "bachelor"
+   ],
+   "fields": [
+    "computing",
+    "engineering"
+   ],
+   "funding": "partial",
+   "country": "Indonesia",
+   "countries": [
+    "Indonesia"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International Students",
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": null,
+   "prestige": false,
+   "score": 25,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     28,
+     [
+      "computing",
+      "engineering"
+     ]
+    ],
+    [
+     "partial",
+     6,
+     null
+    ],
+    [
+     "bachelor_degree",
+     -15,
+     null
+    ]
+   ],
+   "_key": "berlian scholarship nusa putra university indonesia",
+   "also_on": [],
+   "last_seen": "2026-12-19T12:06:25+00:00",
+   "first_seen": "2026-12-17T19:44:58+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "f9dcfad84796",
+   "title": "International Dialogue on Peace and Leadership 2027, Geneva",
+   "url": "https://www.scholarshipsads.com/international-dialogue-on-peace-and-leadership",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "International Dialogue on Peace and Leadership 2027, Geneva Fully Funded, Partial Funding Short Training, Non-Degree Peace Studies, International Relations and Diplomacy, Leadership International Students Switzerland Deadline: 31 Dec 2026 Fully Funded…",
+   "type": "Conference",
+   "degrees": [],
+   "fields": [],
+   "funding": "fully_funded",
+   "country": "Switzerland",
+   "countries": [
+    "Switzerland"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International Students",
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": "not_required",
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": null,
+   "prestige": false,
+   "score": 25,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "off_topic",
+     -10,
+     null
+    ],
+    [
+     "no_english_test",
+     4,
+     null
+    ]
+   ],
+   "_key": "international dialogue on peace leadership geneva",
+   "also_on": [],
+   "last_seen": "2026-12-12T14:47:57+00:00",
+   "first_seen": "2026-12-10T09:37:23+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "5059a82082b4",
+   "title": "2027 Health Justice Fellowship in California, USA: Fully Stipend-Supported Opportunity for College Students Interested in Public Health, Healthcare Policy and Community Leadership",
+   "url": "https://opportunitiesforyouth.org/2026/12/30/2027-health-justice-fellowship-in-california-usa-fully-stipend-supported-opportunity-for-college-students-interested-in-public-health-healthcare-policy-and-community-leadership/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The 2027 Health Justice Fellowship (HJF), organised by the Latino Coalition for a Healthy California (LCHC), presents an opportunity for eligible college and pre-med students to develop leadership skills, gain practical knowledge of public health and…",
+   "type": "Fellowship",
+   "degrees": [
+    "bachelor"
+   ],
+   "fields": [
+    "ai_ml",
+    "health"
+   ],
+   "funding": "paid",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": "restricted",
+   "eligibility_note": "for College Students",
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-12-30",
+   "prestige": false,
+   "score": 22,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     24,
+     [
+      "ai_ml",
+      "health"
+     ]
+    ],
+    [
+     "paid",
+     16,
+     null
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "current_undergrad",
+     8,
+     null
+    ],
+    [
+     "not_open",
+     -40,
+     "for College Students"
+    ]
+   ],
+   "_key": "health justice fellowship california usa fully stipend supported opportunity college students interested public health healthcare policy community leadership",
+   "also_on": [],
+   "last_seen": "2026-12-31T23:36:47+00:00",
+   "first_seen": "2026-12-31T06:21:00+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "3c766a70b553",
+   "title": "FAO Award for Innovation 2027: USD 10,000 Prize for Agrifood Ideas",
+   "url": "https://www.scholarshipsads.com/fao-award-for-innovation",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "FAO Award for Innovation 2027: USD 10,000 Prize for Agrifood Ideas Partial Funding Non-Degree Social Innovation, Technological innovation, Digital innovation, Biotechnological innovation, Financial innovation, Policy innovation +3 More , Institutional…",
+   "type": "Competition",
+   "degrees": [],
+   "fields": [
+    "engineering"
+   ],
+   "funding": "partial",
+   "country": "Italy",
+   "countries": [
+    "Italy"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "eligibility": "open",
+   "eligibility_note": "International Students",
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": false,
+   "rolling": false,
+   "published": null,
+   "prestige": false,
+   "score": 18,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "topic",
+     6,
+     [
+      "engineering"
+     ]
+    ],
+    [
+     "partial",
+     6,
+     null
+    ]
+   ],
+   "_key": "fao award innovation usd 10 000 prize agrifood ideas",
+   "also_on": [],
+   "last_seen": "2026-11-17T03:54:23+00:00",
+   "first_seen": "2026-11-16T19:36:54+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "9cf2a1e46eeb",
+   "title": "Visiting African Scholars Fellowship 2027 at Yale",
+   "url": "https://www.scholarshipsads.com/visiting-african-scholars-fellowship-yale",
+   "source": "scholarshipsads",
+   "org": null,
+   "summary": "Visiting African Scholars Fellowship 2027 at Yale Fully Funded Yale University Fellowship, Post Doctorate History, Literature, Economics, Geography, Political Science, Languages and linguistics +4 More , Philosophy and religious studies, Anthropology and…",
+   "type": "Fellowship",
+   "degrees": [
+    "phd",
+    "postdoc"
+   ],
+   "fields": [],
+   "funding": "fully_funded",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": false,
+   "phd_level": true,
+   "rolling": false,
+   "published": null,
+   "prestige": true,
+   "score": 17,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "fully_funded",
+     25,
+     null
+    ],
+    [
+     "prestige",
+     10,
+     "Yale"
+    ],
+    [
+     "type",
+     8,
+     "Fellowship"
+    ],
+    [
+     "off_topic",
+     -10,
+     null
+    ],
+    [
+     "phd_only",
+     -22,
+     null
+    ]
+   ],
+   "_key": "visiting african scholars fellowship yale",
+   "also_on": [],
+   "last_seen": "2026-11-26T16:54:35+00:00",
+   "first_seen": "2026-11-25T19:15:38+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
+  {
+   "id": "5e3d34b1e07f",
+   "title": "FAO Champion Award 2027: Global Nominations Open to Recognise Outstanding Contributions to Food Security, Sustainable Agriculture and Agrifood Systems – Apply by December 31, 2026",
+   "url": "https://opportunitiesforyouth.org/2026/11/09/fao-champion-award-2027-global-nominations-open-to-recognise-outstanding-contributions-to-food-security-sustainable-agriculture-and-agrifood-systems-apply-by-december-31-2026/",
+   "source": "opportunitiesforyouth",
+   "org": null,
+   "summary": "The Food and Agriculture Organization of the United Nations (FAO) has opened nominations for the 2027 FAO Champion Award, its highest corporate award recognising individuals and institutions that have made significant and outstanding contributions to…",
+   "type": "Competition",
+   "degrees": [],
+   "fields": [],
+   "funding": null,
+   "country": null,
+   "countries": [],
+   "regions": [],
+   "eligibility": null,
+   "eligibility_note": null,
+   "deadline": "2026-12-31",
+   "deadline_estimated": false,
+   "deadline_note": null,
+   "year_limit": null,
+   "intakes": [
+    "2026",
+    "2027"
+   ],
+   "intake_inferred": false,
+   "past_intake": false,
+   "diversity": false,
+   "english_test": null,
+   "english_min": null,
+   "gpa_level": null,
+   "gpa_note": null,
+   "for_women": false,
+   "targets_me": true,
+   "phd_level": false,
+   "rolling": false,
+   "published": "2026-11-09",
+   "prestige": false,
+   "score": 14,
+   "tier": "standard",
+   "why": [
+    [
+     "base",
+     6,
+     null
+    ],
+    [
+     "nationality",
+     8,
+     "Palestine"
+    ]
+   ],
+   "_key": "fao champion award global nominations to recognise outstanding contributions to food security sustainable agriculture agrifood systems apply by december 31",
+   "also_on": [],
+   "last_seen": "2026-11-19T11:40:03+00:00",
+   "first_seen": "2026-11-09T11:31:34+00:00",
+   "archive_reason": "closed",
+   "archived_at": "2027-01-01T06:53:59+00:00",
+   "reopens": "2027-12-31",
+   "reopens_intake": "2028"
+  },
   {
    "id": "3d7fc828fe24",
    "title": "UNIDIR Research Assistant Job 2027 in Geneva, Switzerland: Apply for a 12-Month Full-Time United Nations Opportunity",
@@ -77,12 +3649,12 @@
    ],
    "_key": "unidir research assistant job geneva switzerland apply a 12 month full time united nations opportunity",
    "also_on": [],
-   "last_seen": "2026-12-31T23:36:47+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-12-23T09:58:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-31T06:21:00+00:00",
    "reopens": "2027-12-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "09cf943a60fd",
@@ -231,12 +3803,12 @@
    ],
    "_key": "young economic forum dubai uae",
    "also_on": [],
-   "last_seen": "2026-12-31T23:36:47+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-12-26T09:58:20+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-31T06:21:00+00:00",
    "reopens": "2027-12-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "8122e80dff78",
@@ -388,7 +3960,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-31T06:21:00+00:00",
    "reopens": "2027-12-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "06ccd23bdddb",
@@ -467,12 +4039,12 @@
    ],
    "_key": "african migration health policy dialogue training workshop addis ababa march",
    "also_on": [],
-   "last_seen": "2026-12-28T11:29:19+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-12-06T02:21:05+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-31T06:21:00+00:00",
    "reopens": "2027-12-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "025b885145dd",
@@ -556,12 +4128,12 @@
    ],
    "_key": "chang gung university scholarship taiwan",
    "also_on": [],
-   "last_seen": "2026-12-31T23:36:47+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-12-20T04:59:35+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-30T06:25:53+00:00",
    "reopens": "2027-12-29",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "35706c17d179",
@@ -619,7 +4191,7 @@
    ],
    "_key": "dot rwanda youth leadership apply a youth leadership digital skills entrepreneurship development opportunity across 23 districts rwanda",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-12-17T00:04:53+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-29T07:06:21+00:00",
@@ -729,7 +4301,7 @@
     "2026"
    ],
    "intake_inferred": false,
-   "past_intake": false,
+   "past_intake": true,
    "diversity": false,
    "english_test": null,
    "english_min": null,
@@ -761,12 +4333,12 @@
    ],
    "_key": "eabc consultancy apply climate risk energy efficiency green investment assessment across east africa",
    "also_on": [],
-   "last_seen": "2026-12-28T11:29:19+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-12-08T04:24:05+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-29T07:06:21+00:00",
    "reopens": "2027-12-28",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "f15d3820da1e",
@@ -941,7 +4513,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-28T01:05:09+00:00",
    "reopens": "2027-12-27",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "cc5f85beb14f",
@@ -1031,7 +4603,7 @@
    ],
    "_key": "utrip summer internship japan",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-11-14T10:25:42+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-26T01:10:50+00:00",
@@ -1104,7 +4676,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-25T01:20:18+00:00",
    "reopens": "2027-12-24",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "2907394c2034",
@@ -1191,12 +4763,12 @@
    ],
    "_key": "university tsukuba mext scholarship",
    "also_on": [],
-   "last_seen": "2026-12-31T23:36:47+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-12-12T14:47:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-24T01:28:50+00:00",
    "reopens": "2027-12-23",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "3a8894dd3469",
@@ -1350,7 +4922,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-23T01:24:27+00:00",
    "reopens": "2027-12-22",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "9a95156b5635",
@@ -1513,7 +5085,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-23T01:24:27+00:00",
    "reopens": "2027-12-22",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "4d237ab81fad",
@@ -1588,7 +5160,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-23T01:24:27+00:00",
    "reopens": "2027-12-22",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "219ede6ae8cf",
@@ -1656,7 +5228,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-23T01:24:27+00:00",
    "reopens": "2027-12-22",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "d6d2e46b09ba",
@@ -1730,7 +5302,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-22T00:35:27+00:00",
    "reopens": "2027-12-21",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "61fa37ac3638",
@@ -1908,7 +5480,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-22T00:35:27+00:00",
    "reopens": "2027-12-21",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "9c297f3d4a46",
@@ -1994,7 +5566,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-22T00:35:27+00:00",
    "reopens": "2027-12-21",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "58c5a10c4ee5",
@@ -2068,7 +5640,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-22T00:35:27+00:00",
    "reopens": "2027-12-21",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "475f90bacd7c",
@@ -2094,7 +5666,7 @@
     "2026"
    ],
    "intake_inferred": false,
-   "past_intake": false,
+   "past_intake": true,
    "diversity": false,
    "english_test": null,
    "english_min": null,
@@ -2132,12 +5704,12 @@
    ],
    "_key": "gender justice organizing fund apply 10 000 bread roses community fund grants community organizing groups",
    "also_on": [],
-   "last_seen": "2026-12-30T06:25:53+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-12-17T00:04:53+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-22T00:35:27+00:00",
    "reopens": "2027-12-21",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "12fe37adaa58",
@@ -2230,12 +5802,12 @@
    ],
    "_key": "brac internships bangladesh apply human resources finance it helpdesk internships with a monthly stipend bdt 8 000",
    "also_on": [],
-   "last_seen": "2026-12-30T06:25:53+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-12-20T17:22:49+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-21T05:40:18+00:00",
    "reopens": "2027-12-20",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "b9887e1a71ad",
@@ -2393,7 +5965,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-21T05:40:18+00:00",
    "reopens": "2027-12-20",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "36ae889c35af",
@@ -2484,7 +6056,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-21T05:40:18+00:00",
    "reopens": "2027-12-20",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "34f4ed86bea0",
@@ -2649,7 +6221,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-21T05:40:18+00:00",
    "reopens": "2027-12-20",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "b2980aceb87b",
@@ -2736,7 +6308,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-21T05:40:18+00:00",
    "reopens": "2027-12-20",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "215058a99255",
@@ -2824,7 +6396,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-21T05:40:18+00:00",
    "reopens": "2027-12-20",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "d8ece2989354",
@@ -2976,7 +6548,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-21T05:40:18+00:00",
    "reopens": "2027-12-20",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "95660359280a",
@@ -3007,7 +6579,7 @@
     "2026"
    ],
    "intake_inferred": false,
-   "past_intake": false,
+   "past_intake": true,
    "diversity": false,
    "english_test": null,
    "english_min": null,
@@ -3038,7 +6610,7 @@
    ],
    "_key": "global fund children opens usd 40 000 research consultancy addressing root causes outcomes analysis study south asia apply by 19 december",
    "also_on": [],
-   "last_seen": "2026-12-29T07:06:21+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-12-13T05:57:44+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-20T04:59:35+00:00",
@@ -3127,12 +6699,12 @@
    ],
    "_key": "tokai university mext scholarship",
    "also_on": [],
-   "last_seen": "2026-12-31T23:36:47+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-12-11T05:52:30+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-19T05:11:54+00:00",
    "reopens": "2027-12-18",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "6566555f788d",
@@ -3221,7 +6793,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-19T05:11:54+00:00",
    "reopens": "2027-12-18",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "7d5e7eb990f2",
@@ -3294,7 +6866,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-19T05:11:54+00:00",
    "reopens": "2027-12-18",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "54ab5d702181",
@@ -3362,7 +6934,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-19T05:11:54+00:00",
    "reopens": "2027-12-18",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "ed8d5eda3c5b",
@@ -3435,7 +7007,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-19T05:11:54+00:00",
    "reopens": "2027-12-18",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "82f5059b1b81",
@@ -3507,7 +7079,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-19T05:11:54+00:00",
    "reopens": "2027-12-18",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "89198cfdcaad",
@@ -3588,7 +7160,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-19T05:11:54+00:00",
    "reopens": "2027-12-18",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "67c866af893f",
@@ -3651,7 +7223,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-19T05:11:54+00:00",
    "reopens": "2027-12-18",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "5bd3dd057590",
@@ -3718,7 +7290,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-19T05:11:54+00:00",
    "reopens": "2027-12-18",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "8ff9a8c1c0b8",
@@ -3792,7 +7364,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-18T00:35:21+00:00",
    "reopens": "2027-12-17",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "962b2a126043",
@@ -3946,7 +7518,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-18T00:35:21+00:00",
    "reopens": "2027-12-17",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "34db24d528af",
@@ -4024,7 +7596,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-18T00:35:21+00:00",
    "reopens": "2027-12-17",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "98a3e96d8fd6",
@@ -4088,7 +7660,7 @@
    ],
    "_key": "wipo young experts eligibility benefits how to apply",
    "also_on": [],
-   "last_seen": "2026-12-28T11:29:19+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-12-05T11:57:10+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-18T00:35:21+00:00",
@@ -4162,7 +7734,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-18T00:35:21+00:00",
    "reopens": "2027-12-17",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "c518afefc5f7",
@@ -4230,7 +7802,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-18T00:35:21+00:00",
    "reopens": "2027-12-17",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "102f50c35678",
@@ -4324,7 +7896,7 @@
    ],
    "_key": "eth student summer research fellowship switzerland",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-11-19T20:37:48+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-17T00:04:53+00:00",
@@ -4364,7 +7936,7 @@
     "2026"
    ],
    "intake_inferred": false,
-   "past_intake": false,
+   "past_intake": true,
    "diversity": false,
    "english_test": null,
    "english_min": null,
@@ -4420,12 +7992,12 @@
    ],
    "_key": "ilo internship bangladesh reintegration migrant workers project",
    "also_on": [],
-   "last_seen": "2026-12-29T07:06:21+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-12-15T12:00:26+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-17T00:04:53+00:00",
    "reopens": "2027-12-16",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "ba286b082abd",
@@ -4489,7 +8061,7 @@
    ],
    "_key": "public interest fellowship two year fellowship recent graduates young professionals washington dc new york",
    "also_on": [],
-   "last_seen": "2026-12-29T07:06:21+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-12-15T12:00:26+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-17T00:04:53+00:00",
@@ -4573,12 +8145,12 @@
    ],
    "_key": "girls who code pathways spring apply a 7 week online coding data science artificial intelligence web development cybersecurity game design",
    "also_on": [],
-   "last_seen": "2026-12-28T11:29:19+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-12-09T05:44:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-17T00:04:53+00:00",
    "reopens": "2027-12-16",
-   "reopens_intake": "2027-spring"
+   "reopens_intake": "2028-spring"
   },
   {
    "id": "b4827e2305c9",
@@ -4659,7 +8231,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-17T00:04:53+00:00",
    "reopens": "2027-12-16",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "450152147d7d",
@@ -4736,7 +8308,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-17T00:04:53+00:00",
    "reopens": "2027-12-16",
-   "reopens_intake": "2027-spring"
+   "reopens_intake": "2028-spring"
   },
   {
    "id": "f84d90464b67",
@@ -4804,7 +8376,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-17T00:04:53+00:00",
    "reopens": "2027-12-16",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "b3d2e379c5ad",
@@ -4896,7 +8468,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-16T05:56:49+00:00",
    "reopens": "2027-12-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "e6f071ea0a5a",
@@ -4976,12 +8548,12 @@
    ],
    "_key": "mohamed bin zayed university mbzuai scholarships uae",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-11-15T06:32:09+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-16T05:56:49+00:00",
    "reopens": "2027-12-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "150ace3b896f",
@@ -5068,7 +8640,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-16T05:56:49+00:00",
    "reopens": "2027-12-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "be0adf06efd2",
@@ -5150,7 +8722,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-16T05:56:49+00:00",
    "reopens": "2027-12-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "495a8f19e321",
@@ -5225,7 +8797,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-16T05:56:49+00:00",
    "reopens": "2027-12-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "55847b05325e",
@@ -5300,7 +8872,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-16T05:56:49+00:00",
    "reopens": "2027-12-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "a05168c651e0",
@@ -5372,7 +8944,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-16T05:56:49+00:00",
    "reopens": "2027-12-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "e45f7dcd7dec",
@@ -5460,7 +9032,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-16T05:56:49+00:00",
    "reopens": "2027-12-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "51c7f4d5f811",
@@ -5544,7 +9116,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-16T05:56:49+00:00",
    "reopens": "2027-12-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "46628927f9a7",
@@ -5578,7 +9150,7 @@
     "2026"
    ],
    "intake_inferred": false,
-   "past_intake": false,
+   "past_intake": true,
    "diversity": false,
    "english_test": null,
    "english_min": null,
@@ -5628,7 +9200,7 @@
    ],
    "_key": "imf economist job shanghai china international monetary fund opens research position phd economists apply",
    "also_on": [],
-   "last_seen": "2026-12-29T07:06:21+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-12-15T12:00:26+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-16T05:56:49+00:00",
@@ -5781,7 +9353,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-16T05:56:49+00:00",
    "reopens": "2027-12-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "ca2e1a2d3549",
@@ -5849,7 +9421,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-16T05:56:49+00:00",
    "reopens": "2027-12-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "14fb5a461b2a",
@@ -6087,7 +9659,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-16T05:56:49+00:00",
    "reopens": "2027-12-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "3e3d16590e4e",
@@ -6155,7 +9727,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-16T05:56:49+00:00",
    "reopens": "2027-12-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "ce9306b3d6ee",
@@ -6241,7 +9813,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-16T05:56:49+00:00",
    "reopens": "2027-12-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "301e2b8488f4",
@@ -6327,7 +9899,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-16T05:56:49+00:00",
    "reopens": "2027-12-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "4c7c19b020dc",
@@ -6390,7 +9962,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-16T05:56:49+00:00",
    "reopens": "2027-12-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "4d6ae46750a0",
@@ -6475,7 +10047,7 @@
    ],
    "_key": "lpi summer internship united states",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-15T12:00:26+00:00",
@@ -6564,7 +10136,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-15T12:00:26+00:00",
    "reopens": "2027-12-14",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "3f4ca30d7a6b",
@@ -6641,7 +10213,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-15T12:00:26+00:00",
    "reopens": "2027-12-14",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "3320472df405",
@@ -6718,7 +10290,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-15T12:00:26+00:00",
    "reopens": "2027-12-14",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "905b8a4fc7c2",
@@ -6781,12 +10353,12 @@
    ],
    "_key": "humboldt residency germany",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-11-11T17:08:07+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-15T12:00:26+00:00",
    "reopens": "2027-12-14",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "ae8a95e73b41",
@@ -6862,7 +10434,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-15T12:00:26+00:00",
    "reopens": "2027-12-14",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "ed03c389641e",
@@ -6943,7 +10515,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-15T12:00:26+00:00",
    "reopens": "2027-12-14",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "431035fc9f26",
@@ -7009,7 +10581,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-15T12:00:26+00:00",
    "reopens": "2027-12-14",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "481057fc06c4",
@@ -7156,7 +10728,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-15T12:00:26+00:00",
    "reopens": "2027-12-14",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "189d72a62aaf",
@@ -7223,7 +10795,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-15T12:00:26+00:00",
    "reopens": "2027-12-14",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "1eeff33c2454",
@@ -7291,7 +10863,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-15T12:00:26+00:00",
    "reopens": "2027-12-14",
-   "reopens_intake": "2027-spring"
+   "reopens_intake": "2028-spring"
   },
   {
    "id": "bfba4b20fd02",
@@ -7423,7 +10995,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-14T14:04:21+00:00",
    "reopens": "2027-12-13",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "7de6c8302206",
@@ -7583,7 +11155,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-14T14:04:21+00:00",
    "reopens": "2027-12-13",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "8d7977b468ab",
@@ -7719,7 +11291,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-14T14:04:21+00:00",
    "reopens": "2027-12-13",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "978d2e3431ad",
@@ -7798,7 +11370,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-14T14:04:21+00:00",
    "reopens": "2027-12-13",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "f6dd2e7f8e57",
@@ -7876,7 +11448,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-12T14:47:57+00:00",
    "reopens": "2027-12-11",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "247e0d68a734",
@@ -7949,7 +11521,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-12T14:47:57+00:00",
    "reopens": "2027-12-11",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "d19a2254d044",
@@ -8093,7 +11665,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-12T14:47:57+00:00",
    "reopens": "2027-12-11",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "e775a74223a3",
@@ -8361,7 +11933,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-12T14:47:57+00:00",
    "reopens": "2027-12-11",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "ab6979ff1e86",
@@ -8520,7 +12092,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-12T14:47:57+00:00",
    "reopens": "2027-12-11",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "f8d84d49f85c",
@@ -8613,7 +12185,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-12T14:47:57+00:00",
    "reopens": "2027-12-11",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "dd50c2adf710",
@@ -8690,7 +12262,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-12T14:47:57+00:00",
    "reopens": "2027-12-11",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "60741d1b81ba",
@@ -8763,7 +12335,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-12T14:47:57+00:00",
    "reopens": "2027-12-11",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "43618285bbad",
@@ -8831,7 +12403,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-12T14:47:57+00:00",
    "reopens": "2027-12-11",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "356e957d1938",
@@ -9065,7 +12637,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-11T05:52:30+00:00",
    "reopens": "2027-12-10",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "5ca784acc1e9",
@@ -9123,12 +12695,12 @@
    ],
    "_key": "yseali professional exchange usa",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-11-12T19:54:39+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-11T05:52:30+00:00",
    "reopens": "2027-12-10",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "9cdd0c970839",
@@ -9191,7 +12763,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-11T05:52:30+00:00",
    "reopens": "2027-12-10",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "5a43d5c53043",
@@ -9263,7 +12835,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-11T05:52:30+00:00",
    "reopens": "2027-12-10",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "9f8b41df30af",
@@ -9299,7 +12871,7 @@
     "2026"
    ],
    "intake_inferred": false,
-   "past_intake": false,
+   "past_intake": true,
    "diversity": false,
    "english_test": null,
    "english_min": null,
@@ -9346,12 +12918,12 @@
    ],
    "_key": "un economic commission africa senior fellowship prestigious 6 9 month fellowship experienced african professionals addis ababa",
    "also_on": [],
-   "last_seen": "2026-12-28T11:29:19+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-12-09T05:44:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-10T09:37:23+00:00",
    "reopens": "2027-12-09",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "c5a593da901d",
@@ -9499,7 +13071,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-10T09:37:23+00:00",
    "reopens": "2027-11-26",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "9ef7543cdefc",
@@ -9600,7 +13172,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-10T09:37:23+00:00",
    "reopens": "2027-12-09",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "3aa237e866cd",
@@ -9679,12 +13251,12 @@
    ],
    "_key": "white house internship usa",
    "also_on": [],
-   "last_seen": "2026-12-31T23:36:47+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-12-09T20:58:02+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-09T20:58:02+00:00",
    "reopens": "2027-01-14",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "1faff741a765",
@@ -9719,7 +13291,7 @@
     "2026"
    ],
    "intake_inferred": false,
-   "past_intake": false,
+   "past_intake": true,
    "diversity": false,
    "english_test": null,
    "english_min": null,
@@ -9770,12 +13342,12 @@
    ],
    "_key": "microsoft senior manager intern innovation high level career opportunity united states",
    "also_on": [],
-   "last_seen": "2026-12-28T11:29:19+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-12-09T05:44:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-09T05:44:57+00:00",
    "reopens": "2027-12-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "cb729bc8839c",
@@ -9851,7 +13423,7 @@
      "url": "https://scholarshipscorner.website/commonwealth-shared-scholarships/"
     }
    ],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-12-09T05:44:57+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-09T05:44:57+00:00",
@@ -9924,12 +13496,12 @@
    ],
    "_key": "crossculture germany",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-09T05:44:57+00:00",
    "reopens": "2027-12-08",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "9091f5fa1a4a",
@@ -10009,7 +13581,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-09T05:44:57+00:00",
    "reopens": "2027-12-08",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "3c8b21840670",
@@ -10081,7 +13653,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-09T05:44:57+00:00",
    "reopens": "2027-12-08",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "8a48e6afbef3",
@@ -10145,7 +13717,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-09T05:44:57+00:00",
    "reopens": "2027-12-08",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "4c83318e36e5",
@@ -10312,7 +13884,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-08T04:24:05+00:00",
    "reopens": "2027-12-07",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "ff1c6b9d9e2c",
@@ -10380,7 +13952,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-08T04:24:05+00:00",
    "reopens": "2027-12-07",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "30b3226fc7da",
@@ -10447,7 +14019,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-08T04:24:05+00:00",
    "reopens": "2027-12-07",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "2b8b58a4a356",
@@ -10514,7 +14086,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-08T04:24:05+00:00",
    "reopens": "2027-12-07",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "c2c7bea4e4a0",
@@ -10659,7 +14231,7 @@
    ],
    "_key": "huaqiao university csc scholarship master s phd",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-11-14T10:25:42+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-07T02:33:24+00:00",
@@ -10727,12 +14299,12 @@
    ],
    "_key": "rest resilience fellowship germany",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-11-21T11:01:11+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-07T02:33:24+00:00",
    "reopens": "2027-12-06",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "bb893cbc98ad",
@@ -10790,12 +14362,12 @@
    ],
    "_key": "smithsonian science education leadership summit apply by december 6 to build a k 12 stem teacher recruitment retention coalition",
    "also_on": [],
-   "last_seen": "2026-12-28T11:29:19+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-12-06T20:31:26+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-07T02:33:24+00:00",
    "reopens": "2027-12-06",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "1c5667b8ffe3",
@@ -10874,7 +14446,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-07T02:33:24+00:00",
    "reopens": "2027-12-06",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "cbd2ad2e8141",
@@ -11032,7 +14604,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-07T02:33:24+00:00",
    "reopens": "2027-12-06",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "0c8a41465f46",
@@ -11157,7 +14729,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-07T02:33:24+00:00",
    "reopens": "2027-12-06",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "42c6e26ac2bc",
@@ -11221,7 +14793,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-07T02:33:24+00:00",
    "reopens": "2027-12-06",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "834e02b4a339",
@@ -11303,7 +14875,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-06T02:21:05+00:00",
    "reopens": "2027-12-05",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "99abbfbb3fa9",
@@ -11380,7 +14952,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-06T02:21:05+00:00",
    "reopens": "2027-12-06",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "e7a7a3b5cc73",
@@ -11448,7 +15020,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-06T02:21:05+00:00",
    "reopens": "2027-12-05",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "63248c8d47a3",
@@ -11939,7 +15511,7 @@
    ],
    "_key": "columbia university fellowships usa",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-05T02:54:35+00:00",
@@ -12014,7 +15586,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-05T02:54:35+00:00",
    "reopens": "2027-12-04",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "a08f4e8f43a8",
@@ -12077,7 +15649,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-05T02:54:35+00:00",
    "reopens": "2027-12-04",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "09897a288f72",
@@ -12172,7 +15744,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-05T02:54:35+00:00",
    "reopens": "2027-12-04",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "137f5ac217b2",
@@ -12272,7 +15844,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-05T02:54:35+00:00",
    "reopens": "2027-12-04",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "b64b6f0b9b45",
@@ -12359,7 +15931,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-04T09:40:42+00:00",
    "reopens": "2027-12-03",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "75005517ed17",
@@ -12501,7 +16073,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-04T09:40:42+00:00",
    "reopens": "2027-12-03",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "26d55cfdca6d",
@@ -12589,7 +16161,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-04T09:40:42+00:00",
    "reopens": "2027-12-03",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "211d0dd72a2e",
@@ -12663,7 +16235,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-04T09:40:42+00:00",
    "reopens": "2027-12-03",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "8831d0d4d554",
@@ -12726,12 +16298,12 @@
    ],
    "_key": "mcw young leaders fellowship usa",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-11-19T11:40:03+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-04T09:40:42+00:00",
    "reopens": "2027-12-03",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "35cf050d178b",
@@ -12803,7 +16375,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-04T09:40:42+00:00",
    "reopens": "2027-12-03",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "e0ec6f083d24",
@@ -12884,7 +16456,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-04T09:40:42+00:00",
    "reopens": "2027-12-03",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "6feab9608bf8",
@@ -13015,7 +16587,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-03T17:18:39+00:00",
    "reopens": "2027-12-02",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "dc85e1c372f7",
@@ -13089,12 +16661,12 @@
    ],
    "_key": "qatar university scholarships qatar",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-11-22T11:24:33+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-03T17:18:39+00:00",
    "reopens": "2027-12-02",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "ba471536e109",
@@ -13172,7 +16744,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-03T17:18:39+00:00",
    "reopens": "2027-12-02",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "9647b4050260",
@@ -13251,7 +16823,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-03T17:18:39+00:00",
    "reopens": "2027-12-02",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "325333eb2347",
@@ -13350,7 +16922,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-03T17:18:39+00:00",
    "reopens": "2027-12-02",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "66fdf2cf8a86",
@@ -13700,7 +17272,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-03T17:18:39+00:00",
    "reopens": "2027-12-02",
-   "reopens_intake": "2027-spring"
+   "reopens_intake": "2028-spring"
   },
   {
    "id": "d81628558440",
@@ -13768,7 +17340,7 @@
    ],
    "_key": "erasmus mundus mapp scholarship europe",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-11-16T06:29:34+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-02T15:08:01+00:00",
@@ -14062,7 +17634,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-02T15:08:01+00:00",
    "reopens": "2027-12-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "231a3566fca6",
@@ -14123,7 +17695,7 @@
    ],
    "_key": "university michigan seas phd environment sustainability",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-11-01T06:28:37+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-02T15:08:01+00:00",
@@ -14391,7 +17963,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-02T15:08:01+00:00",
    "reopens": "2027-12-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "daa44d98db7b",
@@ -14556,7 +18128,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-02T15:08:01+00:00",
    "reopens": "2027-12-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "152367857bc7",
@@ -14717,7 +18289,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-02T15:08:01+00:00",
    "reopens": "2027-12-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "492ae8e2d3bd",
@@ -14899,7 +18471,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-02T15:08:01+00:00",
    "reopens": "2027-12-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "2bee76d29531",
@@ -15001,7 +18573,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-02T15:08:01+00:00",
    "reopens": "2027-12-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "4dbb5fe29b8e",
@@ -15091,7 +18663,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-02T15:08:01+00:00",
    "reopens": "2027-12-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "7561e2e35b2e",
@@ -15169,7 +18741,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-02T15:08:01+00:00",
    "reopens": "2027-12-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "6f088ce3edcc",
@@ -15325,7 +18897,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-02T15:08:01+00:00",
    "reopens": "2027-12-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "19b06f41f9a5",
@@ -15475,7 +19047,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-02T15:08:01+00:00",
    "reopens": "2027-12-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "ee34a24f9a7c",
@@ -15714,7 +19286,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-02T15:08:01+00:00",
    "reopens": "2027-12-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "b3bff59bbc66",
@@ -15784,7 +19356,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-02T15:08:01+00:00",
    "reopens": "2027-12-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "76540dd49543",
@@ -15852,7 +19424,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-02T15:08:01+00:00",
    "reopens": "2027-12-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "5ea339b9642b",
@@ -15989,7 +19561,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-02T15:08:01+00:00",
    "reopens": "2027-12-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "62de4a47fc5c",
@@ -16051,7 +19623,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-02T15:08:01+00:00",
    "reopens": "2027-12-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "12f00a7b97a3",
@@ -16140,7 +19712,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "69aa16f37f26",
@@ -16222,12 +19794,12 @@
      "url": "https://opportunityportal.info/erasmus-mundus-joint-master-resco-scholarships/"
     }
    ],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-12-01T16:05:00+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-16",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "9f5375884531",
@@ -16313,7 +19885,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "7cc13d338f9f",
@@ -16381,7 +19953,7 @@
    ],
    "_key": "mastercard foundation scholarship sciences po",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-11-06T10:53:29+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
@@ -16462,7 +20034,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "40fdac134b2e",
@@ -16537,7 +20109,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "a8af09042afd",
@@ -16680,7 +20252,7 @@
    ],
    "_key": "flex global abroad",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
@@ -16756,7 +20328,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "09e3dfa32c59",
@@ -16833,7 +20405,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "5239a6cd6355",
@@ -16901,7 +20473,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "94b3364bd160",
@@ -16969,12 +20541,12 @@
    ],
    "_key": "united nations journalism fellowship qatar",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-11-06T19:24:20+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "4fb2a1c5fb49",
@@ -17107,7 +20679,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "50a783122953",
@@ -17195,7 +20767,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "bbc59e04362e",
@@ -17368,7 +20940,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "09f4462afb7b",
@@ -17455,7 +21027,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "3b5b9168f783",
@@ -17619,7 +21191,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "0b250c2e6e48",
@@ -17701,7 +21273,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "76fb388d8211",
@@ -17798,7 +21370,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027-spring"
+   "reopens_intake": "2028-spring"
   },
   {
    "id": "cce7631ac2da",
@@ -18032,7 +21604,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "09f9a8e5fbd0",
@@ -18113,7 +21685,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "775d13d0329d",
@@ -18187,7 +21759,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "2a965678a993",
@@ -18268,7 +21840,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "79a406e2a9cd",
@@ -18439,7 +22011,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "caafa4ba44bc",
@@ -18697,7 +22269,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "e0528b0ad715",
@@ -18778,7 +22350,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "de576b40b264",
@@ -18852,7 +22424,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-12-01T16:05:00+00:00",
    "reopens": "2027-11-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "c5ad45d3c6c0",
@@ -19021,7 +22593,7 @@
    ],
    "_key": "epfl summer internship switzerland",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-10-31T08:35:02+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-30T00:15:20+00:00",
@@ -19181,7 +22753,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-30T00:15:20+00:00",
    "reopens": "2027-11-29",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "0002396d1fe8",
@@ -19248,7 +22820,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-30T00:15:20+00:00",
    "reopens": "2027-11-29",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "21541b99cbe3",
@@ -19328,7 +22900,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-29T07:27:01+00:00",
    "reopens": "2027-11-16",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "f2a537daa3ec",
@@ -19421,7 +22993,7 @@
    ],
    "_key": "max planck mpiib summer internship germany",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-11-02T15:51:53+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
@@ -19508,12 +23080,12 @@
    ],
    "_key": "sabanci university scholarship turkey",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
    "reopens": "2027-11-27",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "983cb896e1bf",
@@ -19656,12 +23228,12 @@
    ],
    "_key": "yeungnam university psps scholarship",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
    "reopens": "2027-11-27",
-   "reopens_intake": "2027-spring"
+   "reopens_intake": "2028-spring"
   },
   {
    "id": "8925de795fcd",
@@ -19830,7 +23402,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
    "reopens": "2027-11-27",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "ed446759bfe8",
@@ -19989,7 +23561,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
    "reopens": "2027-11-27",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "fe850f562a52",
@@ -20133,7 +23705,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
    "reopens": "2027-11-27",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "f018dcf9f801",
@@ -20203,7 +23775,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
    "reopens": "2027-11-27",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "acf8a206bb53",
@@ -20273,7 +23845,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
    "reopens": "2027-11-27",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "6ca60af9bca6",
@@ -20332,7 +23904,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-28T07:48:01+00:00",
    "reopens": "2027-11-27",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "828ac36aec61",
@@ -20561,7 +24133,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-27T01:44:11+00:00",
    "reopens": "2027-11-26",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "e14c8036632c",
@@ -20903,7 +24475,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-25T08:33:34+00:00",
    "reopens": "2027-11-24",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "2c52a3ac78af",
@@ -20973,7 +24545,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-25T08:33:34+00:00",
    "reopens": "2027-11-24",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "d84be8c63ced",
@@ -21043,7 +24615,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-25T08:33:34+00:00",
    "reopens": "2027-11-24",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "b458d7ba7d07",
@@ -21127,7 +24699,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-25T08:33:34+00:00",
    "reopens": "2027-11-24",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "637a1fea27ce",
@@ -21221,7 +24793,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-24T02:12:34+00:00",
    "reopens": "2027-11-23",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "a0917614efb4",
@@ -21310,7 +24882,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-24T02:12:34+00:00",
    "reopens": "2027-11-23",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "9af488f6e170",
@@ -21459,7 +25031,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-24T02:12:34+00:00",
    "reopens": "2027-11-23",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "b23a64e6208e",
@@ -21522,7 +25094,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-24T02:12:34+00:00",
    "reopens": "2027-11-23",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "488266387070",
@@ -21673,7 +25245,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-24T02:12:34+00:00",
    "reopens": "2027-11-23",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "13b16b87e8f9",
@@ -21746,7 +25318,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-24T02:12:34+00:00",
    "reopens": "2027-11-23",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "77b4ce529e60",
@@ -21826,7 +25398,7 @@
    ],
    "_key": "who summer school france",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-11-04T19:45:13+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-24T02:12:34+00:00",
@@ -21903,7 +25475,7 @@
    ],
    "_key": "govai uk summer fellowship",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-11-13T19:41:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
@@ -21988,12 +25560,12 @@
    ],
    "_key": "tokyo institute technology mext scholarships",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
    "reopens": "2027-11-22",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "db225490a251",
@@ -22078,7 +25650,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
    "reopens": "2027-11-22",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "fc88a37adc22",
@@ -22412,7 +25984,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
    "reopens": "2027-11-22",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "d6ae57d03d71",
@@ -22507,7 +26079,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
    "reopens": "2027-11-22",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "dd7555824b88",
@@ -22599,7 +26171,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
    "reopens": "2027-11-22",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "db09fa63725b",
@@ -22696,7 +26268,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-23T12:39:57+00:00",
    "reopens": "2027-11-22",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "583aa6122172",
@@ -22793,7 +26365,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-21T11:01:11+00:00",
    "reopens": "2027-01-31",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "9a7e3a1e54d6",
@@ -22937,7 +26509,7 @@
    ],
    "_key": "new york times fellowship usa",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-21T02:14:20+00:00",
@@ -23051,7 +26623,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-21T02:14:20+00:00",
    "reopens": "2027-11-20",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "41fccd062877",
@@ -23134,7 +26706,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-21T02:14:20+00:00",
    "reopens": "2027-11-20",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "df18dbefcbaf",
@@ -23214,7 +26786,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-21T02:14:20+00:00",
    "reopens": "2027-11-20",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "7678a15a3731",
@@ -23282,7 +26854,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-21T02:14:20+00:00",
    "reopens": "2027-11-20",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "9b702aed2f9f",
@@ -23346,7 +26918,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-21T02:14:20+00:00",
    "reopens": "2027-11-20",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "651c3578aa3b",
@@ -23420,7 +26992,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-21T02:14:20+00:00",
    "reopens": "2027-11-20",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "030379568103",
@@ -23487,7 +27059,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-21T02:14:20+00:00",
    "reopens": "2027-11-20",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "2c8c461f3366",
@@ -23551,7 +27123,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-21T02:14:20+00:00",
    "reopens": "2027-11-20",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "9a6d7a922f29",
@@ -23722,7 +27294,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-20T02:19:41+00:00",
    "reopens": "2027-11-19",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "5dbf194039e2",
@@ -23876,7 +27448,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-20T02:19:41+00:00",
    "reopens": "2027-11-19",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "e2d191e29c10",
@@ -24022,7 +27594,7 @@
    ],
    "_key": "rips summer internship united states",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-11-19T20:37:48+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-19T20:37:48+00:00",
@@ -24096,7 +27668,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-19T02:34:33+00:00",
    "reopens": "2027-11-18",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "856f8757517c",
@@ -24246,7 +27818,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-19T02:34:33+00:00",
    "reopens": "2027-11-18",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "25e2db0c37a3",
@@ -24314,7 +27886,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-19T02:34:33+00:00",
    "reopens": "2027-11-18",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "260d16c74ff1",
@@ -24372,12 +27944,12 @@
    ],
    "_key": "community engagement exchange usa",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-19T02:34:33+00:00",
    "reopens": "2027-11-18",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "2a749b7ecc71",
@@ -24452,7 +28024,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-19T02:34:33+00:00",
    "reopens": "2027-11-18",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "fe36b4e83456",
@@ -24592,7 +28164,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-19T02:34:33+00:00",
    "reopens": "2027-11-18",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "0194be6cfcca",
@@ -24655,7 +28227,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-19T02:34:33+00:00",
    "reopens": "2027-11-18",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "99a6370fa9f5",
@@ -24821,7 +28393,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-18T00:57:33+00:00",
    "reopens": "2027-11-17",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "077f8c184571",
@@ -24963,7 +28535,7 @@
    ],
    "_key": "dw traineeship germany",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-18T00:57:33+00:00",
@@ -25033,7 +28605,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-18T00:57:33+00:00",
    "reopens": "2027-11-17",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "0a2bef65c8bc",
@@ -25127,7 +28699,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-17T03:54:23+00:00",
    "reopens": "2027-11-16",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "a2c3252e1ca4",
@@ -25199,7 +28771,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-17T03:54:23+00:00",
    "reopens": "2027-11-16",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "c6ef11836a60",
@@ -25276,7 +28848,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-17T03:54:23+00:00",
    "reopens": "2027-11-16",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "456e9bf61a2e",
@@ -25339,7 +28911,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-17T03:54:23+00:00",
    "reopens": "2027-11-16",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "87bb8d260db8",
@@ -25422,7 +28994,7 @@
    ],
    "_key": "unil summer research switzerland",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-11-15T16:22:01+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-16T06:29:34+00:00",
@@ -25517,7 +29089,7 @@
      "url": "https://scholarshipscorner.website/harvard-lead-fellowship/"
     }
    ],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-16T06:29:34+00:00",
@@ -25617,7 +29189,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-16T06:29:34+00:00",
    "reopens": "2027-11-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "b299ee118452",
@@ -25704,7 +29276,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-16T06:29:34+00:00",
    "reopens": "2027-11-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "17b8eaf34db6",
@@ -25779,7 +29351,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-16T06:29:34+00:00",
    "reopens": "2027-11-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "ecf8a14c94bd",
@@ -25859,7 +29431,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-16T06:29:34+00:00",
    "reopens": "2027-09-12",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "d9a049afd91d",
@@ -25998,7 +29570,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-16T06:29:34+00:00",
    "reopens": "2027-11-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "1bf0f2934462",
@@ -26089,7 +29661,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-16T06:29:34+00:00",
    "reopens": "2027-11-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "aff2d2c260a9",
@@ -26176,7 +29748,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-16T06:29:34+00:00",
    "reopens": "2027-11-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "5b430ef8be15",
@@ -26262,7 +29834,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-16T06:29:34+00:00",
    "reopens": "2027-11-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "f7d162338420",
@@ -26364,7 +29936,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-16T06:29:34+00:00",
    "reopens": "2027-11-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "08f148b34126",
@@ -26648,7 +30220,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-16T06:29:34+00:00",
    "reopens": "2027-11-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "13c6460667b6",
@@ -26738,7 +30310,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-16T06:29:34+00:00",
    "reopens": "2027-11-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "213255074f39",
@@ -27158,7 +30730,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-14T01:26:54+00:00",
    "reopens": "2027-11-13",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "890f108b2f2e",
@@ -27299,7 +30871,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-14T01:26:54+00:00",
    "reopens": "2027-11-13",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "c1d0f1f0645d",
@@ -27360,7 +30932,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-14T01:26:54+00:00",
    "reopens": "2027-11-13",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "1a2acc924429",
@@ -27423,7 +30995,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-13T01:50:12+00:00",
    "reopens": "2027-11-12",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "ecba7f58f4c3",
@@ -27677,7 +31249,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-12T00:43:54+00:00",
    "reopens": "2027-11-11",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "0c0ee173422d",
@@ -27856,7 +31428,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-12T00:43:54+00:00",
    "reopens": "2027-11-11",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "6ffefd6c2f59",
@@ -28029,7 +31601,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-12T00:43:54+00:00",
    "reopens": "2027-11-11",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "1c84b9aab9f8",
@@ -28175,12 +31747,12 @@
    ],
    "_key": "chonnam national university scholarships south korea",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-12T00:43:54+00:00",
    "reopens": "2027-11-11",
-   "reopens_intake": "2027-spring"
+   "reopens_intake": "2028-spring"
   },
   {
    "id": "8669bb1b9ed8",
@@ -28258,7 +31830,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-12T00:43:54+00:00",
    "reopens": "2027-11-11",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "8c2ba5e53bf8",
@@ -28696,7 +32268,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-10T07:17:46+00:00",
    "reopens": "2027-11-09",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "0a060dd5d1df",
@@ -28952,7 +32524,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-09T00:55:21+00:00",
    "reopens": "2027-11-08",
-   "reopens_intake": "2027-spring"
+   "reopens_intake": "2028-spring"
   },
   {
    "id": "a5dd1508b003",
@@ -29041,7 +32613,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-09T00:55:21+00:00",
    "reopens": "2027-11-08",
-   "reopens_intake": "2027-spring"
+   "reopens_intake": "2028-spring"
   },
   {
    "id": "e41d29cb819d",
@@ -29198,7 +32770,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-09T00:55:21+00:00",
    "reopens": "2027-11-08",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "7585c50e7bea",
@@ -29286,12 +32858,12 @@
    ],
    "_key": "kaist visual ai internship south korea",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-11-06T19:24:20+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-08T06:00:28+00:00",
    "reopens": "2027-11-07",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "bb8d58478678",
@@ -29383,7 +32955,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-08T06:00:28+00:00",
    "reopens": "2027-11-07",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "7e32f20d8cb2",
@@ -29589,7 +33161,7 @@
    ],
    "_key": "hzdr summer student germany",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-11-07T17:45:05+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-07T17:45:05+00:00",
@@ -29819,7 +33391,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-07T00:56:46+00:00",
    "reopens": "2027-11-06",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "a45ac1de915f",
@@ -29893,7 +33465,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-07T00:56:46+00:00",
    "reopens": "2027-11-06",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "2110bdb2dc03",
@@ -29952,7 +33524,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-06T01:33:04+00:00",
    "reopens": "2027-11-05",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "853015468b46",
@@ -30037,7 +33609,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-06T01:33:04+00:00",
    "reopens": "2027-11-05",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "eee0668614a6",
@@ -30121,12 +33693,12 @@
    ],
    "_key": "asia pacific university japanese government scholarship",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-06T01:33:04+00:00",
    "reopens": "2027-11-05",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "ee61cffac1b4",
@@ -30208,7 +33780,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-06T01:33:04+00:00",
    "reopens": "2027-11-05",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "0bf450653988",
@@ -30276,7 +33848,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-06T01:33:04+00:00",
    "reopens": "2027-11-05",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "a44a925bf542",
@@ -30368,7 +33940,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-04T01:21:51+00:00",
    "reopens": "2027-11-03",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "2443d2fda161",
@@ -30455,7 +34027,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-04T01:21:51+00:00",
    "reopens": "2027-11-03",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "490628447599",
@@ -30540,7 +34112,7 @@
    ],
    "_key": "georg arnhold senior fellowship germany",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-03T00:58:26+00:00",
@@ -30633,7 +34205,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-03T00:58:26+00:00",
    "reopens": "2027-11-02",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "3a1a47672622",
@@ -30797,7 +34369,7 @@
    ],
    "_key": "epfl e3 summer internship switzerland",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-02T06:02:26+00:00",
@@ -30889,7 +34461,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-02T06:02:26+00:00",
    "reopens": "2027-11-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "6a705ff5f648",
@@ -30970,7 +34542,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-02T06:02:26+00:00",
    "reopens": "2027-11-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "71044cca599d",
@@ -31042,7 +34614,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-02T06:02:26+00:00",
    "reopens": "2027-11-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "be1fbddb9b3e",
@@ -31112,12 +34684,12 @@
    ],
    "_key": "unu junior fellows internship japan",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-10-29T17:16:30+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-02T06:02:26+00:00",
    "reopens": "2027-11-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "88484ca0ef37",
@@ -31193,7 +34765,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-02T06:02:26+00:00",
    "reopens": "2027-11-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "8e07db54fe20",
@@ -31346,12 +34918,12 @@
    ],
    "_key": "university brunei darussalam ubd graduate scholarship",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-11-01T06:28:37+00:00",
    "reopens": "2027-10-31",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "c401fb4e738c",
@@ -31441,7 +35013,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-01T06:28:37+00:00",
    "reopens": "2027-10-31",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "0117c1974d1b",
@@ -31605,7 +35177,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-01T06:28:37+00:00",
    "reopens": "2027-10-31",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "e041f7c35d63",
@@ -31758,7 +35330,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-01T06:28:37+00:00",
    "reopens": "2027-10-31",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "fcc4c1887e24",
@@ -31836,7 +35408,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-01T06:28:37+00:00",
    "reopens": "2027-10-31",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "88e975ad8958",
@@ -31908,7 +35480,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-01T06:28:37+00:00",
    "reopens": "2027-10-31",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "780ddc77f047",
@@ -31980,7 +35552,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-01T06:28:37+00:00",
    "reopens": "2027-10-31",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "6ce441605b47",
@@ -32069,7 +35641,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-11-01T06:28:37+00:00",
    "reopens": "2027-10-31",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "af2fd9a49d4c",
@@ -32154,7 +35726,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-31T01:41:31+00:00",
    "reopens": "2027-10-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "951a4e8960a1",
@@ -32235,7 +35807,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-31T01:41:31+00:00",
    "reopens": "2027-10-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "cbf033752d52",
@@ -32396,7 +35968,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-31T01:41:31+00:00",
    "reopens": "2027-10-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "6c01c1ea585a",
@@ -32467,7 +36039,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-31T01:41:31+00:00",
    "reopens": "2027-10-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "26869496177f",
@@ -32616,7 +36188,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T23:12:38+00:00",
    "reopens": "2027-08-31",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "a3395f1a3168",
@@ -32718,7 +36290,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-09-10",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "92aa8b9bfc75",
@@ -32819,7 +36391,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-09-13",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "c36db492131d",
@@ -33006,7 +36578,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "484ddafa1d48",
@@ -33081,7 +36653,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-09-10",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "23521902d46f",
@@ -33172,7 +36744,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-09-16",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "5b0447cc49bd",
@@ -33273,7 +36845,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-09-17",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "bd40f78273c7",
@@ -33368,7 +36940,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-16",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "3fec5e30bddf",
@@ -33540,7 +37112,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-08-31",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "4d816321892a",
@@ -33633,7 +37205,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-01",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "e1bcd63eb9c6",
@@ -33997,7 +37569,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-05",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "6f98cf1d9a01",
@@ -34166,7 +37738,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-06",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "0508d9078ec8",
@@ -34257,7 +37829,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-08-21",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "b8b8e50de437",
@@ -34348,7 +37920,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-28",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "03c550ac8828",
@@ -34527,7 +38099,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-12",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "017097a8c305",
@@ -34609,7 +38181,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-06",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "b392d0fcbf3a",
@@ -34791,7 +38363,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-09-17",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "07600e170098",
@@ -34979,7 +38551,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-08-31",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "ba1b6192d74b",
@@ -35319,7 +38891,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-27",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "e196d57184e9",
@@ -35407,12 +38979,12 @@
    ],
    "_key": "aixbio fellowship uk",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-19",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "026c820258d4",
@@ -35584,7 +39156,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-20",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "91dc2be900c7",
@@ -35661,7 +39233,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-09-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "81ca0cc1b94c",
@@ -35891,7 +39463,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-08-31",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "22e1dd78ae44",
@@ -35966,7 +39538,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-07",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "33e02c3d378b",
@@ -36041,7 +39613,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-09-09",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "7061ff5581ca",
@@ -36117,7 +39689,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-09-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "700d61e2ea4a",
@@ -36194,7 +39766,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-08-31",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "cd7205d3ad7f",
@@ -36263,12 +39835,12 @@
    ],
    "_key": "hsc youth ambassador germany",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-19",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "7ab13a8df719",
@@ -36340,7 +39912,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-09-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "a626f6d88b90",
@@ -36415,7 +39987,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-08-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "9a71bddd17b3",
@@ -36506,12 +40078,12 @@
    ],
    "_key": "fulbright scholar pakistan usa",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-28",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "e684be13897e",
@@ -36583,7 +40155,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-11",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "8ba14d0bec75",
@@ -36655,7 +40227,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-07",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "d5cbff246168",
@@ -36725,7 +40297,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-09-08",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "37f88ded4843",
@@ -36797,7 +40369,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-09-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "ac2d868e5e22",
@@ -36860,12 +40432,12 @@
    ],
    "_key": "ejn reporting fellowship new york usa",
    "also_on": [],
-   "last_seen": "2026-12-31T06:21:00+00:00",
+   "last_seen": "2027-01-01T06:53:59+00:00",
    "first_seen": "2026-10-30T22:10:51+00:00",
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-27",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "c22491273a6f",
@@ -36933,7 +40505,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-09-20",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "72fda583e5a9",
@@ -37001,7 +40573,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-08-21",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "c8b5862b9d45",
@@ -37147,7 +40719,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-09-06",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "e41a8e0fe764",
@@ -37213,7 +40785,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-09-10",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "d66c3a95d393",
@@ -37375,7 +40947,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-16",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "367e654bae5b",
@@ -37443,7 +41015,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-08-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "5affbc7a6233",
@@ -37519,7 +41091,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-08-21",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "3d7ce0b8ad74",
@@ -37692,7 +41264,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-16",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "0918058ed522",
@@ -37760,7 +41332,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-09-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "198b7c90443f",
@@ -37831,7 +41403,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-09",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "bac80e04e7d2",
@@ -37904,7 +41476,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-09-04",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "eba504195772",
@@ -37989,7 +41561,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-21",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "2367c5db08c0",
@@ -38126,7 +41698,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-15",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "a97b7bf2295c",
@@ -38189,7 +41761,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-09-07",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "83975fd3a6d2",
@@ -38252,7 +41824,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-08-31",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "af90354dd514",
@@ -38315,7 +41887,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-08-14",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "c16229ce179f",
@@ -38378,7 +41950,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-08-27",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "7f006532dfd6",
@@ -38441,7 +42013,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-08-14",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "22e9d1793ada",
@@ -38511,7 +42083,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-21",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "5b391eecb42e",
@@ -38596,7 +42168,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-08",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "b5345e202c1f",
@@ -38679,7 +42251,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-08-25",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "ad1ec027f8da",
@@ -38760,7 +42332,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-09-18",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "fdf8dcadabc0",
@@ -38829,7 +42401,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-08-07",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "2d03dc3a7551",
@@ -38894,7 +42466,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-09-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "e13acfb1ee50",
@@ -38978,7 +42550,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-23",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "abad785d0e8c",
@@ -39179,7 +42751,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-03-24",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "cdc49af2f063",
@@ -39256,7 +42828,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-09-30",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "5091bc781d9a",
@@ -39315,7 +42887,7 @@
    "archive_reason": "closed",
    "archived_at": "2026-10-30T22:10:51+00:00",
    "reopens": "2027-10-21",
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   },
   {
    "id": "5a279243bec0",
@@ -39593,7 +43165,7 @@
    "archive_reason": "past_intake",
    "archived_at": "2026-10-29T17:16:30+00:00",
    "reopens": null,
-   "reopens_intake": "2027"
+   "reopens_intake": "2028"
   }
  ]
 }
